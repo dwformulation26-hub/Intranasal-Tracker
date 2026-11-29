@@ -1,14 +1,23 @@
 {
- "generated": "2026-11-23T08:29:57+09:00",
+ "generated": "2026-11-30T08:55:03+09:00",
  "trials_checked": 111,
  "changes": [
+  {
+   "card": "intranasal-insulin-wfu",
+   "product": "Intranasal insulin",
+   "nct": "NCT07756294",
+   "field": "updated",
+   "old": "2026-09-30",
+   "new": "2026-11-23",
+   "notable": false
+  },
   {
    "card": "ocu500",
    "product": "OCU500",
    "nct": "NCT07536308",
    "field": "updated",
-   "old": "2026-11-13",
-   "new": "2026-11-20",
+   "old": "2026-11-20",
+   "new": "2026-11-27",
    "notable": false
   },
   {
@@ -16,17 +25,17 @@
    "product": "RVX-sCPD9",
    "nct": "NCT07703475",
    "field": "updated",
-   "old": "2026-11-13",
-   "new": "2026-11-20",
+   "old": "2026-11-20",
+   "new": "2026-11-27",
    "notable": false
   },
   {
-   "card": "niaid-nasal-covid",
-   "product": "NIAID nasal COVID candidates",
-   "nct": "NCT07221162",
+   "card": "neonc-neo100",
+   "product": "NEO100",
+   "nct": "NCT02704858",
    "field": "updated",
-   "old": "2026-11-13",
-   "new": "2026-11-20",
+   "old": "2026-09-14",
+   "new": "2026-11-27",
    "notable": false
   }
  ],
