@@ -6227,7 +6227,7 @@
    ],
    "fetched": "2026-11-21T08:53+09:00",
    "status": "dismissed",
-   "note": "no Tier1 found - see Watching"
+   "note": "Watching: ointment barrier product, no Tier1 found again"
   },
   {
    "title": "동국제약, 용량 25% 늘린 비강 보호제 ‘코앤텍’ 10g 약국 출시 - 팝콘뉴스",
@@ -6244,7 +6244,7 @@
    ],
    "fetched": "2026-11-21T08:53+09:00",
    "status": "dismissed",
-   "note": "no Tier1 found - see Watching"
+   "note": "Watching: ointment barrier product, no Tier1 found again"
   },
   {
    "title": "동국제약, 비강 보호제 ‘코앤텍’ 10g 출시…약국 판매 - 주간한국",
@@ -6261,7 +6261,7 @@
    ],
    "fetched": "2026-11-21T08:53+09:00",
    "status": "dismissed",
-   "note": "no Tier1 found - see Watching"
+   "note": "Watching: ointment barrier product, no Tier1 found again"
   },
   {
    "title": "동국제약, 비강 보호제 '코앤텍' 10g 출시…약국으로 판매망 확대 - 딜라이트닷넷",
@@ -6278,7 +6278,7 @@
    ],
    "fetched": "2026-11-21T08:53+09:00",
    "status": "dismissed",
-   "note": "no Tier1 found - see Watching"
+   "note": "Watching: ointment barrier product, no Tier1 found again"
   },
   {
    "title": "동국제약, 용량 25% 늘린 비강 보호제 '코앤텍 10g' 선보여 - 열린뉴스통신",
@@ -6295,7 +6295,7 @@
    ],
    "fetched": "2026-11-21T08:53+09:00",
    "status": "dismissed",
-   "note": "no Tier1 found - see Watching"
+   "note": "Watching: ointment barrier product, no Tier1 found again"
   },
   {
    "title": "동국제약, 알레르기 유발물질 차단제 ‘코앤텍’ 10g 약국 출시 - 로컬세계",
@@ -6310,7 +6310,7 @@
    "matched": [],
    "fetched": "2026-11-21T08:53+09:00",
    "status": "dismissed",
-   "note": "no Tier1 found - see Watching"
+   "note": "Watching: ointment barrier product, no Tier1 found again"
   },
   {
    "title": "豪研究チーム、鼻から吸入するmRNAアルツハイマー治療薬を開発…マウス実験で認知機能低下を抑制 - BigGo ファイナンス",
@@ -6372,7 +6372,7 @@
    ],
    "fetched": "2026-11-21T08:53+09:00",
    "status": "dismissed",
-   "note": "no Tier1 found - see Watching"
+   "note": "Watching: ointment barrier product, no Tier1 found again"
   },
   {
    "title": "동국제약, 알레르기 유발물질 차단제 ‘코앤텍’ 10g 약국 출시",
@@ -6389,7 +6389,7 @@
    ],
    "fetched": "2026-11-21T08:53+09:00",
    "status": "dismissed",
-   "note": "no Tier1 found - see Watching"
+   "note": "Watching: ointment barrier product, no Tier1 found again"
   },
   {
    "title": "동국제약, 알레르기 유발 물질 차단제 '코앤텍' 신규 규격 약국 출시",
@@ -6406,7 +6406,7 @@
    ],
    "fetched": "2026-11-21T08:53+09:00",
    "status": "dismissed",
-   "note": "no Tier1 found - see Watching"
+   "note": "Watching: ointment barrier product, no Tier1 found again"
   },
   {
    "title": "동국제약, 알레르기 유발물질 차단 ‘코앤텍’ 10g 출시",
@@ -6423,7 +6423,7 @@
    ],
    "fetched": "2026-11-21T08:53+09:00",
    "status": "dismissed",
-   "note": "no Tier1 found - see Watching"
+   "note": "Watching: ointment barrier product, no Tier1 found again"
   },
   {
    "title": "CEO Brendan O'Grady estimates the market size for NS002 given the competitive environment with EpiPen, generic autoinjectors and neffy.   #Biotech #Nasax #SmallCap #Pharma #drugdelivery #NeedleFree $NSRX youtube.com/shorts/jkM2C...",
@@ -6682,7 +6682,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-23T08:28+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic/preclinical, no identifiable sponsor or card"
   },
   {
    "title": "Psychedelic Depression Treatments Are Gaining Attention – What Comes Next? - Blavity News",
@@ -6696,7 +6697,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-23T08:28+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "not intranasal / unrelated indication"
   },
   {
    "title": "Our Guide to the 2026 Giving Season: Part 1 - The Globe and Mail",
@@ -6710,7 +6712,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-23T08:28+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "Measles and whooping cough are making a comeback ᐉ News from Fakti.bg - Здраве - Fakti.bg",
@@ -6724,7 +6727,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-23T08:28+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "First drug for Lowe syndrome could soon reach clinical trials - Drug Discovery News",
@@ -6738,7 +6742,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-23T08:28+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "not intranasal / unrelated indication"
   },
   {
    "title": "Layoff Tracker: As part of sales reorganization, Novo will cut 215 employees at US HQ - BioSpace",
@@ -6752,7 +6757,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-23T08:28+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "Everest Medicines Limited (1952.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -6766,7 +6772,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-23T08:28+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "온열 스팀→독감·비염 완화…라이노, '차세대 세계일류상품' 선정 - 머니투데이 - 머니투데이",
@@ -6780,7 +6787,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-23T08:28+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "동국제약, 알레르기 차단제 ‘코앤텍’ 10g 약국 출시 - 컨슈머치",
@@ -6794,7 +6802,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-23T08:28+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Watching: ointment barrier product, no Tier1 found again"
   },
   {
    "title": "「治験のバイト」って何をするの？ 新しい薬が誕生するまでの道のりを薬剤師が解説してみた - Infoseek",
@@ -6808,7 +6817,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-23T08:28+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "南方财经全媒体集团 - 南方财经",
@@ -6822,7 +6832,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-23T08:28+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "FROM DEVICE SELECTION TO REGULATORY APPROVAL: ACCELERATING THE NEXT GENERATION OF INTRANASAL THERAPIES",
@@ -6841,7 +6852,8 @@
     "nasally"
    ],
    "fetched": "2026-11-23T08:28+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic device/packaging advertorial, no single event"
   },
   {
    "title": "MY STERINITY NASAL: ADVANCING PHARMACEUTICAL GLASS PACKAGING FOR NEXT-GENERATION INTRANASAL THERAPIES",
@@ -6858,7 +6870,8 @@
     "intranasal"
    ],
    "fetched": "2026-11-23T08:28+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic device/packaging advertorial, no single event"
   },
   {
    "title": "WHAT IT TAKES TO DELIVER TWO SPRAYS: LESSONS FROM COMMERCIAL BIDOSE™ PRODUCT DEVELOPMENT",
@@ -6876,7 +6889,8 @@
     "nasal delivery"
    ],
    "fetched": "2026-11-23T08:28+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic device/packaging advertorial, no single event"
   },
   {
    "title": "LTR Pharma builds US ED rollout momentum - The Australian",
@@ -6890,7 +6904,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "no new fact since Oct rollout, already on card"
   },
   {
    "title": "LTR Pharma Advances US Commercial Rollout of ROXUS Intranasal ED Treatment - Small Caps",
@@ -6906,7 +6921,8 @@
     "Intranasal"
    ],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "no new fact since Oct rollout, already on card"
   },
   {
    "title": "Senecio scandens Extract Relieves Murine Allergic Rhinitis and Balances Gut Microbiota - Bioengineer.org",
@@ -6920,7 +6936,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic/preclinical, no identifiable sponsor or card"
   },
   {
    "title": "Engineered Shigella Vesicles Co-Displaying ETEC Enterotoxin Protect Mice Against Shigella flexneri - Bioengineer.org",
@@ -6934,7 +6951,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic/preclinical, no identifiable sponsor or card"
   },
   {
    "title": "Wake Forest Gets $2M Grant for Alzheimer's Trial - Wisevoter",
@@ -6948,7 +6966,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "Nasal Epinephrine Powder for Anaphylaxis on the Horizon? - Medscape",
@@ -6964,7 +6983,8 @@
     "Nasal Epinephrine"
    ],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic review of tracked epinephrine nasal products, no new fact"
   },
   {
    "title": "When antidepressants don't help, could ketamine be an option? - Medical Xpress",
@@ -6978,7 +6998,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "Ozari Health Launches Prescription Peptides Online: BPC-157 Capsules and Injection, MOTS-C, Epithalon, TB-500 and Semax Nasal Spray From $209 a Month - The Manila Times",
@@ -6994,7 +7015,8 @@
     "Nasal Spray"
    ],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "Everest Medicines Limited (1952.HK) stock price, news, quote and history - Yahoo Finance UK",
@@ -7008,7 +7030,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "Lupin (NSEI:LUPIN) - Stock Analysis - Simply Wall St",
@@ -7022,7 +7045,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "New Netflix documentary does deep dive into Karen Read trial - CBS News",
@@ -7036,7 +7060,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "Eli Lilly Bets $20 Billion on M&A Pivot to Oncology, With Eight Cancer Drugs Set to Hit Market Within Five Years - BigGo Finance",
@@ -7050,7 +7075,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "Beyond the FTSE 100: Hikma (LSE:HIK) Raises Its Branded Outlook - Kalkine Media",
@@ -7064,7 +7090,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "Ozari Health Launches Prescription Peptides Online: BPC-157 - GlobeNewswire",
@@ -7078,7 +7105,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated corporate/wire press, not nasal"
   },
   {
    "title": "Tonix Pharmaceuticals Secures Third Major Commercial Payer - GlobeNewswire",
@@ -7092,7 +7120,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated corporate/wire press, not nasal"
   },
   {
    "title": "Altitude Behavioral Care Strengthens Access to Psychiatric Evaluations and Medication Management in Maryland - ACCESS Newswire",
@@ -7106,7 +7135,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated corporate/wire press, not nasal"
   },
   {
    "title": "Kymera Therapeutics to Announce KT-621 BROADEN2 Phase 2b Atopic Dermatitis Trial Results on November 23, 2026 - BioSpace",
@@ -7120,7 +7150,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "not intranasal / unrelated indication"
   },
   {
    "title": "Kymera Therapeutics Announces Positive Results from BROADEN2 Phase 2b Clinical Trial of KT-621, a First-in-Class, Oral STAT6 Degrader, in Patients with Moderate to Severe Atopic Dermatitis - BioSpace",
@@ -7134,7 +7165,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "not intranasal / unrelated indication"
   },
   {
    "title": "Tonix Pharmaceuticals Secures Third Major Commercial Payer Agreement for TONMYA®, Expanding Total Coverage to Approximately 190 Million Covered Lives (61% of Total U.S. Lives) - BioSpace",
@@ -7148,7 +7180,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated corporate/wire press, not nasal"
   },
   {
    "title": "일라이릴리 \"비만 다음은 항암제…8종 5년내 시판 가능\" - 연합뉴스",
@@ -7162,7 +7195,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Eli Lilly oncology pivot, not nasal"
   },
   {
    "title": "동국제약, 윤종신과 함께한 ‘인사돌’ 신규 TV광고 공개 - 주간한국",
@@ -7176,7 +7210,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Dong Kook Insadol ad, unrelated product"
   },
   {
    "title": "제약 신제품...동국제약 ‘코앤텍’ 10g 약국 출시 外 - 현대건강신문",
@@ -7190,7 +7225,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Watching: ointment barrier product, no Tier1 found again"
   },
   {
    "title": "\"알레르기 그만\"…동국제약, '코앤텍' 새용량 출시 - 뉴시스",
@@ -7204,7 +7240,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Watching: ointment barrier product, no Tier1 found again"
   },
   {
    "title": "코에 뿌리는 mRNA 신약, 알츠하이머병의 새로운 돌파구 될까 - 한국인터넷뉴스",
@@ -7220,7 +7257,8 @@
     "코에 뿌리는"
    ],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "[EIDSS 2026] 싱가포르 NCID, 코로나19 델타 변이 ‘통제된 인체감염시험(CHI)’ 성과 공개… \"차세대 백신 선별 가속\" - 아이알팜",
@@ -7234,7 +7272,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "凭借肥胖治疗药物登上全球制药市场顶峰的美国礼来公司表示，已将“抗癌药物”选定为下一阶段的增长动力，并让8种有望在未来5年内上市的新药候选物进入或接近后期临床阶段。礼来公司高级副总裁杰克·范纳尔登23日.. - 매일경제",
@@ -7248,7 +7287,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "康诺亚-B(02162)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
@@ -7262,7 +7302,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "Great conversation with Steve Rio of Enfold on 5-MeO-DMT phenomenology (for more on that, see @algekalipso.bsky.social), ROAs, reactivations, and Big Pharma! Competition running in the YT comments for the best brand name for intranasal mebufotenin benzoate.  youtu.be/Pl6vhp9J6Ao?",
@@ -7279,7 +7320,8 @@
     "intranasal"
    ],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "off-topic social post"
   },
   {
    "title": "ﾈﾌｨ=ｻｰﾝ🐭💜 4,000再生！  おめでとうございます！！！ 🎉🎉🎊🎊㊗️🎊🎊🎉🎉 (๑>◡<๑)b #再生回数お祝いの記録 #ネフィ一座  【NEFFY】オリジンが残響ヴァンデラー踊ってみた # にゃんはおテイメント # ネフィ一座 # vtuber # 踊ってみた",
@@ -7296,7 +7338,8 @@
     "NEFFY"
    ],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "off-topic social post"
   },
   {
    "title": "ﾈﾌｨ=ｻｰﾝ🐭💜 5,000再生！  おめでとうございます！！！ 🎉🎉🎊🎊㊗️🎊🎊🎉🎉 (๑>◡<๑)b #再生回数お祝いの記録 #ネフィ一座  【歌ってみた】怪獣/サカナクション Covered by NEFFY",
@@ -7313,7 +7356,8 @@
     "NEFFY"
    ],
    "fetched": "2026-11-24T12:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "off-topic social post"
   },
   {
    "title": "Intranasal mRNA-LNP Nose Drops Improve Memory in Alzheimer’s Mouse Models - The Scientist",
@@ -7329,7 +7373,8 @@
     "Intranasal"
    ],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic/preclinical, no identifiable sponsor or card"
   },
   {
    "title": "Veterinary Pathologists Identify Rare Intranasal Osteoblastic Osteosarcoma in a Captive Eurasian Lynx - Bioengineer.org",
@@ -7345,7 +7390,8 @@
     "Intranasal"
    ],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic/preclinical, no identifiable sponsor or card"
   },
   {
    "title": "Diazepam Nasal Spray Resolves Prolonged Seizures in Japanese Pediatric Phase 3 Trial - Bioengineer.org",
@@ -7361,7 +7407,8 @@
     "Nasal Spray"
    ],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "old Aculys Ph3 data, pre-dates jp-spydia launch"
   },
   {
    "title": "Amneal obtains European approval of Xolair biosimilar - Drug Store News",
@@ -7375,7 +7422,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "not intranasal / unrelated indication"
   },
   {
    "title": "New developments in universal flu vaccine via nasal spray - Medical Xpress",
@@ -7391,7 +7439,8 @@
     "nasal spray"
    ],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic/preclinical, no identifiable sponsor or card"
   },
   {
    "title": "The truth about cold and flu tablets – and what to take instead - The Independent",
@@ -7405,7 +7454,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic consumer cold/flu advice article"
   },
   {
    "title": "U.S. pharmaceutical company Eli Lilly and Company, which has risen to the top of the global pharmace.. - 매일경제",
@@ -7419,7 +7469,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "Novel Targeted Therapies Show Promise for Chronic Cough in Fibrotic Lung Diseases - Bioengineer.org",
@@ -7433,7 +7484,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic/preclinical, no identifiable sponsor or card"
   },
   {
    "title": "UK Regulators Launch AI Mental Health Safety Programme as Chatbot Use Grows - fish4news.co.uk",
@@ -7447,7 +7499,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "Distinct Brain Activity Changes from LSD, Psilocybin, and 2C-B Persist for Up to a Week - Inkorr",
@@ -7461,7 +7514,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "Engineered Nanoparticles Cross Blood-Brain Barrier to Target Alzheimer’s Disease Pathologies - Bioengineer.org",
@@ -7475,7 +7529,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic/preclinical, no identifiable sponsor or card"
   },
   {
    "title": "Aptar Announces Leadership Transition for Beauty Segment - Quantisnow",
@@ -7489,7 +7544,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "Polyrizon Signs Definitive Agreement to Acquire a Leading Global Private Aviation Company - GlobeNewswire",
@@ -7505,7 +7561,8 @@
     "Polyrizon"
    ],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "corporate aviation diversification, unrelated to PL-14"
   },
   {
    "title": "NeOnc Announces FDA Agreement on Single Study Design and Accelerated Approval Pathway for NEO212 - GlobeNewswire",
@@ -7519,7 +7576,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NEO212 is oral, not intranasal"
   },
   {
    "title": "Amphastar Pharmaceuticals to Present at the Piper Sandler 38th Annual Healthcare Conference - PR Newswire",
@@ -7533,7 +7591,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "BlinkRx Welcomes Former Congressman Cedric Richmond to Board of Directors - Business Wire",
@@ -7547,7 +7606,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "Upstream Bio to Participate in Upcoming Investor Conferences - November 24, 2026 - BioSpace",
@@ -7561,7 +7621,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "[알레르기 차단]동국제약, 알레르기 비염 관리 돕는 ‘코앤텍’ 10g 출시 - 전국뉴스",
@@ -7575,7 +7636,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Watching: ointment barrier product, no Tier1 found again"
   },
   {
    "title": "＂비만약 다음은 항암제＂…5년 내 8종 출시 노린다 - 한국경제TV",
@@ -7589,7 +7651,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Eli Lilly oncology pivot, not nasal"
   },
   {
    "title": "기존 항우울제 효과 없는 난치성 우울증, 케타민 치료 대안으로 주목 - 메디컬투데이",
@@ -7603,7 +7666,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "성인 급성 비부비동염, 2025 최신 진단·관리 가이드라인 핵심 요약 : 학술 - 의약일보",
@@ -7617,7 +7681,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "フルミストにエフルエルダ、インフルエンザワクチンの特徴や供給状況は - 日経メディカル",
@@ -7633,7 +7698,8 @@
     "フルミスト"
    ],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "感冒擤鼻涕有竅門 專家教你5招 - 大紀元",
@@ -7647,7 +7713,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "Polyrizon Signs Definitive Agreement to Acquire a Leading Global Private Aviation Company",
@@ -7663,7 +7730,8 @@
     "Polyrizon"
    ],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "corporate aviation diversification, unrelated to PL-14"
   },
   {
    "title": "ﾈﾌｨ=ｻｰﾝ🐭💜 6,000再生！  おめでとうございます！！！ 🎉🎉🎊🎊㊗️🎊🎊🎉🎉 (๑>◡<๑)b #再生回数お祝いの記録 #ネフィ一座  【歌ってみた】怪獣/サカナクション Covered by NEFFY",
@@ -7680,7 +7748,8 @@
     "NEFFY"
    ],
    "fetched": "2026-11-25T11:09+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "off-topic social post"
   },
   {
    "title": "Clinical Commentary-Intranasal Ketamine - University of Colorado Anschutz",
@@ -7696,7 +7765,8 @@
     "Intranasal"
    ],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "Expert tips for parents as flu activity hits 'very high' levels in 2 states - ABC7 New York",
@@ -7710,7 +7780,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "Triple Helix Science reports first Yamanaka-factor gene therapy delivered into the human brain - Ventura County Star",
@@ -7724,7 +7795,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "not intranasal / unrelated indication"
   },
   {
    "title": "Polyrizon Signs Definitive Agreement to Acquire a Leading Global Private Aviation Company - The Manila Times",
@@ -7740,7 +7812,8 @@
     "Polyrizon"
    ],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "corporate aviation diversification, unrelated to PL-14"
   },
   {
    "title": "Allergic Rhinitis Associates With Small Airway Dysfunction in Severe Asthma Patients - Bioengineer.org",
@@ -7754,7 +7827,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic/preclinical, no identifiable sponsor or card"
   },
   {
    "title": "Compass filed its psilocybin depression drug for FDA approval. What’s next? - Healthcare Brew",
@@ -7768,7 +7842,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "not intranasal / unrelated indication"
   },
   {
    "title": "Corticosteroid Nasal Sprays Market To 2035: Growth Supported by Allergy Demand - News and Statistics - IndexBox",
@@ -7782,7 +7857,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "market-size/content-farm report, out of scope"
   },
   {
    "title": "Detroit Free Press. . Details in an FDA warning letter issued to the airline catering company, DO&CO Aktiengesellschaft, cite listeria findings at metro Detroit facilities. - Facebook",
@@ -7796,7 +7872,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "Cipla, Teva Get USFDA Nod for Generic Flovent HFA Inhaler - Rediff MoneyWiz",
@@ -7810,7 +7887,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "not intranasal / unrelated indication"
   },
   {
    "title": "Viatris (Nasdaq:VTRS) - Stock Analysis - Simply Wall St",
@@ -7824,7 +7902,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "Lupin (BSE:500257) Stock Forecast & Analyst Predictions - Simply Wall St",
@@ -7838,7 +7917,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "Tufts Medical Center Enrolls First Patient in Phase 2 Meningioma Trial - Oncodaily",
@@ -7852,7 +7932,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "not intranasal / unrelated indication"
   },
   {
    "title": "Faculty of Pharmacy and Food Sciences - UB - Universitat de Barcelona",
@@ -7866,7 +7947,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "One Phase 3 trial met its main goal and three fell short. Vistagen (VTGN) outlines a possible new trial. - Stock Titan",
@@ -7882,7 +7964,8 @@
     "Vistagen"
    ],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate coverage of fasedienol Type C meeting, already reflected"
   },
   {
    "title": "Oragenics, Inc. Announces One-for-Six and One-Half (1-for-6.5) Reverse Stock Split - GlobeNewswire",
@@ -7896,7 +7979,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "Fierce Biotech Fundraising Tracker '26: Ritzey reveals $112.5M; VitriVax scores $87M - Fierce Biotech",
@@ -7910,7 +7994,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "Desentum announces successful outcome of Phase 2 trial with its short-course birch pollen allergen immunotherapy demonstrating persistent clinical symptom reduction - BioSpace",
@@ -7924,7 +8009,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "subcutaneous immunotherapy, not intranasal"
   },
   {
    "title": "Finnish biotech delivers durable symptom relief in phase 2 birch pollen allergy trial - Fierce Biotech",
@@ -7938,7 +8024,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "subcutaneous immunotherapy, not intranasal"
   },
   {
    "title": "GSK eyes approval filings after asthma med Exdensur scores in rare vascular disease - Fierce Pharma",
@@ -7952,7 +8039,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "biologic add-on, not itself intranasal"
   },
   {
    "title": "Oragenics, Inc. Announces One-for-Six and One-Half (1-for-6.5) Reverse Stock Split - BioSpace",
@@ -7966,7 +8054,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "5 biotechs poised to take the IPO plunge - BioSpace",
@@ -7980,7 +8069,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "GSK Bolsters Ultra-Long-Acting Biologic Portfolio With Encouraging Trial Win - TradingView",
@@ -7994,7 +8084,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "not intranasal / unrelated indication"
   },
   {
    "title": "코르티코스테로이드 비강 스프레이 시장 2035년 전망: 알레르기 수요가 성장 견인 - 뉴스 및 통계 - IndexBox",
@@ -8010,7 +8101,8 @@
     "비강 스프레이"
    ],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "market-size/content-farm report, out of scope"
   },
   {
    "title": "2035년 부비동 완화제 시장 전망: 프리미엄 비강 스프레이와 천연 제형이 성장 견인 - IndexBox",
@@ -8026,7 +8118,8 @@
     "비강 스프레이"
    ],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "market-size/content-farm report, out of scope"
   },
   {
    "title": "동국제약, 겨울철 비염 관리 돕는 코앤텍 출시 - 우먼스토리뉴스",
@@ -8040,7 +8133,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Watching: ointment barrier product, no Tier1 found again"
   },
   {
    "title": "多空辩论更新：君实生物JS207联合JS212推进至II期，管线兑现与盈利质量分歧 - 证券之星",
@@ -8054,7 +8148,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "not intranasal / unrelated indication"
   },
   {
    "title": "皮质类固醇鼻喷雾剂市场展望2035：过敏需求支撑增长 - 新闻和统计 - IndexBox",
@@ -8070,7 +8165,8 @@
     "鼻喷"
    ],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "market-size/content-farm report, out of scope"
   },
   {
    "title": "赛诺菲‌410亿美元‌收购Insmed：拿下Brinsupri等三款呼吸系统资产，交易预计2027年上半年完成 - 摩熵医药",
@@ -8084,7 +8180,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "not intranasal / unrelated indication"
   },
   {
    "title": "SPRY收涨7.41%，成交额802万美元 - 新浪财经",
@@ -8098,7 +8195,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "SARS-CoV-2 Neuronal Infection in Mice: In K18-hACE2 mice, virus replicated widely in neurons with little cell death, but triggered antiviral responses and signs of altered neuronal function. Preprint. www.biorxiv.org/content/10.6...",
@@ -8115,7 +8213,8 @@
     "intranasal"
    ],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic/preclinical, no identifiable sponsor or card"
   },
   {
    "title": "The MMR vaccine since it is intramuscular vaccine, and not intranasal like Flumist, has little evidence for sufficient viral replication in the nasal mucosa - in 20 children vaccinated, 5 had measles mRNA detected by nasal swab, and only one had enough to sequence the genome. PMC",
@@ -8133,7 +8232,8 @@
     "intranasal"
    ],
    "fetched": "2026-11-26T10:43+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic/preclinical, no identifiable sponsor or card"
   },
   {
    "title": "Sydney Study Tests Nasal mRNA-LNP in Aging Mice - CASRAI",
@@ -8147,7 +8247,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-27T10:38+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic/preclinical, no identifiable sponsor or card"
   },
   {
    "title": "Study Finds Intranasal CBD Reduces Chronic Sinus Inflammation Without Side Effects - The Marijuana Herald",
@@ -8163,7 +8264,8 @@
     "Intranasal"
    ],
    "fetched": "2026-11-27T10:38+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic/preclinical, no identifiable sponsor or card"
   },
   {
    "title": "VistaGen Therapeutics Unveils New Corporate Presentation and Pipeline - TipRanks",
@@ -8179,7 +8281,8 @@
     "VistaGen"
    ],
    "fetched": "2026-11-27T10:38+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "led to fasedienol Type C meeting update"
   },
   {
    "title": "Lupin Gets US FDA Approval for Single-Dose Dalbavancin Injection - marketscreener.com",
@@ -8193,7 +8296,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-27T10:38+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "not intranasal / unrelated indication"
   },
   {
    "title": "How Did the REZENOPY Launch Shape Scienture (NASDAQ:SCNX) Revenue? - Kalkine Media",
@@ -8209,7 +8313,8 @@
     "REZENOPY"
    ],
    "fetched": "2026-11-27T10:38+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate REZENOPY revenue analysis, already on scienture-rezenopy card"
   },
   {
    "title": "Moderna vs. Pfizer: Which Vaccine Stock Offers More Upside? - TradingView",
@@ -8223,7 +8328,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-27T10:38+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "Cipla, Teva win FDA nod asthma inhaler Flovent - ETPharma",
@@ -8237,7 +8343,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-27T10:38+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "not intranasal / unrelated indication"
   },
   {
    "title": "동국제약. 알레르기 유발물질 차단제 ‘코앤텍’, 용량 25% 늘려 출시 - 경향신문",
@@ -8251,7 +8358,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-27T10:38+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Watching: ointment barrier product, no Tier1 found again"
   },
   {
    "title": "KOMSTA, 한의대생 대상 임상강의 개최 > 뉴스 - 한의신문",
@@ -8265,7 +8373,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-27T10:38+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "대한간호학회 공식 출범…글로벌 간호 교육·임상 실무 표준화 시동 : 학술 - 의약일보",
@@ -8279,7 +8388,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-27T10:38+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "竹丸投手、浦田選手のハンドパペットを発売 - 読売巨人軍公式サイト",
@@ -8293,7 +8403,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-27T10:38+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "鼻喷转复、院外自行给药：云顶新耀星必妥全国首方落地，PSVT 院外急性发作管理迈入新阶段 - 新浪财经",
@@ -8309,7 +8420,8 @@
     "鼻喷"
    ],
    "fetched": "2026-11-27T10:38+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "could not open qualifying source for \"first prescription\" claim"
   },
   {
    "title": "계절성 독감백신, 소 유래 H5N1 억제",
@@ -8325,7 +8437,8 @@
     "비강 분무"
    ],
    "fetched": "2026-11-27T10:38+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "link.springer.com/article/10.1...",
@@ -8342,7 +8455,8 @@
     "Intranasal"
    ],
    "fetched": "2026-11-27T10:38+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic/preclinical, no identifiable sponsor or card"
   },
   {
    "title": "Tiziana Life Sciences Reports Favorable Safety and Tolerability of Intranasal Foralumab After 48.1 Patient-Years of Exposure - Quiver Quantitative",
@@ -8360,7 +8474,8 @@
     "Tiziana"
    ],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "foralumab card updated: 48.1 patient-yr DSUR"
   },
   {
    "title": "Intranasal foralumab shows strong safety profile in 48.1 patient-years, boosting Tiziana's CNS disease trials. - Pluang",
@@ -8378,7 +8493,8 @@
     "foralumab"
    ],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate/lead coverage of foralumab DSUR, already reflected"
   },
   {
    "title": "Tiziana Life Sciences reports no serious adverse events in foralumab safety update to FDA - grafa.com",
@@ -8395,7 +8511,8 @@
     "foralumab"
    ],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate/lead coverage of foralumab DSUR, already reflected"
   },
   {
    "title": "Tiziana Files FDA Safety Update Reporting No Serious Drug-Related Events for Intranasal Foralumab - TipRanks",
@@ -8413,7 +8530,8 @@
     "Tiziana"
    ],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "foralumab card updated: 48.1 patient-yr DSUR"
   },
   {
    "title": "Competitive Analysis of the Nasal Mucosa Therapeutics Market: - openPR.com",
@@ -8427,7 +8545,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "market-size/content-farm report, out of scope"
   },
   {
    "title": "Tiziana Life Sciences reports no drug-related serious adverse events in foralumab filing - Mugglehead Investment Magazine",
@@ -8444,7 +8563,8 @@
     "foralumab"
    ],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate/lead coverage of foralumab DSUR, already reflected"
   },
   {
    "title": "Lupin Limited Announces U.S. FDA Approval And Launch Of Sitagliptin Tablets USP In The United States - www.marketscreener.com",
@@ -8458,7 +8578,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "not intranasal / unrelated indication"
   },
   {
    "title": "Heart Failure Care AHA Taps Pharmacists for IMPLEMENT-EF - Pharmacy Practice News",
@@ -8472,7 +8593,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "Layoff Tracker: Capricor could lay off hundreds in wake of FDA rejection - BioSpace",
@@ -8486,7 +8608,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "not intranasal / unrelated indication"
   },
   {
    "title": "MedWatch: FDA Safety Information & Adverse Event Reporting Program - U.S. Food and Drug Administration (.gov)",
@@ -8500,7 +8623,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "Tiziana Life Sciences Files Updated Foralumab Annual Safety - GlobeNewswire",
@@ -8517,7 +8641,8 @@
     "Tiziana"
    ],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "foralumab card updated: 48.1 patient-yr DSUR"
   },
   {
    "title": "Pharmaceuticals News - GlobeNewswire",
@@ -8531,7 +8656,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "Healthcare News - GlobeNewswire",
@@ -8545,7 +8671,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "Biotechnology Press Release News - GlobeNewswire",
@@ -8559,7 +8686,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "Tiziana Life Sciences Files Updated Foralumab Annual Safety Report with FDA Confirming Favorable Safety and Tolerability Profile - BioSpace",
@@ -8576,7 +8704,8 @@
     "Tiziana"
    ],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "foralumab card updated: 48.1 patient-yr DSUR"
   },
   {
    "title": "뇌전증 응급치료제, 제형 다양화 필요…\"병원 밖 투여도 중요\" - 메디파나뉴스",
@@ -8590,7 +8719,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic review of seizure rescue formulations, no specific new product"
   },
   {
    "title": "추운 날씨에 발생하는 부비동염: 자가 치료 습관의 대가. - Vietnam.vn",
@@ -8604,7 +8734,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "1类创新药星必妥®（艾曲帕米鼻喷雾剂）在阿里健康全渠道上架 - 新浪财经",
@@ -8620,7 +8751,8 @@
     "鼻喷"
    ],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "could not open qualifying source for \"first prescription\" claim"
   },
   {
    "title": "“急救鼻喷”星必妥开出全国首张处方，云顶新耀引领创新药可及 - 新浪网",
@@ -8636,7 +8768,8 @@
     "鼻喷"
    ],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "could not open qualifying source for \"first prescription\" claim"
   },
   {
    "title": "云顶新耀心血管领域首款创新药进入临床应用 - zqrb.cn",
@@ -8650,7 +8783,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "could not open qualifying source for \"first prescription\" claim"
   },
   {
    "title": "心跳突然狂飙，有随身自救药了 - 上观新闻",
@@ -8664,7 +8798,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "could not open qualifying source for Everest/etripamil claim"
   },
   {
    "title": "$TLSA — Foreign Issuer Report  Tiziana Life Sciences filed a 6-K clinical update on its intranasal foralumab program across five indications, disclosing patient counts and cumulative exposure rather than financial results. The largest exposure is in the na-SPMS Expanded Access Pr",
@@ -8683,7 +8818,8 @@
     "intranasal"
    ],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate/lead coverage of foralumab DSUR, already reflected"
   },
   {
    "title": "#TLSA Tiziana Life Sciences Files Updated Foralumab Annual Safety Report with FDA Confirming Favorable Safety and Tolerability P…  https://www.stocktitan.net/news/TLSA/tiziana-life-sciences-files-updated-foralumab-annual-safety-report-u02w976c4gaj.html?utm_source=stocktitan-blues",
@@ -8703,7 +8839,8 @@
     "tiziana"
    ],
    "fetched": "2026-11-28T10:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "social lead, led to Tier1 SEC 6-K; foralumab updated"
   },
   {
    "title": "Da Vinci Health Center Announces Interventional Psychiatry Program for Adults in Garden City - Benzinga",
@@ -8717,7 +8854,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-29T08:31+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/corporate chatter unrelated to nasal pipeline"
   },
   {
    "title": "England Opens 6,000 Pharmacies for Child Flu Vaccine Rollout - https://streamlinefeed.co.ke/",
@@ -8731,7 +8869,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-29T08:31+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "Shoppers swear by the £7.40 nasal spray that claims to stop colds before they start, and it’s on offer - LADbible",
@@ -8747,7 +8886,8 @@
     "nasal spray"
    ],
    "fetched": "2026-11-29T08:31+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   },
   {
    "title": "GSK’s Hibsago approved in China - The Pharma Letter",
@@ -8761,7 +8901,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-29T08:31+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "bepirovirsen (hep B), not nasal"
   },
   {
    "title": "星必妥开出全国首方 云顶新耀心血管领域首款创新药开启临床应用 - 东方财富",
@@ -8775,7 +8916,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-29T08:31+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "could not open qualifying source for \"first prescription\" claim"
   },
   {
    "title": "www.linkedin.com/pulse/united...",
@@ -8792,7 +8934,8 @@
     "Intranasal"
    ],
    "fetched": "2026-11-29T08:31+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer/general-interest, not a pipeline event"
   }
  ],
  "updated": "2026-11-29T08:31+09:00"

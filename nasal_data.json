@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-23",
+ "asOf": "2026-11-30",
  "lanes": [
   {
    "id": "market",
@@ -402,10 +402,10 @@
     "ko": "3상 (실패)"
    },
    "now": {
-    "en": "Oct 2026: Vistagen cut 31% of staff but kept core capabilities for a US registration-directed Phase 3 of fasedienol, its retained lead program.",
-    "ko": "2026년 10월: Vistagen이 인력 31%를 감축했으나 주력 프로그램인 fasedienol의 미국 허가지향 3상 핵심 역량은 유지."
+    "en": "Nov 2026 [found late]: After a Type C meeting, FDA gave Vistagen constructive feedback on using the Liebowitz Social Anxiety Scale as the primary endpoint for fasedienol's planned new Phase 3 trial.",
+    "ko": "2026년 11월[늦게 발견]: Type C 미팅 후 FDA는 Vistagen에 fasedienol의 새로운 3상 계획에서 Liebowitz 사회불안척도(LSAS)를 1차 평가변수로 사용하는 데 대해 긍정적 피드백을 제공했다."
    },
-   "lastMove": "2026-10",
+   "lastMove": "2026-11",
    "trials": [
     {
      "nct": "NCT06615557",
@@ -437,11 +437,16 @@
    ],
    "noTrial": null,
    "src": {
-    "label": "Vistagen Form 8-K, Item 2.05 (SEC, 26 Oct 2026)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001411685/000162828026068627/vtgn-20261026.htm"
+    "label": "Vistagen regulatory update (9 Nov 2026), via Pharmacally",
+    "url": "https://pharmacally.com/?p=27896"
    },
-   "checked": "2026-11-09",
+   "checked": "2026-11-30",
    "history": [
+    {
+     "date": "2026-11-09",
+     "change": "now updated [found late]: Oct 2026 31% workforce cut -> Nov 2026 FDA Type C meeting gave positive feedback on LSAS endpoint for a planned new Phase 3 (overall SAD, not only acute)",
+     "src": "https://pharmacally.com/?p=27896"
+    },
     {
      "date": "2026-11-09",
      "change": "now updated: Aug 2026 repeat-dose Ph2 miss -> Oct 2026 31% workforce cut; fasedienol retained as lead program for US registration-directed Phase 3 [found late]",
@@ -524,8 +529,8 @@
     "ko": "2a상"
    },
    "now": {
-    "en": "Nov 2026: INFORM-MS Phase 2a (n=48) hit its primary endpoint - 50µg reduced TSPO PET microglial activation vs placebo (p=0.0168); 100µg and EDSS showed no significant change.",
-    "ko": "2026년 11월: INFORM-MS 2a상(48명)이 1차 평가변수를 달성 - 50µg이 위약 대비 TSPO PET 미세교세포 활성화를 감소(p=0.0168); 100µg과 EDSS는 유의한 변화 없음."
+    "en": "Nov 2026: Tiziana's annual DSUR to the FDA reported 48.1 patient-years of intranasal foralumab exposure (up from 37.4), with no drug-related serious adverse events across naSPMS, Alzheimer's, MSA and ALS.",
+    "ko": "2026년 11월: Tiziana의 연례 DSUR이 FDA에 비강 포랄루맙 누적 노출 48.1인년(이전 37.4인년에서 증가)을 보고했고, 이차진행형 MS·알츠하이머·MSA·ALS 전반에서 약물 관련 중대 이상반응은 없었다."
    },
    "lastMove": "2026-11",
    "trials": [
@@ -559,11 +564,16 @@
    ],
    "noTrial": null,
    "src": {
-    "label": "Tiziana INFORM-MS topline release via Finviz (2 Nov 2026)",
-    "url": "https://finviz.com/news/413021/tiziana-announces-positive-topline-results-from-phase-2a-inform-ms-trial-of-intranasal-foralumab-in-non-active-secondary-progressive-multiple-sclerosis"
+    "label": "Tiziana Life Sciences Form 6-K (SEC, 27 Nov 2026)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026124334/ea0313701-6k_tiziana.htm"
    },
-   "checked": "2026-11-16",
+   "checked": "2026-11-30",
    "history": [
+    {
+     "date": "2026-11-27",
+     "change": "now updated: Nov 2026 INFORM-MS Phase 2a topline -> Nov 2026 annual DSUR filed with FDA (48.1 patient-years exposure, up from 37.4; no drug-related SAEs)",
+     "src": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026124334/ea0313701-6k_tiziana.htm"
+    },
     {
      "date": "2026-11-09",
      "change": "now updated: Sep-Oct 2026 last-visit/enrollment status -> Nov 2026 INFORM-MS Phase 2a topline (50µg hit primary imaging endpoint p=0.0168; 100µg did not)",
@@ -1168,7 +1178,7 @@
     "label": "ClinicalTrials.gov NCT06816433",
     "url": "https://clinicaltrials.gov/study/NCT06816433"
    },
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "inp105",
@@ -1290,7 +1300,7 @@
     "label": "PharnexCloud (CDE acceptance, 2025-12-05)",
     "url": "https://www.pharnexcloud.com/zixun/zcsp_256033"
    },
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "trudhesa",
@@ -1342,7 +1352,7 @@
     "label": "Trudhesa.com (© 2026 Impel Pharmaceuticals)",
     "url": "https://www.trudhesa.com/"
    },
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "atzumi",
@@ -1464,7 +1474,7 @@
     "label": "PharnexCloud (CDE filing data, reported 11 Nov 2026)",
     "url": "https://www.pharnexcloud.com/zixun/zcsp_391442"
    },
-   "checked": "2026-11-23",
+   "checked": "2026-11-30",
    "history": [
     {
      "date": "2026-11-16",
@@ -1516,7 +1526,7 @@
     "label": "Cosette Pharmaceuticals press release via BioSpace (8 Apr 2026)",
     "url": "https://www.biospace.com/press-releases/cosette-pharmaceuticals-expands-branded-portfolio-through-acquisition-of-sympazan-and-additional-products-from-assertio"
    },
-   "checked": "2026-11-23",
+   "checked": "2026-11-30",
    "history": [
     {
      "date": "2026-11-23",
@@ -1740,7 +1750,7 @@
     "label": "ChemLinked: China new drug approvals, Aug 2023",
     "url": "https://baipharm.chemlinked.com/news/monthly-report-new-drug-approvals-in-china-august-2023"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30"
   },
   {
    "id": "purity-dexmed",
@@ -1785,7 +1795,7 @@
     "label": "ChemLinked: China new drug approvals, Apr 2024",
     "url": "https://baipharm.chemlinked.com/news/monthly-report-new-drug-approvals-in-china-april-2024"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30"
   },
   {
    "id": "kovanaze",
@@ -1830,7 +1840,7 @@
     "label": "DrugPatentWatch: Kovanaze",
     "url": "https://www.drugpatentwatch.com/p/tradename/KOVANAZE"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30"
   },
   {
    "id": "narcan",
@@ -1875,7 +1885,7 @@
     "label": "Emergent release via Barchart (2026-02-12)",
     "url": "https://www.barchart.com/story/news/195102/emergent-biosolutions-receives-u-s-fda-approval-of-supplemental-new-drug-application-snda-for-narcan-nasal-spray-multipacks"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30"
   },
   {
    "id": "rextovy",
@@ -1920,7 +1930,7 @@
     "label": "FDA press announcement 2026-06-16",
     "url": "https://www.fda.gov/news-events/press-announcements/fda-broadens-access-over-counter-naloxone-nasal-spray-opioid-overdose"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30"
   },
   {
    "id": "kloxxado",
@@ -1965,7 +1975,7 @@
     "label": "Hikma release (2025-03-20)",
     "url": "https://hikma.com/media/rqmldjhy/kloxxado-approved-by-health-canada-20-mar-2025.pdf"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30"
   },
   {
    "id": "rivive",
@@ -2010,7 +2020,7 @@
     "label": "Drug Topics (shipping, Dec 2023)",
     "url": "https://www.drugtopics.com/view/harm-reduction-therapeutics-begins-shipping-otc-naloxone-nasal-spray"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30"
   },
   {
    "id": "opvee",
@@ -2071,7 +2081,7 @@
     "label": "NY Attorney General press release (2025)",
     "url": "https://ag.ny.gov/press-release/2025/attorney-general-james-stops-misleading-marketing-unauthorized-opioid-overdose"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30"
   },
   {
    "id": "orexo-izipry",
@@ -2103,20 +2113,27 @@
     "ko": "NDA 재제출"
    },
    "now": {
-    "en": "Orexo resubmitted the IZIPRY NDA on 29 Sep 2026, answering the July 2024 CRL; FDA acceptance pending.",
-    "ko": "Orexo는 2024년 7월 CRL에 대응해 2026년 9월 29일 IZIPRY NDA를 재제출했으며, FDA 접수 여부는 아직 발표되지 않았다."
+    "en": "Oct 2026 [found late]: FDA accepted Orexo's resubmitted IZIPRY NDA for review, addressing the Jul 2024 CRL; PDUFA target action date set for 29 Mar 2027.",
+    "ko": "2026년 10월[늦게 발견]: FDA가 Orexo의 IZIPRY 재제출 NDA를 심사 접수(2024년 7월 CRL 보완); PDUFA 목표 심사일은 2027년 3월 29일로 설정됐다."
    },
-   "lastMove": "2026-09",
+   "lastMove": "2026-10",
    "trials": [],
    "noTrial": {
     "en": "PK/human-factors program; no ClinicalTrials.gov record found under Orexo",
     "ko": "PK·사용적합성 시험 중심; Orexo 명의 ClinicalTrials.gov 기록 없음"
    },
    "src": {
-    "label": "Orexo release (2026-09-29)",
-    "url": "https://www.inderes.se/en/releases/orexo-resubmits-nda-for-iziprytm-to-the-fda-a-high-dose-rescue-medication-for-opioid-overdose"
+    "label": "Orexo FDA acceptance release, mirrored by Inderes (29 Oct 2026)",
+    "url": "https://www.inderes.dk/releases/orexo-announces-fda-acceptance-of-iziprytm-nda-resubmission-for-review"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30",
+   "history": [
+    {
+     "date": "2026-10-29",
+     "change": "now updated [found late]: Sep 2026 NDA resubmission filed -> Oct 2026 FDA accepted resubmission for review, PDUFA 29 Mar 2027",
+     "src": "https://www.inderes.dk/releases/orexo-announces-fda-acceptance-of-iziprytm-nda-resubmission-for-review"
+    }
+   ]
   },
   {
    "id": "neffy",
@@ -2243,7 +2260,7 @@
     "label": "Bryn release (2025-06-25)",
     "url": "https://www.santelog.com/actualites-sante-nasdaq/bryn-pharma-announces-first-participant-dosed-pkpd-trial-upgraded-nasal"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30"
   },
   {
    "id": "orexo-ox640",
@@ -2275,20 +2292,27 @@
     "ko": "IND 승인"
    },
    "now": {
-    "en": "FDA accepted the OX640 IND in Sep 2026; pivotal program to start Q4 2026, NDA targeted for 2028.",
-    "ko": "2026년 9월 FDA가 OX640 IND를 승인했으며, 4분기에 허가용 임상을 시작해 2028년 NDA 제출을 목표로 한다."
+    "en": "Nov 2026 [found late]: At ACAAI, OX640 retained >98% R-epinephrine potency after 1-year accelerated aging vs 55% for an autoinjector and 66% for a liquid nasal spray; FDA IND accepted Sep 2026.",
+    "ko": "2026년 11월[늦게 발견]: ACAAI에서 OX640은 1년 가속노화 후에도 R-에피네프린 효능 98% 이상을 유지(오토인젝터 55%, 액상 비강 스프레이 66%); FDA IND는 2026년 9월 승인됨."
    },
-   "lastMove": "2026-09",
+   "lastMove": "2026-11",
    "trials": [],
    "noTrial": {
     "en": "Earlier PK studies not found on ClinicalTrials.gov",
     "ko": "이전 PK 시험은 ClinicalTrials.gov에서 확인되지 않음"
    },
    "src": {
-    "label": "News-Medical (Orexo release, 2026-09-15)",
-    "url": "https://www.news-medical.net/news/20260915/Orexo-announces-FDA-acceptance-of-Investigational-New-Drug-(IND)-application-for-OX640-for-the-treatment-of-anaphylaxis.aspx"
+    "label": "Orexo ACAAI presentation release, mirrored by Inderes (13 Nov 2026)",
+    "url": "https://www.inderes.dk/releases/new-ox640-data-presented-at-acaai-demonstrate-rapid-achievement-of-clinically-meaningful-epinephrine-levels-and-enhanced-stability"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30",
+   "history": [
+    {
+     "date": "2026-11-13",
+     "change": "now updated [found late]: Sep 2026 FDA IND acceptance -> Nov 2026 ACAAI stability data (>98% potency retained at 1yr vs 55%/66% comparators)",
+     "src": "https://www.inderes.dk/releases/new-ox640-data-presented-at-acaai-demonstrate-rapid-achievement-of-clinically-meaningful-epinephrine-levels-and-enhanced-stability"
+    }
+   ]
   },
   {
    "id": "nasus-fmxin002",
@@ -2487,7 +2511,7 @@
     "label": "AstraZeneca US, 14 Sep 2026",
     "url": "https://www.astrazeneca-us.com/media/articles/2026/FLUMIST-Influenza-Vaccine-Live-Intranasal-Now-Available-in-the-US-for-the-2026-2027-Flu-Season.html"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30"
   },
   {
    "id": "fluenz-eu",
@@ -2532,7 +2556,7 @@
     "label": "EMA Fluenz variation assessment report (Jun 2026)",
     "url": "https://www.ema.europa.eu/en/documents/variation-report/fluenz-vr-0000302352-epar-assessment-report-variation_en.pdf"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30"
   },
   {
    "id": "bcht-nasal-laiv",
@@ -2645,7 +2669,7 @@
     "label": "Absolutely Maybe NextGen vax update, 30 Apr 2026",
     "url": "https://absolutelymaybe.plos.org/2026/04/30/another-intranasal-covid-vaccine-starting-in-the-us-nextgen-vax-monthly-update/"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30"
   },
   {
    "id": "pneucolin",
@@ -2700,7 +2724,7 @@
     "label": "Lancet Respir Med Phase 3 dNS1-RBD (PMC)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10682370/"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30"
   },
   {
    "id": "sputnik-nasal",
@@ -2752,7 +2776,7 @@
     "label": "Interfax, 1 Apr 2022",
     "url": "https://interfax.com/newsroom/top-stories/77736/"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30"
   },
   {
    "id": "cvxga",
@@ -2813,7 +2837,7 @@
     "label": "ClinicalTrials.gov NCT06742281",
     "url": "https://clinicaltrials.gov/study/NCT06742281"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30"
   },
   {
    "id": "castlevax-cvax01",
@@ -2865,7 +2889,7 @@
     "label": "Absolutely Maybe NextGen vax update, 29 Jul 2026",
     "url": "https://absolutelymaybe.plos.org/2026/07/29/bumper-month-of-clinical-trial-news-to-ring-out-this-vax-series/"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30"
   },
   {
    "id": "ocu500",
@@ -2988,7 +3012,7 @@
     "label": "Global Health Technologies Coalition - BARDA COVID-19",
     "url": "https://www.ghtcoalition.org/impact-stories/barda-covid-19"
    },
-   "checked": "2026-10-26"
+   "checked": "2026-11-30"
   },
   {
    "id": "codavax-rsv",
@@ -5975,7 +5999,7 @@
     "url": "https://www.biopharmawatch.com/news/SCNX/scienture-q3-2026-results-revenue-growth"
    },
    "added": "2026-10-26",
-   "checked": "2026-11-23",
+   "checked": "2026-11-30",
    "history": [
     {
      "date": "2026-11-23",
@@ -6033,6 +6057,19 @@
  ],
  "news": [
   {
+   "date": "2026-11-27",
+   "region": "GL",
+   "type": "Regulatory",
+   "text": {
+    "en": "Tiziana's annual DSUR to the FDA reported 48.1 patient-years of intranasal foralumab exposure (up from 37.4), with no drug-related serious adverse events across naSPMS, Alzheimer's, MSA and ALS.",
+    "ko": "Tiziana의 연례 DSUR이 FDA에 비강 포랄루맙 누적 노출 48.1인년(이전 37.4인년)을 보고했고, 이차진행형 MS·알츠하이머·MSA·ALS 전반에서 약물 관련 중대 이상반응은 없었다."
+   },
+   "src": {
+    "label": "Tiziana Life Sciences Form 6-K (SEC, 27 Nov 2026)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026124334/ea0313701-6k_tiziana.htm"
+   }
+  },
+  {
    "date": "2026-11-19",
    "region": "GL",
    "type": "Device",
@@ -6087,6 +6124,19 @@
   {
    "date": "2026-11-13",
    "region": "GL",
+   "type": "Trial",
+   "text": {
+    "en": "At ACAAI 2026, Orexo's OX640 nasal epinephrine powder retained over 98% potency after 1-year accelerated aging, versus 55% for an autoinjector and 66% for a liquid epinephrine nasal spray.",
+    "ko": "ACAAI 2026에서 Orexo의 OX640 비강 에피네프린 분말은 1년 가속노화 후에도 효능의 98% 이상을 유지했으며, 오토인젝터는 55%, 액상 비강 스프레이는 66%에 그쳤다."
+   },
+   "src": {
+    "label": "Orexo ACAAI presentation release, mirrored by Inderes (13 Nov 2026)",
+    "url": "https://www.inderes.dk/releases/new-ox640-data-presented-at-acaai-demonstrate-rapid-achievement-of-clinically-meaningful-epinephrine-levels-and-enhanced-stability"
+   }
+  },
+  {
+   "date": "2026-11-13",
+   "region": "GL",
    "type": "Corporate",
    "text": {
     "en": "Milestone's Q3 2026 CARDAMYST revenue rose 73% to $1.0M; it cut opex ~30%, lost its CFO and CMO, and extended cash runway into late 2028.",
@@ -6121,6 +6171,19 @@
    "src": {
     "label": "Drug Development & Delivery (SVF Vaccines/Orexo release)",
     "url": "https://drug-dev.com/svf-vaccines-and-orexo-partner-to-investigate-powder-based-mrna-vaccine-formulations/"
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "region": "GL",
+   "type": "Regulatory",
+   "text": {
+    "en": "After a Type C meeting, FDA gave Vistagen constructive feedback on using the Liebowitz Social Anxiety Scale as the primary endpoint for fasedienol's planned new Phase 3 trial.",
+    "ko": "Type C 미팅 후 FDA는 Vistagen에 fasedienol의 새로운 3상 계획에서 Liebowitz 사회불안척도(LSAS)를 1차 평가변수로 사용하는 데 대해 긍정적 피드백을 제공했다."
+   },
+   "src": {
+    "label": "Vistagen regulatory update (9 Nov 2026), via Pharmacally",
+    "url": "https://pharmacally.com/?p=27896"
    }
   },
   {
@@ -6199,6 +6262,19 @@
    "src": {
     "label": "Gazette of India / NPPA order S.O. 6000(E)",
     "url": "https://medicaldialogues.in/pdf_upload/2026/11/05/277621-482300.pdf"
+   }
+  },
+  {
+   "date": "2026-10-29",
+   "region": "GL",
+   "type": "Filing",
+   "text": {
+    "en": "FDA accepted Orexo's resubmitted NDA for IZIPRY (naloxone nasal powder) for review, addressing the Jul 2024 Complete Response Letter; PDUFA target action date is 29 Mar 2027.",
+    "ko": "FDA가 Orexo의 IZIPRY(날록손 비강 분말) 재제출 NDA를 심사 접수했다. 2024년 7월 CRL에 대한 보완이며, PDUFA 목표 심사일은 2027년 3월 29일이다."
+   },
+   "src": {
+    "label": "Orexo FDA acceptance release, mirrored by Inderes (29 Oct 2026)",
+    "url": "https://www.inderes.dk/releases/orexo-announces-fda-acceptance-of-iziprytm-nda-resubmission-for-review"
    }
   },
   {

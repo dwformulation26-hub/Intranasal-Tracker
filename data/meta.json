@@ -261,27 +261,25 @@
    "items": 0
   }
  },
- "last_update_run": "2026-11-23T08:01:18+09:00",
- "rotation_cursor": "pecfent",
+ "last_update_run": "2026-11-30T08:01:20+09:00",
+ "rotation_cursor": "sputnik-nasal",
  "source_health": {
-  "sec.gov": "refuses scripts - confirmed Scienture/ARS figures via search snippets and BiopharmaWatch mirror",
-  "businesswire.com": "refuses scripts (403) - used biospace.com mirror for Cosette/Assertio release instead",
-  "ir.alk.net / ir.alk-abello.com": "refuses scripts (403) this run - used helpareporter.com mirror for FAAM-EUROBAT-ISMA release",
+  "sec.gov": "ok this run via WebFetch (Tiziana 6-K exhibit confirmed 48.1 patient-years foralumab exposure); still refuses direct browser-style fetches for some filings",
+  "globenewswire.com": "refuses scripts (403) this run - used inderes.dk mirror for Orexo OX640/IZIPRY releases, SEC 6-K for Tiziana",
+  "businesswire.com": "refuses scripts (403)",
   "fda.gov": "refuses scripts - pages exist",
   "clinicaltrials.gov": "blocked in cloud sandbox - use data/weekly files",
-  "abera.bio": "host not resolvable in this sandbox (DNS blocked) - could not confirm Abera Phase 1 start from company's own site",
-  "biopharmawatch.com": "ok this run - mirrors company press releases verbatim (NeOnc NEO100 Phase 2a update, Scienture Q3 2026 results both confirmed)",
-  "biospace.com": "ok this run - mirrors company press releases verbatim (Nasus ACAAI 2026 data, Cosette/Assertio Sprix acquisition both confirmed)",
-  "helpareporter.com": "ok this run - mirrors company press releases verbatim (ALK FAAM-EUROBAT-ISMA data confirmed)",
-  "webull.com": "ok this run - mirrors PR Newswire release text (LTR Pharma final Phase II SPONTAN data confirmed)",
-  "동국제약 (Dong Kook) 코앤텍 10g launch": "no Tier1 (company release) found this run despite 10+ Korean trade-press rewrites - see Watching",
-  "trial sync/discovery (sync_trials.py, discover_trials.py)": "data/weekly/trial_changes.json and trial_leads.json still carry last week's 2026-11-16 generation timestamp - the Monday GitHub Actions trial sync for this run's date did not appear to refresh; all entries in them were already consumed by last week's update"
+  "inderes.dk / inderes.se": "ok this run - mirrors Orexo's own press releases verbatim (OX640 ACAAI data, IZIPRY FDA acceptance both confirmed)",
+  "webull.com": "ok this run - mirrors PR Newswire release text (LTR Pharma Roxus Oct 2026 release re-confirmed, no new facts since)",
+  "동국제약 (Dong Kook) 코앤텍 10g launch": "no Tier1 (company release) found again this run despite 15+ Korean trade-press rewrites - see Watching",
+  "云顶신耀/Everest CARDAMYST 'nationwide first prescription' + Alibaba Health listing claim": "circulating in ~5 Chinese financial outlets (Sina, zqrb.cn, Dongfangcaifu) since 27 Nov; Everest's own press-release page shows only the Sep 2026 NMPA approval and Sep 2026 ESC data release - could not open a qualifying source for the specific claim, so no card/news update made",
+  "trial sync/discovery (sync_trials.py, discover_trials.py)": "data/weekly/trial_changes.json and trial_leads.json refreshed 2026-11-23T08:29 (after last week's run); 3 non-notable registry timestamp changes and 0 new leads, already consumed this run"
  },
  "last_update_counts": {
-  "cards_updated": 6,
+  "cards_updated": 4,
   "cards_added": 0,
-  "news_added": 6,
-  "leads_triaged": 172,
+  "news_added": 4,
+  "leads_triaged": 143,
   "rotation_checked": 25
  }
 }
