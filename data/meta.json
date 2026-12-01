@@ -1,30 +1,30 @@
 {
- "last_collect": "2026-11-30T08:53+09:00",
+ "last_collect": "2026-12-01T17:27+09:00",
  "feed_health": {
   "Google News EN: intranasal": {
-   "status": "ok",
-   "items": 6,
-   "kept": 6
-  },
-  "Google News EN: nasal spray (pharma terms)": {
    "status": "ok",
    "items": 8,
    "kept": 8
   },
+  "Google News EN: nasal spray (pharma terms)": {
+   "status": "ok",
+   "items": 4,
+   "kept": 4
+  },
   "Google News EN: nasal powder": {
-   "status": "ok",
-   "items": 0,
-   "kept": 0
-  },
-  "Google News EN: nasal/intranasal vaccine": {
-   "status": "ok",
-   "items": 0,
-   "kept": 0
-  },
-  "Google News EN: nose-to-brain": {
    "status": "ok",
    "items": 1,
    "kept": 1
+  },
+  "Google News EN: nasal/intranasal vaccine": {
+   "status": "ok",
+   "items": 3,
+   "kept": 3
+  },
+  "Google News EN: nose-to-brain": {
+   "status": "ok",
+   "items": 2,
+   "kept": 2
   },
   "Google News EN: wires intranasal": {
    "status": "ok",
@@ -33,8 +33,8 @@
   },
   "Google News EN: trade press nasal": {
    "status": "ok",
-   "items": 2,
-   "kept": 1
+   "items": 4,
+   "kept": 3
   },
   "Google News EN: China nasal approvals": {
    "status": "ok",
@@ -43,13 +43,13 @@
   },
   "Google News KO: 비강 제약": {
    "status": "ok",
-   "items": 0,
-   "kept": 0
+   "items": 4,
+   "kept": 4
   },
   "Google News KO: 비강 투여/스프레이": {
    "status": "ok",
-   "items": 2,
-   "kept": 2
+   "items": 4,
+   "kept": 4
   },
   "Google News JA: 点鼻": {
    "status": "ok",
@@ -58,8 +58,8 @@
   },
   "Google News ZH: 鼻喷": {
    "status": "ok",
-   "items": 4,
-   "kept": 4
+   "items": 0,
+   "kept": 0
   },
   "GlobeNewswire keyword: intranasal": {
    "status": "ok",
@@ -74,7 +74,7 @@
   "GlobeNewswire industry: Biotechnology": {
    "status": "ok",
    "items": 20,
-   "kept": 1
+   "kept": 0
   },
   "PR Newswire: pharmaceuticals": {
    "status": "ok",
@@ -93,7 +93,7 @@
   },
   "BusinessWire home": {
    "status": "ok",
-   "items": 0,
+   "items": 29,
    "kept": 0
   },
   "FDA press releases": {
@@ -118,13 +118,13 @@
   },
   "EMA news": {
    "status": "ok",
-   "items": 7,
+   "items": 6,
    "kept": 0
   },
   "EMA what's new": {
    "status": "ok",
-   "items": 559,
-   "kept": 1
+   "items": 0,
+   "kept": 0
   },
   "MFDS 보도자료": {
    "status": "ok",
@@ -143,7 +143,7 @@
   },
   "DART 오늘의 공시": {
    "status": "ok",
-   "items": 45,
+   "items": 50,
    "kept": 0
   },
   "Endpoints News": {
@@ -219,7 +219,7 @@
   "청년의사": {
    "status": "ok",
    "items": 50,
-   "kept": 0
+   "kept": 1
   },
   "의학신문": {
    "status": "ok",
