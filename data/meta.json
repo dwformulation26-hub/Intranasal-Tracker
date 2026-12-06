@@ -261,11 +261,11 @@
    "items": 0
   }
  },
- "last_update_run": "2026-11-30T08:01:20+09:00",
- "rotation_cursor": "sputnik-nasal",
+ "last_update_run": "2026-12-07T08:01:06+09:00",
+ "rotation_cursor": "natesto",
  "source_health": {
   "sec.gov": "ok this run via WebFetch (Tiziana 6-K exhibit confirmed 48.1 patient-years foralumab exposure); still refuses direct browser-style fetches for some filings",
-  "globenewswire.com": "refuses scripts (403) this run - used inderes.dk mirror for Orexo OX640/IZIPRY releases, SEC 6-K for Tiziana",
+  "globenewswire.com": "refuses scripts (403) this run - used SEC 6-K exhibits for Tiziana and Silo (Silo had no matching 8-K, so SPC-15 patent news left in Watching), biopharmawatch.com mirror for NeOnc, tt.se mirror for Mundipharma BusinessWire release",
   "businesswire.com": "refuses scripts (403)",
   "fda.gov": "refuses scripts - pages exist",
   "clinicaltrials.gov": "blocked in cloud sandbox - use data/weekly files",
@@ -273,13 +273,19 @@
   "webull.com": "ok this run - mirrors PR Newswire release text (LTR Pharma Roxus Oct 2026 release re-confirmed, no new facts since)",
   "동국제약 (Dong Kook) 코앤텍 10g launch": "no Tier1 (company release) found again this run despite 15+ Korean trade-press rewrites - see Watching",
   "云顶신耀/Everest CARDAMYST 'nationwide first prescription' + Alibaba Health listing claim": "circulating in ~5 Chinese financial outlets (Sina, zqrb.cn, Dongfangcaifu) since 27 Nov; Everest's own press-release page shows only the Sep 2026 NMPA approval and Sep 2026 ESC data release - could not open a qualifying source for the specific claim, so no card/news update made",
-  "trial sync/discovery (sync_trials.py, discover_trials.py)": "data/weekly/trial_changes.json and trial_leads.json refreshed 2026-11-23T08:29 (after last week's run); 3 non-notable registry timestamp changes and 0 new leads, already consumed this run"
+  "trial sync/discovery (sync_trials.py, discover_trials.py)": "data/weekly/trial_changes.json and trial_leads.json refreshed 2026-11-23T08:29 (after last week's run); 3 non-notable registry timestamp changes and 0 new leads, already consumed this run",
+  "pharmiweb.com": "returned 503 this run - used drug-dev.com + respiratory-therapy.com (two independent Tier2) for ENA Respiratory INNA-051 Part A news instead",
+  "isrctn.com": "ISRCTN28027532 (FluSNIFF-Toddler) page is JS-rendered, returned no extractable text this run - used NIHR Southampton CRF page + BBC/Telegraph/ITV coverage instead",
+  "Silo Pharma SPC-15 (intranasal PTSD) Dec 2026 US patent allowance": "reported only via aggregators (Finviz/Barchart/RTTNews covers an earlier Sep 2026 allowance, not this one) - could not open GlobeNewswire original or two independent bylined Tier2 outlets for the Dec 2 2026 release this run, left in Watching",
+  "PreveCeutical cyclic-peptide Canadian patent (pain)": "patent claims the compound, not an intranasal route; company says Sol-Gel nasal link is still exploratory - not added as a card",
+  "AdJane Nm-nOMV mucosal vaccine platform (CEPI-backed)": "preclinical/Phase 1 platform research without a single named clinical-stage product - does not meet the defined-product bar, left out",
+  "Korean 디아제팜 비강스프레이 62% status-epilepticus claim (의약일보/메디칼트리뷴)": "could not confirm a nasal-spray trial behind the 62% figure; it appears to conflate diazepam rectal-gel seizure-free-rate data - left out"
  },
  "last_update_counts": {
-  "cards_updated": 4,
-  "cards_added": 0,
-  "news_added": 4,
-  "leads_triaged": 143,
+  "cards_updated": 8,
+  "cards_added": 1,
+  "news_added": 8,
+  "leads_triaged": 156,
   "rotation_checked": 25
  }
 }

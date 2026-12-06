@@ -5201,7 +5201,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-30T08:53+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "intranasal-insulin-wfu card+news"
   },
   {
    "title": "Tiziana Life Sciences files updated foralumab annual safety report with FDA - TipRanks",
@@ -5218,7 +5219,8 @@
     "foralumab"
    ],
    "fetched": "2026-11-30T08:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "dup: DSUR already on foralumab card"
   },
   {
    "title": "AptarGroup (ATR) Stock Price, News & Analysis - Stock Titan",
@@ -5232,7 +5234,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-30T08:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/analyst note, not product news"
   },
   {
    "title": "Halberd (HALB) Stock Price, News & Analysis - Stock Titan",
@@ -5246,7 +5249,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-30T08:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock/analyst note, not product news"
   },
   {
    "title": "Meet 10 African women scientists recognised by L’Oréal-UNESCO for using research to solve pressing challenges - Vanguard News",
@@ -5260,7 +5264,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-30T08:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated (award feature)"
   },
   {
    "title": "Pharmaceuticals Press Release News - GlobeNewswire",
@@ -5274,7 +5279,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-11-30T08:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "wire index page, no specific product"
   },
   {
    "title": "Pomerantz LLP Issues Reminder to Shareholders in ARS Pharmaceuticals, Inc. of Class Action Lawsuit – SPRY - ACCESS Newswire",
@@ -5290,7 +5296,8 @@
     "ARS Pharmaceuticals"
    ],
    "fetched": "2026-11-30T08:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "shareholder lawsuit notice"
   },
   {
    "title": "“10초 만에 뻥” 코막힘 ‘구원템’인 줄 알았더니...계속 뿌렸더니 더 막혔다, 무슨 일? [헬시타임] - 서울경제",
@@ -5304,7 +5311,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-11-30T08:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer decongestant spray, not pipeline"
   },
   {
    "title": "Phase 2 trial of intranasal foralumab shows slo... - Pluang",
@@ -5321,7 +5329,8 @@
     "intranasal"
    ],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "foralumab card+news (MSA Ph2 interim)"
   },
   {
    "title": "Adjane’s Nm-nOMV platform shows promise in CEPI-backed program - BioWorld News",
@@ -5335,7 +5344,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "AdJane platform/preclinical, no defined product"
   },
   {
    "title": "Tiziana Life Sciences Ltd (NASDAQ:TLSA) Share Price | RNS News, Quotes, & Charts | TLSA | - Proactive financial news",
@@ -5351,7 +5361,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "share price page"
   },
   {
    "title": "AdJane's Mucosal Vaccine Platform Enables Broad Immune Responses and Antigen Sparing in CEPI-Supported Research - PR Newswire UK",
@@ -5367,7 +5378,8 @@
     "Mucosal Vaccine"
    ],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "AdJane platform/preclinical, no defined product"
   },
   {
    "title": "Tiziana Reports No Drug-Related Serious Events - Wisevoter",
@@ -5383,7 +5395,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "dup of foralumab MSA results"
   },
   {
    "title": "Tiziana Life Sciences Announces Positive Results from Phase 2 Study of Nasal Foralumab in Multiple System Atrophy (MSA) - FinancialContent",
@@ -5400,7 +5413,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "foralumab card+news (MSA Ph2 interim)"
   },
   {
    "title": "Tiziana Life Sciences price target raised to $8 from $7 at BTIG - TipRanks",
@@ -5416,7 +5430,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "analyst price target, dup of MSA results"
   },
   {
    "title": "Tiziana Life Sciences Reports Phase 2 MSA Results for Nasal Foralumab - TipRanks",
@@ -5433,7 +5448,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "analyst price target, dup of MSA results"
   },
   {
    "title": "When Antidepressants Aren’t Enough: Answers to Readers’ Questions About Depression Care - Rockland County Times Newspaper",
@@ -5447,7 +5463,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated (general depression Q&A)"
   },
   {
    "title": "Lundbeck looks to buy its way into psychedelic drugs - MedWatch",
@@ -5461,7 +5478,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic M&A interest, no nasal product"
   },
   {
    "title": "Novo Holdings-backed Orexo starts pivotal trial of needle-free epinephrine nasal powder - MedWatch",
@@ -5477,7 +5495,8 @@
     "epinephrine nasal"
    ],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "orexo-ox640 checked; plan to start Q4 2026 (no stage change)"
   },
   {
    "title": "Pharmacist says Christmas could be 'wiped out' in triple threat - Wales Online",
@@ -5491,7 +5510,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general flu-season commentary"
   },
   {
    "title": "NHS urges thousands of parents to book pharmacy flu jab appointments - Pharmacy Magazine",
@@ -5505,7 +5525,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general flu-season commentary"
   },
   {
    "title": "Pharmacist says Christmas could be 'wiped out' after 10 flu deaths so far - Irish Mirror",
@@ -5519,7 +5540,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general flu-season commentary"
   },
   {
    "title": "SILO: SEC Form EFFECT filed by Silo Pharma Inc. - Quantisnow",
@@ -5533,7 +5555,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "SEC shelf-registration filing, not clinical"
   },
   {
    "title": "Tiziana Life Sciences Announces Positive Results from Phase - GlobeNewswire",
@@ -5549,7 +5572,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "foralumab card+news (MSA Ph2 interim, primary wire)"
   },
   {
    "title": "Hormonal Drug CDMO Market Grows as GLP-1 Peptide Demand, - GlobeNewswire",
@@ -5563,7 +5587,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "market-research report"
   },
   {
    "title": "British Columbia and Quebec Reimburse Dupixent® For Eligible Patients Across Four Dermatology and Respiratory Indications - BioSpace",
@@ -5577,7 +5602,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Dupixent injection, not nasal"
   },
   {
    "title": "뇌전증 지속상태 응급 대응, 비강 스프레이로 발작 멈춘다 : 학술 - 의약일보",
@@ -5593,7 +5619,8 @@
     "비강 스프레이"
    ],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unverifiable 62% figure, likely conflates rectal-gel data"
   },
   {
    "title": "디아제팜 비강스프레이, 뇌전증 지속상태 62% 중단 - 메디칼트리뷴",
@@ -5609,7 +5636,8 @@
     "비강스프레이"
    ],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unverifiable 62% figure, likely conflates rectal-gel data"
   },
   {
    "title": "BTIG, MSA 임상 중간 결과에 Tiziana Life Sciences 목표주가 상향 - Investing.com 한국어",
@@ -5625,7 +5653,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "analyst price target, dup of MSA results"
   },
   {
    "title": "中 중의약 방역 90% 韓 한의사는 아직 제도 밖! > 뉴스 - 한의신문",
@@ -5639,7 +5668,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated (TCM policy)"
   },
   {
    "title": "수술로 미소 찾고 음악으로 위로…고대의료원·SM엔터, 미얀마서 나눔",
@@ -5655,7 +5685,8 @@
     "네피"
    ],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated (charity feature)"
   },
   {
    "title": "$TLSA early Phase 2 data (n=3) shows slower MSA progression & reduced neuroinflammation with intranasal foralumab. Promising but needs confirmation in larger trials.  www.biopharmcatalyst.com/news/2026/bi...",
@@ -5673,7 +5704,8 @@
     "intranasal"
    ],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "social repost of MSA results, Tier3"
   },
   {
    "title": "Administrer de l’ARN messager par le nez pour lutter contre la maladie d’Alzheimer   Des chercheurs australiens ont expérimenté cette approche chez la souris, avec des résultats prometteurs sur la mémoire et l’apprentissage.",
@@ -5690,7 +5722,8 @@
     "intranasal"
    ],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic social repost, no card"
   },
   {
    "title": "❗❗❗Honored to be cited in PNAS 👏👏👏Prof. John W. Chen’ team confirmed a new target for the treatment of Alzheimer's disease: myeloperoxidase (MPO). 👇BrainVTA offers AAV packaging services. www.pnas.org/doi/10.1073/...",
@@ -5707,7 +5740,8 @@
     "Intranasal"
    ],
    "fetched": "2026-12-01T17:27+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic social repost (PNAS), no card"
   },
   {
    "title": "Silo Pharma Secures U.S. Patent Allowance for Intranasal PTSD Drug Candidate SPC-15, Expanding Claims Across Multiple Anxiety Disorders - The Manila Times",
@@ -5723,7 +5757,8 @@
     "Intranasal"
    ],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "SPC-15 patent: no Tier1/2 source opened; see Watching"
   },
   {
    "title": "Tiziana Life Sciences Announces Purchase of Shares by Chief Executive Officer - The Manila Times",
@@ -5739,7 +5774,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "insider share purchase/stock quote"
   },
   {
    "title": "Tiziana Life Sciences Ltd (TLSA) stock price, news, quote and history - Yahoo Finance Singapore",
@@ -5755,7 +5791,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "insider share purchase/stock quote"
   },
   {
    "title": "Tiziana Life Sciences price target raised to $10 from $9 at Lucid Capital - TipRanks",
@@ -5771,7 +5808,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "analyst price target, dup of MSA results"
   },
   {
    "title": "Major trial could pave the way for needle-free flu vaccines for one-year-olds - University Hospital Southampton",
@@ -5785,7 +5823,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news (FluSNIFF-Toddler trial)"
   },
   {
    "title": "Trial To Test Needle-free Flu Vaccine For One-year-olds - Mirage News",
@@ -5799,7 +5838,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news (FluSNIFF-Toddler trial)"
   },
   {
    "title": "One-year-olds to be offered flu nasal spray in trial after toddler left in induced coma - LBC",
@@ -5815,7 +5855,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news (FluSNIFF-Toddler trial)"
   },
   {
    "title": "Morecambe GP practice at forefront of groundbreaking trial for babies nasal spray flu vaccine - Lancaster Guardian",
@@ -5831,7 +5872,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news (FluSNIFF-Toddler trial)"
   },
   {
    "title": "Israeli Trial Protocol to Test Nasal Saline for Suppurative Childhood Otitis - Bioengineer.org",
@@ -5845,7 +5887,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "saline rinse study, different product/condition"
   },
   {
    "title": "Thousands of one-year-olds to be offered flu vaccine in new trial - The Independent",
@@ -5859,7 +5902,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news (FluSNIFF-Toddler trial)"
   },
   {
    "title": "Thousands of one-year-olds invited for flu vaccine across England - BBC",
@@ -5873,7 +5917,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news (FluSNIFF-Toddler trial)"
   },
   {
    "title": "One-year-olds to be offered flu vaccine in new trial - Doctors.net.uk",
@@ -5887,7 +5932,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news (FluSNIFF-Toddler trial)"
   },
   {
    "title": "'One minute he had a temperature' - Mum backs NHS flu trial for 3,000 babies after her son left in coma - The Mirror",
@@ -5901,7 +5947,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news (FluSNIFF-Toddler trial)"
   },
   {
    "title": "England Trial Invites Thousands Of Children Aged One For Nasal Flu Vaccine Study - The Daily Scrum News",
@@ -5915,7 +5962,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news (FluSNIFF-Toddler trial)"
   },
   {
    "title": "Flu vaccine eligibility extended in new NHS trial involving 3,000 children - Manchester Evening News",
@@ -5929,7 +5977,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news (FluSNIFF-Toddler trial)"
   },
   {
    "title": "Pharmacist says Christmas could be 'wiped out' in triple threat - Surrey Live",
@@ -5943,7 +5992,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general flu-season commentary"
   },
   {
    "title": "Silo Pharma Secures U.S. Patent Allowance for Intranasal - GlobeNewswire",
@@ -5959,7 +6009,8 @@
     "Intranasal"
    ],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "SPC-15 patent: no Tier1/2 source opened; see Watching"
   },
   {
    "title": "Tiziana Life Sciences Announces Purchase of Shares by Chief Executive Officer - GlobeNewswire",
@@ -5975,7 +6026,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "insider share purchase"
   },
   {
    "title": "NEURELIS CEO CRAIG CHAMBLISS RECOGNIZED AS EY ENTREPRENEUR OF THE YEAR® 2026 NATIONAL OVERALL AWARD WINNER - PR Newswire",
@@ -5991,7 +6043,8 @@
     "NEURELIS"
    ],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "personnel award, not product news"
   },
   {
    "title": "Polyrizon Acquires Controlling Stake in Leading Global Private Aviation Company Valued at Approximately $33.7 M - GlobeNewswire",
@@ -6007,7 +6060,8 @@
     "Polyrizon"
    ],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "non-pharma M&A (aviation co.), doesn't affect PL-14"
   },
   {
    "title": "Fierce Biotech Fundraising Tracker '26: Allink accrues $70M series B; Ritzey reveals $112.5M - Fierce Biotech",
@@ -6021,7 +6075,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic fundraising roundup, not nasal-specific"
   },
   {
    "title": "Exdensur (depemokimab injection) receives a positive reimbursement recommendation from CDA-AMC for adults and adolescents with severe eosinophilic asthma - BioSpace",
@@ -6035,7 +6090,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Exdensur injection, not nasal"
   },
   {
    "title": "Maxwell Biosciences Awarded ~$3 Million Military Grant for Deadly Virus Therapeutic Safety and Efficacy: Andes Virus/Hantavirus, Lassa Virus, Crimean-Congo Hemorrhagic Fever Virus, Severe Fever with Thrombocytopenia Syndrome Virus - BioSpace",
@@ -6049,7 +6105,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Maxwell Biosciences grant not confirmed nasal/this pathogen"
   },
   {
    "title": "Trevi Therapeutics Announces 50% Enrollment Achieved in the Phase 2b LAKE Trial for the Treatment of Patients with Refractory Chronic Cough - BioSpace",
@@ -6063,7 +6120,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Trevi Haduvio is oral, not intranasal"
   },
   {
    "title": "‘비만약’으로 시총 1조 달러… 일라이릴리의 다음 승부수 - 포브스코리아",
@@ -6077,7 +6135,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated (oral GLP-1 feature)"
   },
   {
    "title": "高渗海水减充血鼻喷雾剂治疗上呼吸道感染的有效性、安全性及患者满意度：一项上市后临床随访研究 - 生物通",
@@ -6093,7 +6152,8 @@
     "鼻喷"
    ],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "OTC saline decongestant spray, not tracked product"
   },
   {
    "title": "Tiziana Life Sciences Announces Purchase of Shares by Chief Executive Officer",
@@ -6111,7 +6171,8 @@
     "intranasal"
    ],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "dup insider share purchase"
   },
   {
    "title": "#SILO Silo Pharma Secures U.S. Patent Allowance for Intranasal PTSD Drug Candidate SPC-15, Expanding Claims Across Multiple Anxie…  https://www.stocktitan.net/news/SILO/silo-pharma-secures-u-s-patent-allowance-for-intranasal-ptsd-drug-a3fthv8zqqkj.html?utm_source=stocktitan-blues",
@@ -6129,7 +6190,8 @@
     "intranasal"
    ],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "SPC-15 patent: no Tier1/2 source opened; see Watching"
   },
   {
    "title": "Searching \"PT-141 nasal spray\"? It's mostly about desire. A small 2004 double-blind study of the nasal spray in men found a significant erectile response vs placebo; flushing and nausea were the top side effects. Minus the hype.  Questions? Message Kobi: https://wa.me/16723396705",
@@ -6147,7 +6209,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "old 2004 study social repost, not new"
   },
   {
    "title": "#PLRZ Polyrizon Acquires Controlling Stake in Leading Global Private Aviation Company Valued at Approximately $33.7 M  https://www.stocktitan.net/news/PLRZ/polyrizon-acquires-controlling-stake-in-leading-global-private-mth7iya8k36i.html?utm_source=stocktitan-bluesky&utm_medium=so",
@@ -6165,7 +6228,8 @@
     "polyrizon"
    ],
    "fetched": "2026-12-03T00:00+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "non-pharma M&A (aviation co.), doesn't affect PL-14"
   },
   {
    "title": "1.8 mg (Naloxone) Nasal Spray, Supporting Broader Access Across the European Union - Business Wire",
@@ -6181,7 +6245,8 @@
     "Nasal Spray"
    ],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "mundipharma-nyxoid card+news (EU OTC switch)"
   },
   {
    "title": "Silo Pharma Secures U.S. Patent Allowance for Intranasal PTSD Drug Candidate SPC-15 - www.marketscreener.com",
@@ -6197,7 +6262,8 @@
     "Intranasal"
    ],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "SPC-15 patent: no Tier1/2 source opened; see Watching"
   },
   {
    "title": "Tiziana Life Sciences CEO Ivor Elrifi Increases Shareholding with Purchase of 120,000 Common Shares - Quiver Quantitative",
@@ -6213,7 +6279,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "insider share purchase, dup"
   },
   {
    "title": "NeOnc Technologies Receives Approval from Israeli Ministry of Health to Begin Clinical Studies of NEO100 and NEO212 - The Manila Times",
@@ -6229,7 +6296,8 @@
     "NEO100"
    ],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "neonc-neo100 card+news (Israel MoH clearance)"
   },
   {
    "title": "symbol__ Stock Quote Price and Forecast - CNN",
@@ -6243,7 +6311,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock quote page"
   },
   {
    "title": "Tiziana Life Sciences price target raised by Lucid following clinical progress - Proactive financial news",
@@ -6259,7 +6328,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "analyst price target, dup of MSA results"
   },
   {
    "title": "Tiziana Life Sciences Ltd (TLSA) stock price, news, quote and history - Yahoo Finance Australia",
@@ -6275,7 +6345,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock quote page, dup"
   },
   {
    "title": "Caspase-8, Not Inflammasomes, Protects Mice Against Lethal Legionella longbeachae Infection - Bioengineer.org",
@@ -6289,7 +6360,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated mouse infection study"
   },
   {
    "title": "EU Approves Nyxoid Naloxone for Non-Prescription Sale - Wisevoter",
@@ -6303,7 +6375,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "mundipharma-nyxoid card+news, dup wire"
   },
   {
    "title": "Silo Pharma Secures U.S. Patent Allowance for Lead PTSD Therapeutic SPC-15 - citybuzz -",
@@ -6317,7 +6390,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "SPC-15 patent: no Tier1/2 source opened; see Watching"
   },
   {
    "title": "Long-term data back safety of experimental nasal spray for MS - Multiple Sclerosis News Today",
@@ -6333,7 +6407,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "dup: covered by foralumab DSUR/INFORM-MS already on card"
   },
   {
    "title": "Nasal Spray Flu Vaccine Trial Launched for One-Year-Olds - Pharmacy Business",
@@ -6349,7 +6424,8 @@
     "Nasal Spray"
    ],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news, dup of FluSNIFF trial"
   },
   {
    "title": "Nasal spray flu vaccine trial opens to babies in major NIHR study - National Health Executive",
@@ -6365,7 +6441,8 @@
     "Nasal spray"
    ],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news, dup of FluSNIFF trial"
   },
   {
    "title": "One-year-olds to be offered flu vaccine in new trial | ITV News - ITVX",
@@ -6379,7 +6456,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news, dup of FluSNIFF trial"
   },
   {
    "title": "GP surgery joins trial that could change flu vaccinations for toddlers - The Bury Times",
@@ -6393,7 +6471,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news, dup of FluSNIFF trial"
   },
   {
    "title": "49 GP practice’s inviting families to take part in major UK trial for babies nasal spray flu vaccine - Lancaster Guardian",
@@ -6409,7 +6488,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news, dup of FluSNIFF trial"
   },
   {
    "title": "European Commission Approves Non-prescription Status for Nyxoid® 1.8 mg (Naloxone) Nasal Spray, Supporting Broader Access Across the European Union - Yahoo Finance",
@@ -6425,7 +6505,8 @@
     "Nasal Spray"
    ],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "mundipharma-nyxoid card+news, dup wire"
   },
   {
    "title": "Trial to test needle-free flu vaccine for one-year-olds - University of Southampton",
@@ -6439,7 +6520,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news, dup of FluSNIFF trial"
   },
   {
    "title": "Needle-free flu vaccine could soon be offered to one-year-olds as major UK trial launches - MadeForMums",
@@ -6453,7 +6535,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news, dup of FluSNIFF trial"
   },
   {
    "title": "Why are young children more vulnerable to flu? Steps to protect them - The Irish News",
@@ -6467,7 +6550,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news, dup of FluSNIFF trial"
   },
   {
    "title": "One-year-olds to be given nasal spray flu vaccine - The Telegraph",
@@ -6483,7 +6567,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news, dup of FluSNIFF trial"
   },
   {
    "title": "One-year-olds to be offered flu vaccine this winter - The Independent",
@@ -6497,7 +6582,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news, dup of FluSNIFF trial"
   },
   {
    "title": "NHS trials nasal flu vaccine for thousands of one-year-olds in England - Dosya Haber",
@@ -6511,7 +6597,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news, dup of FluSNIFF trial"
   },
   {
    "title": "Demant secures seven-year loan from Nordic Investment Bank - MedWatch",
@@ -6525,7 +6612,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated (hearing-aid company loan)"
   },
   {
    "title": "PreveCeutical Medical Inc. Announces Grant of Canadian Patent for Novel Cyclic Peptides for the Treatment of Pain - TMX Newsfile",
@@ -6539,7 +6627,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "patent doesn't claim intranasal route; see Watching"
   },
   {
    "title": "NeOnc Technologies Receives Approval from Israeli Ministry - GlobeNewswire",
@@ -6553,7 +6642,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "neonc-neo100 card+news, dup wire"
   },
   {
    "title": "Medical Device Packaging Market worth $27.44 billion by 2031 - Exclusive Report by MarketsandMarkets™ - PR Newswire",
@@ -6567,7 +6657,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "market-research report"
   },
   {
    "title": "Dompé Foundation Announces 2026-2027 Scholarships for the Next Generation of Scientists - Business Wire",
@@ -6581,7 +6672,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "scholarship announcement, not cenegermin-specific"
   },
   {
    "title": "Kamada Acquires MYHIBBIN® for the U.S Market, an - GlobeNewswire",
@@ -6595,7 +6687,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Kamada MYHIBBIN is oral suspension, not nasal"
   },
   {
    "title": "Tiziana Life Sciences Announces Purchase of Shares by Chief Executive Officer - December 2, 2026 - BioSpace",
@@ -6611,7 +6704,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "insider share purchase, dup"
   },
   {
    "title": "Kamada Acquires MYHIBBIN® for the U.S Market, an FDA-Approved Ready-To-Use Oral Suspension for the Prevention of Organ Transplant Rejection - BioSpace",
@@ -6625,7 +6719,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Kamada MYHIBBIN is oral suspension, not nasal"
   },
   {
    "title": "Everest Medicines Limited (1952.HK) stock price, news, quote and history - Yahoo Finance Singapore",
@@ -6639,7 +6734,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock quote page"
   },
   {
    "title": "[기획특집] 김포의 작은 강소기업 ㈜비강메탈, 일본 정밀기계 시장을 뚫다 - 서울일보",
@@ -6653,7 +6749,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "name collision (metal manufacturer), not pharma"
   },
   {
    "title": "智飞生物入选“2026重庆民营企业100强”榜单 - 经济参考报",
@@ -6667,7 +6764,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "corporate ranking/revenue feature, dup"
   },
   {
    "title": "$NSRX New stock hub on Nasus Pharma: nasal powder epinephrine NS002 and ondansetron NS003. NS003 PK data Q4 2026, NS002 pivotal Q1 2027.  www.merlintrader.com/nasus-pharma... Newsletter: merlintrader.beehiiv.com/subscribe  Not investment advice.",
@@ -6689,7 +6787,8 @@
     "nasal powder"
    ],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Tier3 social forward-looking guidance, not confirmed"
   },
   {
    "title": "$TLSA — Foreign Issuer Report  Tiziana Life Sciences disclosed that CEO Ivor Elrifi purchased 120,000 common shares on Nasdaq at $0.96 per share, bringing his total holding to 5,963,684 shares. The filing also recaps positive clinical data for intranasal foralumab, including the ",
@@ -6708,7 +6807,8 @@
     "intranasal"
    ],
    "fetched": "2026-12-04T04:25+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "insider share purchase filing, dup"
   },
   {
    "title": "Managing Allergic Rhinitis Nasal Symptoms Amid Rising Flu Season Cases - EMJ",
@@ -6722,7 +6822,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic clinical education content"
   },
   {
    "title": "Expert tips for parents as flu activity hits 'very high' levels in 2 states - ABC30 Fresno",
@@ -6736,7 +6837,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general flu-season tips"
   },
   {
    "title": "Right-sided nasal signs resolve after calcite rhinolith removal in one Chihuahua - Bioengineer.org",
@@ -6750,7 +6852,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated veterinary case report"
   },
   {
    "title": "Guidelines Favor Fixed Nasal Spray Combinations - Wisevoter",
@@ -6766,7 +6869,8 @@
     "Nasal Spray"
    ],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic guideline review, no new regulatory action"
   },
   {
    "title": "Flu nasal spray for toddlers to curb outbreaks - The Naked Scientists",
@@ -6782,7 +6886,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fluenz-eu card+news, dup of FluSNIFF trial"
   },
   {
    "title": "EU nod to over-the-counter sale of Mundipharma’s Nyxoid nasal spray for opioid overdose - Indian Pharma Post",
@@ -6798,7 +6903,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "mundipharma-nyxoid card+news, dup"
   },
   {
    "title": "One-year-olds to get flu vaccine as hospitalisations 'highest in decade' - Cheshire Live",
@@ -6812,7 +6918,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general flu-season commentary, dup"
   },
   {
    "title": "NEURELIS TO PARTICIPATE IN AMERICAN EPILEPSY SOCIETY ANNUAL MEETING - PR Newswire",
@@ -6828,7 +6935,8 @@
     "NEURELIS"
    ],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "conference participation notice, not news"
   },
   {
    "title": "J&J Now Expects Its Earnings to Fall This Year After the Ollin Deal - 24/7 Wall St.",
@@ -6842,7 +6950,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated (J&J earnings/Ollin deal)"
   },
   {
    "title": "What Does Firebrick Pharma's (ASX:FRE) Third Nasodine Product Mean for Its Consumer Health Plans? - Kalkine",
@@ -6858,7 +6967,8 @@
     "Nasodine"
    ],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "dup: already on nasodine card (third product)"
   },
   {
    "title": "The NHS has announced the news today - Facebook",
@@ -6872,7 +6982,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "social repost, dup of FluSNIFF"
   },
   {
    "title": "Closing arguments heard at murder trial of man charged with setting his best friend on fire - CTV News",
@@ -6886,7 +6997,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated legal/crime news (false 'trial' match)"
   },
   {
    "title": "Punches thrown in court at 2nd-degree murder trial in Chinatown deaths - CTV News",
@@ -6900,7 +7012,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated legal/crime news (false 'trial' match)"
   },
   {
    "title": "Ont. woman accused of animal abuse and fraudulent livestock sale delays second trial - CTV News",
@@ -6914,7 +7027,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated legal/crime news (false 'trial' match)"
   },
   {
    "title": "Hampshire mother issues flu warning after son left in induced coma - Daily Echo",
@@ -6928,7 +7042,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general flu-season commentary, dup"
   },
   {
    "title": "Waterloo Regional Police launch new online reporting system - CTV News",
@@ -6942,7 +7057,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated legal/crime news (false 'trial' match)"
   },
   {
    "title": "One-year-olds to be offered flu vaccine this winter - Newswav",
@@ -6956,7 +7072,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "dup of FluSNIFF trial"
   },
   {
    "title": "Compass Pathways Seeks FDA Approval for Psilocybin - Wisevoter",
@@ -6970,7 +7087,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Compass psilocybin is oral capsule, not intranasal"
   },
   {
    "title": "Amphastar: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
@@ -6984,7 +7102,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "analyst/investor commentary, no new fact"
   },
   {
    "title": "GP surgery joins trial that could change flu vaccinations for toddlers - Oldham Times",
@@ -6998,7 +7117,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "dup of FluSNIFF trial"
   },
   {
    "title": "DNA India - DNA India",
@@ -7012,7 +7132,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "junk/placeholder headline, no content"
   },
   {
    "title": "A Canadian patent covers peptides designed to treat pain and potentially reduce some opioid side effects. - Stock Titan",
@@ -7026,7 +7147,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "PreveCeutical patent doesn't claim intranasal route"
   },
   {
    "title": "How a 72-Hour Lab Study Found Evaporated Frankincense Oil Inhibited Aggressive Glioblastoma Brain Tumor Cells - Engineerine",
@@ -7040,7 +7162,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated preclinical lab study, different company"
   },
   {
    "title": "Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C - Fierce Biotech",
@@ -7054,7 +7177,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic fundraising roundup, not nasal-specific"
   },
   {
    "title": "NEURELIS TO PARTICIPATE IN AMERICAN EPILEPSY SOCIETY ANNUAL MEETING - BioSpace",
@@ -7070,7 +7194,8 @@
     "NEURELIS"
    ],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "conference participation notice, not news"
   },
   {
    "title": "Proveris Scientific Appoints Dr. Paul Kippax to Lead Inhalation Sciences - BioSpace",
@@ -7084,7 +7209,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "personnel appointment, not product news"
   },
   {
    "title": "Fierce Biotech Layoff Tracker 2026: Ardelyx trims 20% of staff; Novo shrinks Denmark-based team - Fierce Biotech",
@@ -7098,7 +7224,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic layoff roundup, not nasal-specific"
   },
   {
    "title": "먼디파마 ‘닉소이드’ EU서 일반의약품으로 전환 - 약업신문",
@@ -7112,7 +7239,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "mundipharma-nyxoid card+news (KR trade press corroboration)"
   },
   {
    "title": "니온크 테크놀로지스, 이스라엘 보건부서 'NEO100'·'NEO212' 임상 승인 획득 - 데이터투자",
@@ -7128,7 +7256,8 @@
     "NEO100"
    ],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "neonc-neo100 card+news, dup (KR trade press)"
   },
   {
    "title": "百克生物：公司鼻喷流感疫苗是国内首个，也是目前唯一上市的鼻喷流感减毒活疫苗 - 证券之星",
@@ -7144,7 +7273,8 @@
     "鼻喷"
    ],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "corporate ranking/revenue feature, dup"
   },
   {
    "title": "从“被动急救”到“主动自救”：星必妥首方落地，PSVT急性发作管理迎来新选择 - Sohu",
@@ -7158,7 +7288,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "dup: already on etripamil-cardamyst card"
   },
   {
    "title": "NEURELIS TO PARTICIPATE IN AMERICAN EPILEPSY SOCIETY ANNUAL MEETING",
@@ -7175,7 +7306,8 @@
     "Neurelis"
    ],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "conference participation notice, not news"
   },
   {
    "title": "New clinical trial A Phase 1/2 Open-Label Study of Intravenous, Intranasal and Combined Intranasal and Intravenous XytriX in Mild Alzheimer's Disease  #ClinicalTrials #AlzheimersDisease #EndAlz #Neurology",
@@ -7192,7 +7324,8 @@
     "Intranasal"
    ],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Tier3 social trial lead, not verified this run"
   },
   {
    "title": "ﾈﾌｨ=ｻｰﾝ🐭💜 7,000再生！  おめでとうございます！！！ 🎉🎉🎊🎊㊗️🎊🎊🎉🎉 (๑>◡<๑)b #再生回数お祝いの記録 #ネフィ一座  【歌ってみた】怪獣/サカナクション Covered by NEFFY",
@@ -7209,7 +7342,8 @@
     "NEFFY"
    ],
    "fetched": "2026-12-05T09:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "false keyword match, unrelated content"
   },
   {
    "title": "THE COUNT - The Times of India",
@@ -7223,7 +7357,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "junk/placeholder headline, no content"
   },
   {
    "title": "NeOnc Technologies Receives Israeli Approval for Clinical Studies - TipRanks",
@@ -7237,7 +7372,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "neonc-neo100 card+news, dup"
   },
   {
    "title": "Allergy Drug Pipeline 2026: Top 5 FDA, Clinical Trial Updates in Anaphylaxis, HAE - HCPLive",
@@ -7251,7 +7387,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic pipeline roundup, no new fact"
   },
   {
    "title": "For some patients, psychedelic treatment brings new troubles - WUFT",
@@ -7265,7 +7402,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "oral psilocybin side-effect reporting, not nasal"
   },
   {
    "title": "Off-label drug equally effective in MS with 6-month or 1-year dosing - Multiple Sclerosis News Today",
@@ -7279,7 +7417,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated (ocrelizumab dosing interval)"
   },
   {
    "title": "Easing Access to Later-Line Treatment-Resistant Depression Therapies: A Stakeholder Interchange Report - AJMC",
@@ -7293,7 +7432,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic stakeholder report"
   },
   {
    "title": "Young children are at risk this flu season. Here’s how to protect them - The Independent",
@@ -7307,7 +7447,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general flu-season commentary, dup"
   },
   {
    "title": "Nasal spray alternative to flu shot only available in 3 provinces and the territories - CTV News",
@@ -7323,7 +7464,8 @@
     "Nasal spray"
    ],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general access commentary, no new regulatory fact"
   },
   {
    "title": "They tried psychedelic treatment for mental illness. They had lingering side effects - NPR",
@@ -7337,7 +7479,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "oral psilocybin side-effect reporting, not nasal"
   },
   {
    "title": "Free naloxone is now available from vending machines at two Anne Arundel County social services offices - Medical Daily",
@@ -7351,7 +7494,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general naloxone access program, not product-specific"
   },
   {
    "title": "Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market? - TradingView",
@@ -7365,7 +7509,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Qulipta/Ubrelvy are oral, not intranasal"
   },
   {
    "title": "Veterans, PTSD and New Treatment Options: A Look at Ketamine and PRISM - The Jewish Link",
@@ -7379,7 +7524,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general PTSD/ketamine feature, not a tracked product"
   },
   {
    "title": "Why Ontario isn't offering the needle-free flu vaccine this fall - The Record",
@@ -7393,7 +7539,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general access commentary, dup"
   },
   {
    "title": "Nasal spray alternative to flu shot only available in 3 provinces and the territories - Toronto Star",
@@ -7409,7 +7556,8 @@
     "Nasal spray"
    ],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general access commentary, no new regulatory fact"
   },
   {
    "title": "Millions urged to get flu vaccine as hospital cases surge 80% - Sky News",
@@ -7423,7 +7571,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general flu-season commentary, dup"
   },
   {
    "title": "Indoco Remedies gets USFDA EIR with VAI tag for Goa Plant II Sterile facility - Indian Pharma Post",
@@ -7437,7 +7586,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "facility inspection, not nasal-product-specific"
   },
   {
    "title": "ALK-Abelló (CPSE:ALK B) - Stock Analysis - Simply Wall St",
@@ -7451,7 +7601,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "ALK-Abello tablet (SLIT), not nasal"
   },
   {
    "title": "EU Authorizes ADCOMFO, Biosimilar to XOLAIR - Wisevoter",
@@ -7465,7 +7616,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "ADCOMFO is injection biosimilar, not nasal"
   },
   {
    "title": "Amphastar: 3 Key Takeaways for Long-Term Investors (Dec 4, 2026) - www.sharewise.com",
@@ -7479,7 +7631,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "analyst/investor commentary, no new fact"
   },
   {
    "title": "NeOnc Technologies Holdings, Inc. (Nasdaq: NTHI) Issues Letter to Shareholders - GlobeNewswire",
@@ -7493,7 +7646,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "shareholder letter, dup of Israel MoH news"
   },
   {
    "title": "Layoff Tracker: Heron, Ardelyx cut workforces as part of strategic business changes - BioSpace",
@@ -7507,7 +7661,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-06T08:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic layoff roundup, not nasal-specific"
   }
  ],
  "updated": "2026-12-06T08:56+09:00"
