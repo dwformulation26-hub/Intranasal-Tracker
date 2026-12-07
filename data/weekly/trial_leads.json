@@ -1,27 +1,27 @@
 {
- "generated": "2026-11-30T08:55:03+09:00",
- "since": "2026-11-29",
+ "generated": "2026-12-07T09:03:00+09:00",
+ "since": "2026-12-06",
  "term": "intranasal OR \"nasal spray\" OR \"nasal powder\" OR \"nasal gel\" OR \"nose-to-brain\" OR \"nasal vaccine\" OR \"intranasally\" OR \"nasal administration\" OR \"nasal insert\" OR \"sinus implant\"",
  "leads": [
   {
-   "nct": "NCT06122948",
-   "title": "Effect of Intranasal Midazolam Versus Ketamine Midazolam Combination as a Premedication on the Occurrence of Postoperative Respiratory Adverse Events",
-   "sponsor": "Kasr El Aini Hospital",
+   "nct": "NCT07045597",
+   "title": "Intranasal Midazolam for Preanasthetic Sedation for Preschool Children Undergoing Adenotonsillectomy.",
+   "sponsor": "Sohag University",
    "sponsorClass": "OTHER",
-   "phase": "PHASE3",
+   "phase": "NA",
    "status": "COMPLETED",
-   "enrollment": 200,
+   "enrollment": 100,
    "interventions": [],
    "conditions": [],
    "countries": [],
-   "firstPosted": "2023-11-08",
-   "lastUpdate": "2024-10-15",
+   "firstPosted": "2025-07-01",
+   "lastUpdate": "2026-05-13",
    "newRegistration": false,
    "relatedCards": [
     "biodeal-midazolam-nasal"
    ],
    "cardLookup": "card has no trials; registry search for \"Midazolam\"",
-   "url": "https://clinicaltrials.gov/study/NCT06122948"
+   "url": "https://clinicaltrials.gov/study/NCT07045597"
   }
  ]
 }
