@@ -1,15 +1,15 @@
 {
- "last_collect": "2026-12-07T09:01+09:00",
+ "last_collect": "2026-12-08T15:02+09:00",
  "feed_health": {
   "Google News EN: intranasal": {
    "status": "ok",
-   "items": 7,
-   "kept": 7
+   "items": 9,
+   "kept": 9
   },
   "Google News EN: nasal spray (pharma terms)": {
    "status": "ok",
-   "items": 15,
-   "kept": 15
+   "items": 9,
+   "kept": 9
   },
   "Google News EN: nasal powder": {
    "status": "ok",
@@ -22,18 +22,17 @@
    "kept": 0
   },
   "Google News EN: nose-to-brain": {
+   "status": "ok",
+   "items": 3,
+   "kept": 3
+  },
+  "Google News EN: wires intranasal": {
    "status": "error",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
-  "Google News EN: wires intranasal": {
-   "status": "ok",
-   "items": 2,
-   "kept": 2
-  },
   "Google News EN: trade press nasal": {
-   "status": "ok",
-   "items": 3,
-   "kept": 2
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Google News EN: China nasal approvals": {
    "status": "ok",
@@ -47,12 +46,13 @@
   },
   "Google News KO: 비강 투여/스프레이": {
    "status": "ok",
-   "items": 0,
-   "kept": 0
+   "items": 1,
+   "kept": 1
   },
   "Google News JA: 点鼻": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "status": "ok",
+   "items": 0,
+   "kept": 0
   },
   "Google News ZH: 鼻喷": {
    "status": "ok",
@@ -77,7 +77,7 @@
   "PR Newswire: pharmaceuticals": {
    "status": "ok",
    "items": 20,
-   "kept": 1
+   "kept": 0
   },
   "PR Newswire: biotechnology": {
    "status": "ok",
@@ -91,7 +91,7 @@
   },
   "BusinessWire home": {
    "status": "ok",
-   "items": 5,
+   "items": 48,
    "kept": 0
   },
   "FDA press releases": {
@@ -121,7 +121,7 @@
   },
   "EMA what's new": {
    "status": "ok",
-   "items": 84,
+   "items": 104,
    "kept": 1
   },
   "MFDS 보도자료": {
@@ -141,7 +141,7 @@
   },
   "DART 오늘의 공시": {
    "status": "ok",
-   "items": 12,
+   "items": 50,
    "kept": 0
   },
   "Endpoints News": {
@@ -227,7 +227,7 @@
   "약사공론": {
    "status": "ok",
    "items": 50,
-   "kept": 0
+   "kept": 1
   },
   "뉴스더보이스": {
    "status": "ok",
@@ -251,7 +251,7 @@
   },
   "Bluesky search": {
    "status": "ok",
-   "items": 5,
+   "items": 9,
    "errors": []
   },
   "openFDA drugsfda (nasal)": {
