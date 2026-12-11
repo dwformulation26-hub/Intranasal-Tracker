@@ -1,15 +1,15 @@
 {
- "last_collect": "2026-12-10T16:29+09:00",
+ "last_collect": "2026-12-11T18:04+09:00",
  "feed_health": {
   "Google News EN: intranasal": {
    "status": "ok",
-   "items": 11,
-   "kept": 11
+   "items": 9,
+   "kept": 9
   },
   "Google News EN: nasal spray (pharma terms)": {
    "status": "ok",
-   "items": 14,
-   "kept": 14
+   "items": 12,
+   "kept": 12
   },
   "Google News EN: nasal powder": {
    "status": "ok",
@@ -23,18 +23,18 @@
   },
   "Google News EN: nose-to-brain": {
    "status": "ok",
-   "items": 4,
-   "kept": 4
+   "items": 5,
+   "kept": 5
   },
   "Google News EN: wires intranasal": {
    "status": "ok",
-   "items": 8,
-   "kept": 8
+   "items": 5,
+   "kept": 5
   },
   "Google News EN: trade press nasal": {
    "status": "ok",
-   "items": 12,
-   "kept": 11
+   "items": 9,
+   "kept": 8
   },
   "Google News EN: China nasal approvals": {
    "status": "ok",
@@ -43,8 +43,8 @@
   },
   "Google News KO: 비강 제약": {
    "status": "ok",
-   "items": 3,
-   "kept": 3
+   "items": 7,
+   "kept": 7
   },
   "Google News KO: 비강 투여/스프레이": {
    "status": "ok",
@@ -93,7 +93,7 @@
   },
   "BusinessWire home": {
    "status": "ok",
-   "items": 43,
+   "items": 64,
    "kept": 0
   },
   "FDA press releases": {
@@ -123,7 +123,7 @@
   },
   "EMA what's new": {
    "status": "ok",
-   "items": 168,
+   "items": 191,
    "kept": 2
   },
   "MFDS 보도자료": {
@@ -169,7 +169,7 @@
   "PharmaTimes": {
    "status": "ok",
    "items": 10,
-   "kept": 0
+   "kept": 1
   },
   "PharmTech": {
    "status": "ok",
@@ -253,11 +253,8 @@
   },
   "Bluesky search": {
    "status": "ok",
-   "items": 4,
-   "errors": [
-    "bluesky intranasal: HTTP Error 500: Internal Server Error",
-    "bluesky \"nasal powder\": HTTP Error 500: Internal Server Error"
-   ]
+   "items": 21,
+   "errors": []
   },
   "openFDA drugsfda (nasal)": {
    "status": "ok",
