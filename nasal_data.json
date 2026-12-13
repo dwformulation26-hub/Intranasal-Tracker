@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-07",
+ "asOf": "2026-12-14",
  "lanes": [
   {
    "id": "market",
@@ -363,7 +363,7 @@
     "label": "JAMA: Feifel D, et al., Single Intranasal Administration of Mebufotenin for TRD (26 Oct 2026)",
     "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.18380"
    },
-   "checked": "2026-11-09",
+   "checked": "2026-12-14",
    "history": [
     {
      "date": "2026-11-09",
@@ -1649,7 +1649,7 @@
     "label": "ClinicalTrials.gov NCT07730294",
     "url": "https://clinicaltrials.gov/study/NCT07730294"
    },
-   "checked": "2026-11-09",
+   "checked": "2026-12-14",
    "history": [
     {
      "date": "2026-11-09",
@@ -2471,7 +2471,7 @@
     "label": "Amphastar Q3 2026 results (BioPharmaWatch mirror, 5 Nov 2026)",
     "url": "https://www.biopharmawatch.com/news/AMPH/amphastar-pharmaceuticals-q3-2026-financial-results"
    },
-   "checked": "2026-11-09",
+   "checked": "2026-12-14",
    "history": [
     {
      "date": "2026-11-09",
@@ -3998,10 +3998,10 @@
     "ko": "FDA·중국 승인"
    },
    "now": {
-    "en": "Nov 2026: Q3 2026 CARDAMYST revenue rose 73% to $1.0M; it cut opex ~30%, lost its CFO and CMO, and extended cash runway into late 2028.",
-    "ko": "2026년 11월: 2026년 3분기 CARDAMYST 매출이 전분기 대비 73% 증가한 100만 달러를 기록; 운영비를 약 30% 절감하고 CFO와 CMO가 이탈했으며 현금 소진 시점을 2028년 말까지 연장했다."
+    "en": "Dec 2026: EU CHMP recommended approval of etripamil nasal spray (branded Tachymist) for PSVT; EC decision pending, expected 2027.",
+    "ko": "2026년 12월: EU CHMP가 에트리파밀 비강 스프레이(상품명 Tachymist)의 PSVT 치료 승인을 권고; 유럽집행위원회 최종 결정은 2027년 예정."
    },
-   "lastMove": "2026-11",
+   "lastMove": "2026-12",
    "trials": [
     {
      "nct": "NCT03464019",
@@ -4033,11 +4033,16 @@
    ],
    "noTrial": null,
    "src": {
-    "label": "Milestone Pharmaceuticals Q3 2026 results via BiopharmaWatch (13 Nov 2026)",
-    "url": "https://www.biopharmawatch.com/news/MIST/milestone-pharmaceuticals-q3-2026-financial-results"
+    "label": "EMA EPAR: Tachymist (etripamil), CHMP positive opinion 10 Dec 2026",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tachymist"
    },
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "history": [
+    {
+     "date": "2026-12-14",
+     "change": "now updated: Nov 2026 Q3 earnings -> Dec 2026 EU CHMP positive opinion for etripamil nasal spray (Tachymist), EC decision pending 2027",
+     "src": "https://www.ema.europa.eu/en/medicines/human/EPAR/tachymist"
+    },
     {
      "date": "2026-11-16",
      "change": "now updated: Nov 2026 AHA PSVT subgroup data -> Nov 2026 Q3 2026 earnings (CARDAMYST revenue +73% to $1.0M, 30% opex cut, CFO/CMO departures, runway to late 2028)",
@@ -4328,7 +4333,7 @@
     "label": "ClinicalTrials.gov NCT07465965",
     "url": "https://clinicaltrials.gov/study/NCT07465965"
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-14"
   },
   {
    "id": "orexo-ox472",
@@ -4373,7 +4378,7 @@
     "label": "Orexo pipeline: OX472",
     "url": "https://orexo.com/pipeline/ox472/"
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-14"
   },
   {
    "id": "metp-semaglutide-n2b",
@@ -4418,7 +4423,7 @@
     "label": "Samedan / MetP Pharma release (22 Jan 2026)",
     "url": "https://www.samedanltd.com/?p=10700"
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-14"
   },
   {
    "id": "aptar-glp1-nasal",
@@ -4463,7 +4468,7 @@
     "label": "ChemXplore: Aptar Pharma GLP-1 intranasal/pulmonary PoC (28 May 2026)",
     "url": "https://chemxplore.com/news/aptar-pharma-glp-1-intranasal-pulmonary-delivery"
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-14"
   },
   {
    "id": "mgh-oxytocin-obesity",
@@ -4515,7 +4520,7 @@
     "label": "ClinicalTrials.gov NCT04551482",
     "url": "https://clinicaltrials.gov/study/NCT04551482"
    },
-   "checked": "2026-11-09",
+   "checked": "2026-12-14",
    "history": [
     {
      "date": "2026-11-09",
@@ -4583,7 +4588,7 @@
     "label": "ClinicalTrials.gov NCT07146126",
     "url": "https://clinicaltrials.gov/study/NCT07146126"
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-14"
   },
   {
    "id": "alixer-aldp001",
@@ -4635,7 +4640,7 @@
     "label": "ClinicalTrials.gov NCT07219849",
     "url": "https://clinicaltrials.gov/study/NCT07219849"
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-14"
   },
   {
    "id": "vivavision-vvn432",
@@ -4687,7 +4692,7 @@
     "label": "ClinicalTrials.gov NCT07259538",
     "url": "https://clinicaltrials.gov/study/NCT07259538"
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-14"
   },
   {
    "id": "cyrano-cyr064",
@@ -4739,7 +4744,7 @@
     "label": "Clinical Trials Arena: Cyrano's CYR-064 meets primary safety endpoint (19 Oct 2026)",
     "url": "https://www.clinicaltrialsarena.com/news/cyranos-cyr-064-meets-primary-safety-endpoint/"
    },
-   "checked": "2026-11-09",
+   "checked": "2026-12-14",
    "history": [
     {
      "date": "2026-10-26",
@@ -4791,7 +4796,7 @@
     "label": "BioSpace / Altamira release: Bentrio approved in China (19 Dec 2025)",
     "url": "https://www.biospace.com/press-releases/altamira-therapeutics-announces-market-approval-of-bentrio-nasal-spray-in-china"
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-14"
   },
   {
    "id": "polyrizon-pl14",
@@ -4843,7 +4848,7 @@
     "label": "Polyrizon GlobeNewswire release via BioPharmaWatch (27 Oct 2026)",
     "url": "https://www.biopharmawatch.com/news/PLRZ/polyrizon-completes-enrollment-nasarix-allergy-blocker"
    },
-   "checked": "2026-11-09",
+   "checked": "2026-12-14",
    "history": [
     {
      "date": "2026-10-27",
@@ -4902,7 +4907,7 @@
     "label": "ClinicalTrials.gov NCT07667413",
     "url": "https://clinicaltrials.gov/study/NCT07667413"
    },
-   "checked": "2026-11-09",
+   "checked": "2026-12-14",
    "history": [
     {
      "date": "2026-11-09",
@@ -4961,7 +4966,7 @@
     "label": "의학신문(Bosa), 2026-10-29",
     "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3015126"
    },
-   "checked": "2026-11-09",
+   "checked": "2026-12-14",
    "history": [
     {
      "date": "2026-10-29",
@@ -5013,7 +5018,7 @@
     "label": "Dailypharm, 2025-09-29",
     "url": "https://www.dailypharm.com/user/news/1665"
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-14"
   },
   {
    "id": "kr-ryaltris",
@@ -5058,7 +5063,7 @@
     "label": "Dailypharm, 2025-04-09",
     "url": "https://www.dailypharm.com/user/news/6848"
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-14"
   },
   {
    "id": "kr-daewoong-nasal-platform",
@@ -5103,7 +5108,7 @@
     "label": "Dailypharm, 2025-06-16",
     "url": "https://www.dailypharm.com/user/news/4987"
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-14"
   },
   {
    "id": "kr-daewoong-noseguard",
@@ -5155,7 +5160,7 @@
     "label": "ClinicalTrials.gov NCT07516977",
     "url": "https://clinicaltrials.gov/study/NCT07516977"
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-14"
   },
   {
    "id": "kr-koreabnc-jinmedicine",
@@ -5200,7 +5205,7 @@
     "label": "Medigate News, 2025-09-03",
     "url": "https://medigatenews.com/news/2461019250"
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-14"
   },
   {
    "id": "kr-matica-vaxdome",
@@ -5245,7 +5250,7 @@
     "label": "The Bio News, 2026-07-07",
     "url": "https://www.thebionews.net/news/articleView.html?idxno=26164"
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-14"
   },
   {
    "id": "kr-caregen-spikedown",
@@ -5297,7 +5302,7 @@
     "label": "SmartToday, 2023-08-09",
     "url": "https://www.smarttoday.co.kr/ko-kr/articles/33359"
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-14"
   },
   {
    "id": "kr-bioen-bnin01",
@@ -5828,7 +5833,7 @@
     "url": "https://www.biopharmawatch.com/news/NTHI/neonc-technologies-clinical-studies-israel"
    },
    "added": "2026-10-22",
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "history": [
     {
      "date": "2026-12-07",
@@ -6150,10 +6155,128 @@
     "url": "https://via.tt.se/pressmeddelande/4672474/european-commission-approves-non-prescription-status-for-nyxoid-r-18-mg-naloxone-nasal-spray-supporting-broader-access-across-the-european-union?publisherId=259167"
    },
    "added": "2026-12-07",
-   "checked": "2026-12-07"
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "silo-spc-15",
+   "lane": "early",
+   "region": "US",
+   "area": "CNS",
+   "company": {
+    "en": "Silo Pharma",
+    "ko": "Silo Pharma"
+   },
+   "product": {
+    "en": "SPC-15",
+    "ko": "SPC-15"
+   },
+   "api": {
+    "en": "Serotonin 5-HT4 receptor agonist mechanism (licensed from Columbia University); specific API not publicly named",
+    "ko": "세로토닌 5-HT4 수용체 작용제 기전(컬럼비아대로부터 라이선스); 구체적 API 명칭 비공개"
+   },
+   "indication": {
+    "en": "PTSD and other stress-induced anxiety disorders (panic disorder, OCD, GAD, phobias)",
+    "ko": "PTSD 및 기타 스트레스 유발 불안장애(공황장애, 강박장애, 범불안장애, 공포증)"
+   },
+   "device": {
+    "en": "Nasal spray (device maker unconfirmed)",
+    "ko": "비강 스프레이 (기기 제조사 미확인)"
+   },
+   "stage": {
+    "en": "Preclinical",
+    "ko": "전임상"
+   },
+   "now": {
+    "en": "Dec 2026: USPTO granted Silo Pharma U.S. Patent No. 12,827,992 covering therapeutic methods for intranasal PTSD candidate SPC-15, still in IND-enabling preclinical development.",
+    "ko": "2026년 12월: 미국 특허청(USPTO)이 비강 PTSD 후보물질 SPC-15의 치료 방법에 대한 미국 특허 제12,827,992호를 Silo Pharma에 부여; 아직 IND 제출 전 전임상 단계."
+   },
+   "lastMove": "2026-12",
+   "trials": [],
+   "noTrial": {
+    "en": "No registered trial yet; IND submission planned but not confirmed filed.",
+    "ko": "아직 등록된 임상시험 없음; IND 제출 계획이나 제출 확정 여부 미확인."
+   },
+   "src": {
+    "label": "Silo Pharma press release, mirrored by QuiverQuant (8 Dec 2026, GlobeNewswire dateline)",
+    "url": "https://www.quiverquant.com/news/Silo+Pharma+Receives+New+U.S.+Patent+for+Lead+Intranasal+PTSD+Candidate+SPC-15"
+   },
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "corstasis-enbumyst",
+   "lane": "market",
+   "region": "US",
+   "area": "Cardiovascular",
+   "company": {
+    "en": "Corstasis Therapeutics",
+    "ko": "Corstasis Therapeutics"
+   },
+   "product": {
+    "en": "Enbumyst (bumetanide)",
+    "ko": "Enbumyst (부메타니드)"
+   },
+   "api": {
+    "en": "Bumetanide 0.5 mg/spray, nasal loop diuretic",
+    "ko": "부메타니드 0.5mg/스프레이, 비강 루프이뇨제"
+   },
+   "indication": {
+    "en": "Edema associated with congestive heart failure, liver disease and kidney disease (incl. nephrotic syndrome) in adults",
+    "ko": "성인의 울혈성 심부전, 간질환 및 신질환(신증후군 포함) 관련 부종"
+   },
+   "device": {
+    "en": "Nasal spray (device maker unconfirmed)",
+    "ko": "비강 스프레이 (기기 제조사 미확인)"
+   },
+   "stage": {
+    "en": "FDA approved",
+    "ko": "FDA 승인"
+   },
+   "now": {
+    "en": "Sep 2025: FDA approved Enbumyst (bumetanide), the first intranasal loop diuretic, for edema from congestive heart failure, liver disease and kidney disease; Corstasis targeted a Q4 2025 launch.",
+    "ko": "2025년 9월: FDA가 최초의 비강 루프이뇨제인 Enbumyst(부메타니드)를 울혈성 심부전·간질환·신질환 관련 부종 치료제로 승인; Corstasis는 2025년 4분기 출시를 목표로 했다."
+   },
+   "lastMove": "2025-09",
+   "trials": [],
+   "noTrial": {
+    "en": "Pivotal evidence was a Phase 1 PK/bioequivalence study (RSQ-777-02) presented at AHA; no NCT-numbered trial confirmed this run.",
+    "ko": "핵심 근거는 AHA에서 발표된 1상 약동학/생물학적동등성 연구(RSQ-777-02); 이번 조사에서 NCT 번호가 확인된 임상시험은 없음."
+   },
+   "src": {
+    "label": "FDA Drugs@FDA: NDA 219500 (Enbumyst, approved 12 Sep 2025)",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219500"
+   },
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
   }
  ],
  "news": [
+  {
+   "date": "2026-12-10",
+   "region": "GL",
+   "type": "Regulatory",
+   "text": {
+    "en": "EU CHMP issued a positive opinion for Tachymist (etripamil) nasal spray, recommending approval for paroxysmal supraventricular tachycardia (PSVT) in adults; EC decision expected in 2027.",
+    "ko": "EU CHMP가 에트리파밀 비강 스프레이 Tachymist에 대해 성인 발작성 상심실성 빈맥(PSVT) 치료 승인을 권고하는 긍정 의견을 발표; 유럽집행위원회 최종 결정은 2027년 예정이다."
+   },
+   "src": {
+    "label": "EMA EPAR: Tachymist (etripamil), CHMP opinion 10 Dec 2026",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tachymist"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "region": "GL",
+   "type": "Corporate",
+   "text": {
+    "en": "Silo Pharma said the USPTO granted U.S. Patent No. 12,827,992 covering therapeutic methods for SPC-15, its intranasal PTSD drug candidate, which remains in preclinical IND-enabling development.",
+    "ko": "Silo Pharma는 USPTO가 비강 PTSD 후보물질 SPC-15의 치료 방법에 대한 미국 특허 제12,827,992호를 부여했다고 밝혔으며, 해당 후보물질은 아직 전임상 IND 준비 단계다."
+   },
+   "src": {
+    "label": "Silo Pharma press release, mirrored by QuiverQuant (8 Dec 2026, GlobeNewswire dateline)",
+    "url": "https://www.quiverquant.com/news/Silo+Pharma+Receives+New+U.S.+Patent+for+Lead+Intranasal+PTSD+Candidate+SPC-15"
+   }
+  },
   {
    "date": "2026-12-03",
    "region": "GL",
@@ -7530,6 +7653,19 @@
    "src": {
     "label": "Stock Titan (ARS release)",
     "url": "https://www.stocktitan.net/news/SPRY/neffy-epinephrine-nasal-spray-approved-in-japan-as-the-first-and-frqh3z6k030a.html"
+   }
+  },
+  {
+   "date": "2025-09-12",
+   "region": "GL",
+   "type": "Approval",
+   "text": {
+    "en": "FDA approved Enbumyst (bumetanide), the first intranasal loop diuretic, for edema associated with congestive heart failure, liver and kidney disease; sponsor Corstasis Therapeutics planned a Q4 2025 US launch.",
+    "ko": "FDA가 최초의 비강 루프이뇨제 Enbumyst(부메타니드)를 울혈성 심부전·간질환·신질환 관련 부종 치료제로 승인; 개발사 Corstasis Therapeutics는 2025년 4분기 미국 출시를 계획했다."
+   },
+   "src": {
+    "label": "FDA Drugs@FDA: NDA 219500 (Enbumyst, approved 12 Sep 2025)",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219500"
    }
   },
   {
