@@ -1,231 +1,6 @@
 {
  "items": [
   {
-   "title": "Stem Cell Vesicles Carrying PD-L1 Rescue Fragile X Symptoms in Mice - Bioengineer.org",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZkxkdW5Uc1p6Xzd4VnltQ2tXb3V5eExmV0NGeE1uZ2ZrSVdycDFlekwzSEEwc3gzZWFhR1hTWFVQZUFaZkdRYk1JbFVBM0o3ZUVDY0xzT21lMXRnRk45N2VCNTRZX3NLUEU2LVJURXhheUEyeEtvY2FWd09jOWNYeHpNZXFwbGh6cjZGRjZvcy1JZTljU2kw?oc=5",
-   "published": "2026-11-20T09:31+09:00",
-   "summary": "Stem Cell Vesicles Carrying PD-L1 Rescue Fragile X Symptoms in Mice &nbsp;&nbsp; Bioengineer.org",
-   "publisher": "Bioengineer.org",
-   "id": "a902e4c4b835dd9b",
-   "feed": "Google News EN: intranasal",
-   "kind": "news",
-   "tier": 2,
-   "matched": [],
-   "fetched": "2026-11-22T07:58+09:00",
-   "status": "dismissed",
-   "note": "academic/preclinical, no identifiable sponsor"
-  },
-  {
-   "title": "Animal Studies Highlight Extracellular Vesicles for Diagnostics and Targeted Disease Therapies - Bioengineer.org",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLWtKYjB5ckRBdXNqeGNuNHo3Z0gtSml4VzRCY1RuMVVyZGVfLTNJb3VlOTIxeFBIMkk1c2ducGF5RXprUHVDNTR3eE51c05TbG5pUzI4MzNUU0V1NG5nVzBJb3lIcFhQNXRZSHQwQjFNVWJlUzRoM1NTMmVTZkNxdjJwMWdSMllOaDVYLUZVdUFOcUpueDVIWHhVY2xWRm9qdHpDbW1hc0NEcXlYVmMyS2ZwajQ3djBaMk4w?oc=5",
-   "published": "2026-11-19T18:50+09:00",
-   "summary": "Animal Studies Highlight Extracellular Vesicles for Diagnostics and Targeted Disease Therapies &nbsp;&nbsp; Bioengineer.org",
-   "publisher": "Bioengineer.org",
-   "id": "22d7722d371f1810",
-   "feed": "Google News EN: intranasal",
-   "kind": "news",
-   "tier": 2,
-   "matched": [],
-   "fetched": "2026-11-22T07:58+09:00",
-   "status": "dismissed",
-   "note": "academic/preclinical, no identifiable sponsor"
-  },
-  {
-   "title": "New Once-Daily Pill Slashes Bad Cholesterol by Nearly 65% in Clinical Trial - SciTechDaily",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVGFvLVg3UF9PZlFDTTlzZVQwN1ZQQS00Mm9GV1h3SkVBUXdHbmpZX1ZZVUVEX1hwbGJyWV9LOGtNRnN1QVJuWnBoWTNvUzlPdms2enRsSG9OcTRqUk8wWXNMY0hGaGhLR1huUEp5clc2aDQzd2JvNzFBekJQMnNuR0tSTFBkaDNucjdWdU1pcURENkR1elp4ZHk1MW4xd1pyd2c?oc=5",
-   "published": "2026-11-21T21:02+09:00",
-   "summary": "New Once-Daily Pill Slashes Bad Cholesterol by Nearly 65% in Clinical Trial &nbsp;&nbsp; SciTechDaily",
-   "publisher": "SciTechDaily",
-   "id": "dcbdc9ee4e04ba1d",
-   "feed": "Google News EN: nasal spray (pharma terms)",
-   "kind": "news",
-   "tier": 2,
-   "matched": [],
-   "fetched": "2026-11-22T07:58+09:00",
-   "status": "dismissed",
-   "note": "not intranasal / wrong route"
-  },
-  {
-   "title": "Mothballed spaceport helps inspire new BBC sci-fi Sutherland - BBC",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaVlrMThrbXRUVnBneUMxTzAyRDcwRXduVXpQVURUWTZhVncwSG9pa2daTk10NzBmTV9XdDFFcDhmM3BGNnpnQWc0RDlGNTFtN0lmc0hLMm9KOFBFdnl1aFl1TUdaeWJOcTVNSkcyXzd5LW9qMEdRQkhqcjJuRU1RN0tJblZKQQ?oc=5",
-   "published": "2026-11-19T20:00+09:00",
-   "summary": "Mothballed spaceport helps inspire new BBC sci-fi Sutherland &nbsp;&nbsp; BBC",
-   "publisher": "BBC",
-   "id": "91d38ffada844f5e",
-   "feed": "Google News EN: nasal spray (pharma terms)",
-   "kind": "news",
-   "tier": 2,
-   "matched": [],
-   "fetched": "2026-11-22T07:58+09:00",
-   "status": "dismissed",
-   "note": "false keyword match"
-  },
-  {
-   "title": "Suffern Clinic Offers Spravato Nasal Spray for Depression - Hoodline",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS1NndHVZTTdHSDJJLUtBbk9PWktKVHEyRFg4UFZTQmZid2JnaUtRb3lpQWRXeGszQlFvQWRkZ2hFd2NrbWZ4WVdJcGd1djBwa0VWWmU1dU9WcWNJSUhxUFp0QjVjcWxVU0t0ZDdwb0tjMk5YVG5WWFE4cmc0cV8zcElFb042UUxYVE5oa0t5bXIzZFBTMUJndy02MVVQbERUSjJ0SWttZ0xWbHc?oc=5",
-   "published": "2026-11-22T07:10+09:00",
-   "summary": "Suffern Clinic Offers Spravato Nasal Spray for Depression &nbsp;&nbsp; Hoodline",
-   "publisher": "Hoodline",
-   "id": "27fa0c715dd213fe",
-   "feed": "Google News EN: nasal spray (pharma terms)",
-   "kind": "news",
-   "tier": 2,
-   "matched": [
-    "Nasal Spray",
-    "Spravato"
-   ],
-   "fetched": "2026-11-22T07:58+09:00",
-   "status": "dismissed",
-   "note": "general clinical-practice piece, no new product fact"
-  },
-  {
-   "title": "Neffy Insurance Denials Hit Florida Blue Members - Hoodline",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSWlnZ1ZGczFDRERTMnlvZjFnVVp0OV9nSHlGVmtaV19tZzJWcldTMlluaHE1eEhEQVp2dEN2bHJBYlZrQXd0ZlIzUW1nYTQtbkkySFUwdTJzel82bW9SQmVsV2RYb0cxMUNEbjVnVDR6NDNyNDFFUHFIZ0JJcTJOS0tCczhaYTZmT0cxWkN2Slk5TlRwZHBka3JiUnVYWHFSVUR1bVNfZU8?oc=5",
-   "published": "2026-11-21T21:39+09:00",
-   "summary": "Neffy Insurance Denials Hit Florida Blue Members &nbsp;&nbsp; Hoodline",
-   "publisher": "Hoodline",
-   "id": "0c4943de9e950bf8",
-   "feed": "Google News EN: nasal spray (pharma terms)",
-   "kind": "news",
-   "tier": 2,
-   "matched": [
-    "Neffy"
-   ],
-   "fetched": "2026-11-22T07:58+09:00",
-   "status": "dismissed",
-   "note": "US payer friction, not a stage/fact change"
-  },
-  {
-   "title": "Pfizer steps into in vivo CAR T space with $2.6B licensing deal - Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbEJYTUNYd1ZXNjFQaXVrcEg4NlI0aU43V1NMaXVTekJOUzVwejhqbDBHUnN3VXd0V19xc3o3dWx4UDVMTnNTTG9HUUk4cldvYnJLQmQzdTVISjJKSXlhVVRKZ01qN2UyWWlNSW1UbWtBM0tIeS1QM0FqakZxT2szUE1laEdXTEZMTEdZSi1GdC1PMXBLamkzN2R2VkdsbkVCZmR1U2w3UkhxdjBKSHVENC1tYm5xNFNz?oc=5",
-   "published": "2026-11-21T06:39+09:00",
-   "summary": "Pfizer steps into in vivo CAR T space with $2.6B licensing deal &nbsp;&nbsp; Drug Discovery News",
-   "publisher": "Drug Discovery News",
-   "id": "5f3133a77efa28df",
-   "feed": "Google News EN: nose-to-brain",
-   "kind": "news",
-   "tier": 2,
-   "matched": [],
-   "fetched": "2026-11-22T07:58+09:00",
-   "status": "dismissed",
-   "note": "not intranasal / wrong route"
-  },
-  {
-   "title": "Nanocarriers Offer Delivery Pathways for Emerging Alzheimer RNA Therapeutics - Bioengineer.org",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdEo2VXRGZXlNQkF3UmZvazE4RmpJVFBXVGZlZ24xUFJnYkNuZG1RVzRNdkw5ckZXa0RiNE9SaDZnTjZJTkNBMWJNY0NNY094aGtFMVM4TFJCdUNMd2lHS0E2OU5Qd0Rvb0pnSkhndC0wdFRKdW1tM2s5YlItYjVMTGhqSjdKSmtuOFJJUzJUOE1od29WZDBrUW5QVUhrdW9Ja2JJ?oc=5",
-   "published": "2026-11-22T00:32+09:00",
-   "summary": "Nanocarriers Offer Delivery Pathways for Emerging Alzheimer RNA Therapeutics &nbsp;&nbsp; Bioengineer.org",
-   "publisher": "Bioengineer.org",
-   "id": "57e01ec0922fc5cc",
-   "feed": "Google News EN: nose-to-brain",
-   "kind": "news",
-   "tier": 2,
-   "matched": [],
-   "fetched": "2026-11-22T07:58+09:00",
-   "status": "dismissed",
-   "note": "academic/preclinical, no identifiable sponsor"
-  },
-  {
-   "title": "ALK presents new data at FAAM-EUROBAT-ISMA 2026: Data from - GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPMUd2QklqcWdBVlR5SFJkX2NMOVNkMXAzdjktUGJRYXJZSEdPVHFWejhaY0ExN3otc3BtX1VYWVVUb05xZ1V2aXdBQzkydUtiVzR2blBfV0FfV3VBb3hhSFdyWGw5dnc0RXZGZzNjVDBxSGJCdTJaYXJvS2l0U0dieW9scFFWYmk5SGhBbElYS3kweDRseER0ZVdvM3FXaTFQRkJIcE8wcXhwYTlvQnYyYWpXbEhmYzF4SWJqRFlSLVVYMTY1S3ZjY09XU0N3NGEyYmxpZ1ZucHlUVDJFUUxZamlLMUpzcGpRQm9sUVREcVlZUm5fbl9qM1YzODA2ODZMVkdCV1BIbW1XY0stRVNyT2FZTjFUUnoxV3Z2UHhCOFBvQW84MzNwa3c0d181eUdJQUFoYVRjZHJDMnBDOUJ5dGNQSVQyRzh3S3JWYklzenZPYkVLZzYteE1FUTBNNXJCOHY0eXc2X0NRLVFV?oc=5",
-   "published": "2026-11-19T17:03+09:00",
-   "summary": "ALK presents new data at FAAM-EUROBAT-ISMA 2026: Data from &nbsp;&nbsp; GlobeNewswire",
-   "publisher": "GlobeNewswire",
-   "id": "ede0449f27c90e3e",
-   "feed": "Google News EN: wires intranasal",
-   "kind": "wire",
-   "tier": 1,
-   "matched": [],
-   "fetched": "2026-11-22T07:58+09:00",
-   "status": "used",
-   "note": "neffy card update (ALK data, dup wire)"
-  },
-  {
-   "title": "Fierce Biotech Fundraising Tracker '26: VitriVax scores $87M; Ansa adds $71.5M series C - Fierce Biotech",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
-   "published": "2026-11-19T17:00+09:00",
-   "summary": "Fierce Biotech Fundraising Tracker '26: VitriVax scores $87M; Ansa adds $71.5M series C &nbsp;&nbsp; Fierce Biotech",
-   "publisher": "Fierce Biotech",
-   "id": "5efb9915000a43f1",
-   "feed": "Google News EN: trade press nasal",
-   "kind": "news",
-   "tier": 2,
-   "matched": [],
-   "fetched": "2026-11-22T07:58+09:00",
-   "status": "dismissed",
-   "note": "market-research report, out of scope"
-  },
-  {
-   "title": "Milestone Pharmaceuticals (Nasdaq:MIST) - Stock Analysis - Simply Wall St",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcjhPd2pjS0hEWUdkRHROeENmY05HRW1LQldDX3Z0QlJucEJ6bTNDNW5sdVZoUjJVWUQ0dDd0b2hNZFFVaWtBTUZnN1RlaGlId1J5UDVLa05fYnRmbktfUXFsM1M3eVFqTW9zOGhETDRVQzZqS0R6RHF6S2NjOGRCLTNVbXBtcHZ4b1NUdmxNdlZNd3NBZ2NvSA?oc=5",
-   "published": "2026-11-19T17:00+09:00",
-   "summary": "Milestone Pharmaceuticals (Nasdaq:MIST) - Stock Analysis &nbsp;&nbsp; Simply Wall St",
-   "publisher": "Simply Wall St",
-   "id": "0306e2df3344f94d",
-   "feed": "Google News EN: China nasal approvals",
-   "kind": "news",
-   "tier": 2,
-   "matched": [
-    "Milestone Pharmaceuticals"
-   ],
-   "fetched": "2026-11-22T07:58+09:00",
-   "status": "dismissed",
-   "note": "stock analysis, no new fact"
-  },
-  {
-   "title": "치료저항성 우울증, 환각성 물질 '메부포테닌' 비강 투여 효과 확인 : 병원·제약 - 의약일보",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00bG1ZZ3JfTnJyYVU2bmtNUGVHSzJUNGRMRlJKNXpwU004UmM5V25qQnBmaml5SG4wMXlpUm1JWTl4U28wMDJEMWVZWGdlWlFPWjNWSQ?oc=5",
-   "published": "2026-11-21T14:18+09:00",
-   "summary": "치료저항성 우울증, 환각성 물질 '메부포테닌' 비강 투여 효과 확인 : 병원·제약 &nbsp;&nbsp; 의약일보",
-   "publisher": "의약일보",
-   "id": "20990e6d6def9c9e",
-   "feed": "Google News KO: 비강 제약",
-   "kind": "press_ko",
-   "tier": 2,
-   "matched": [
-    "비강 투여"
-   ],
-   "fetched": "2026-11-22T07:58+09:00",
-   "status": "dismissed",
-   "note": "dup bpl-003 JAMA data, already tracked"
-  },
-  {
-   "title": "www.linkedin.com/pulse/intran...",
-   "link": "https://www.linkedin.com/pulse/intranasal-vaccine-market-growth-us-japan-south-2wf6f/",
-   "published": "2026-11-21T19:50+09:00",
-   "summary": "Intranasal Vaccine Market: Growth in US, Japan, South Korea, UK & Germany (2026–2033)",
-   "publisher": "Bluesky @kalyani97.bsky.social",
-   "post": "https://bsky.app/profile/kalyani97.bsky.social/post/3n2swkrup3222",
-   "id": "e7c4c61917d56faa",
-   "feed": "Bluesky search",
-   "kind": "social",
-   "tier": 3,
-   "matched": [
-    "Intranasal"
-   ],
-   "fetched": "2026-11-22T07:58+09:00",
-   "status": "dismissed",
-   "note": "not a pharma pipeline item"
-  },
-  {
-   "title": "ﾈﾌｨ=ｻｰﾝ🐭💜 10,000再生！  おめでとうございます！！！ 🎉🎉🎊🎊㊗️🎊🎊🎉🎉 (๑>◡<๑)b #再生回数お祝いの記録 #ネフィ一座  【歌ってみた】ODDS&ENDS/ryo(supercell) Covered by NEFFY",
-   "link": "https://youtu.be/wLVqOdfRRVo",
-   "published": "2026-11-21T22:12+09:00",
-   "summary": "【歌ってみた】ODDS&ENDS/ryo(supercell) Covered by NEFFY",
-   "publisher": "Bluesky @cyberpenguin.jp",
-   "post": "https://bsky.app/profile/cyberpenguin.jp/post/3n2t6huoym52n",
-   "id": "ca8b82052764a8cc",
-   "feed": "Bluesky search",
-   "kind": "social",
-   "tier": 3,
-   "matched": [
-    "NEFFY"
-   ],
-   "fetched": "2026-11-22T07:58+09:00",
-   "status": "dismissed",
-   "note": "false keyword match"
-  },
-  {
    "title": "Triptolide Alleviates Allergic Rhinitis Inflammation Linked to p38 MAPK Pathway Suppression - Bioengineer.org",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ09ucHBRY0lJa1FUbkdNZFBNTEJaOGt1SUhfZG8xVzlRb3l1SHVTWnRLTXVFVGtPRTNCRXdJR2xuc3pYT1p2bHhsZHBHTjd2Q2F2aWZsVnV2NllaNnJtTElINTZYM2RQRlVJdFB6ODlQV25mbnlPM29lYzBkLUFPRjFxSUxldjVBcTVxQzZwbnFVT1hQYlFEZFUwQnJNeUIyRVRDRHk1VHZHX3BjMFFPbDB4RmZ2OW8?oc=5",
    "published": "2026-11-21T02:35+09:00",
@@ -6938,7 +6713,145 @@
    ],
    "fetched": "2026-12-12T18:18+09:00",
    "status": "new"
+  },
+  {
+   "title": "Intranasal Bumetanide Bioequivalence Data, Next Steps: Andrew Ambrosy, MD - The American Journal of Managed Care",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZHl2LVFVX3Uxa2k5bmNJNnd5NXR1R3c0dmVnT1ZOR0h3RXZUWmtNMVQwQklOdG1aTVdtQWhzdjJjeF83cVpYRmtiY0FFTXlBVTZ5M0ZDMkNnRDk5QWJOcHVySzllcElLRkdRbDc0OFJ1U3BCWVp1cnBkbFJCVVJZQ3NsNlBVNm84X2s1SmNzbTJQWV9Cb3BRMkdIeW8?oc=5",
+   "published": "2026-12-13T08:23+09:00",
+   "summary": "Intranasal Bumetanide Bioequivalence Data, Next Steps: Andrew Ambrosy, MD &nbsp;&nbsp; The American Journal of Managed Care",
+   "publisher": "The American Journal of Managed Care",
+   "id": "be6f9b6f3312fdf7",
+   "feed": "Google News EN: intranasal",
+   "kind": "news",
+   "tier": 2,
+   "matched": [
+    "Intranasal"
+   ],
+   "fetched": "2026-12-13T16:27+09:00",
+   "status": "new"
+  },
+  {
+   "title": "LTR Pharma (ASX:LTP) - Stock Analysis - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY1dXX2hJa2cxN0FwZGtwcDZDclNwSDhaa2JPczVFbjBFTk9DNWNnMUU3U3dpd0tqcnN3WGZ3ZUt1ZkxEX0ZPRTJLdmVnMS02Q0FoS0NtQ09VS1ZEdngtODB4MmV5WFFuOXVvMEpuS0kzVzI1QnNYel96NGU1R1hRRXgyLUE0b1Z2?oc=5",
+   "published": "2026-12-10T17:00+09:00",
+   "summary": "LTR Pharma (ASX:LTP) - Stock Analysis &nbsp;&nbsp; Simply Wall St",
+   "publisher": "Simply Wall St",
+   "id": "6cb3aa55e77004cf",
+   "feed": "Google News EN: intranasal",
+   "kind": "news",
+   "tier": 2,
+   "matched": [],
+   "fetched": "2026-12-13T16:27+09:00",
+   "status": "new"
+  },
+  {
+   "title": "Honey Breath Reviews: HoneyBreath Oral Spray Launches in the U.S. With Full Supplement Facts Panel - USA Today",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOE50VnZfeTJkTzBkUVZFaS1XQzlvNlEzbHo4TGVVTXFSOFNuNXdmR0dTRnRRMzVlYVhMS1NBNmNIVTh3SUlfUXJ6YjVWVVhpeTJQbmV6S3hRNUxjcjJYZGpETHRwN2Q4SXpMVXBLYkhuT3hjQ1oydkR0Y1RPcE40TmRUR0xKSXpUY2g1Rnk1Tm11WERid1VQWEZMWkR5VGtsdC1pN2hPQVAyY1FHWG1mQjFfbUJuMm1ja09ES2Z1VkxpNm50dWpTUTdGNXZ2Wi1MS2l5Vm4wXy1Dd1lycVdoeTNR?oc=5",
+   "published": "2026-12-13T15:24+09:00",
+   "summary": "Honey Breath Reviews: HoneyBreath Oral Spray Launches in the U.S. With Full Supplement Facts Panel &nbsp;&nbsp; USA Today",
+   "publisher": "USA Today",
+   "id": "bdf66ca60fa251c5",
+   "feed": "Google News EN: nasal spray (pharma terms)",
+   "kind": "news",
+   "tier": 2,
+   "matched": [],
+   "fetched": "2026-12-13T16:27+09:00",
+   "status": "new"
+  },
+  {
+   "title": "OTC Opioid Overdose Spray Set For European Roll Out Following EC Approval - HBW Insight",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZHhUMVNuMjJLWWxSYlU1SXRIUDBrS1ZEQ0Y5X2ViaUZVSEdodGxSakVhZkJzOExGblY2S0dxT18xVk5YSW4wOVZXaXVWS21rcUZ0VDlkcG1Tc2p6Y3NzMFlkU3M5YjBPMExSSUVtNGk0MGQwUDFtUk5ZdUNENnpmbE9nbnpnRlI5U1pkcVNYaVdXN0VZYWMtX3pXRlhfb2lBVGdBckx0T05NUXRMbFNoMXo5b2t4OFZWN2QxZkEwdktGbVo3WDltWWRrZ2FBZjRiR1NnVHZhazNyQmJQaDJBVnI0SHJkT1lZYTNyZ0FVVUFHTWpBVXJTR3NtMA?oc=5",
+   "published": "2026-12-11T23:56+09:00",
+   "summary": "OTC Opioid Overdose Spray Set For European Roll Out Following EC Approval &nbsp;&nbsp; HBW Insight",
+   "publisher": "HBW Insight",
+   "id": "e036166114c8d1ef",
+   "feed": "Google News EN: nasal spray (pharma terms)",
+   "kind": "news",
+   "tier": 2,
+   "matched": [],
+   "fetched": "2026-12-13T16:27+09:00",
+   "status": "new"
+  },
+  {
+   "title": "表情豊かな羊たちに注目！ヴァンドームブティックから2027年の干支「未」モチーフのアクセサリー5点が発売 - ニコニコニュース",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfclZhZk1IRkRIMXViLVFhVkFoamhVQmNZeG5IblNOTGRPYXlMN0lEelJnNzRvUW1ONUZpanNLMjhfYlJtNk11RHo1allLN1RidTNfNGZiaEdhWDBnc0tOeDJuOVo0eUZoRzJ6ZVVkNTQwcjA?oc=5",
+   "published": "2026-12-12T23:33+09:00",
+   "summary": "表情豊かな羊たちに注目！ヴァンドームブティックから2027年の干支「未」モチーフのアクセサリー5点が発売 &nbsp;&nbsp; ニコニコニュース",
+   "publisher": "ニコニコニュース",
+   "id": "e53cb5ae3202c77a",
+   "feed": "Google News JA: 点鼻",
+   "kind": "news",
+   "tier": 2,
+   "matched": [],
+   "fetched": "2026-12-13T16:27+09:00",
+   "status": "new"
+  },
+  {
+   "title": "初级保健呼吸道感染低成本干预策略的成本效用评价：鼻喷剂与行为干预的随机试验内经济学评估 - 生物通",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yUFpuNHJmSlF2Q2NzbWRUSFpnOGNQQXRaREZLQnNIYnFuV2tmclRYYjk3TWNKQ3F1a0JKRXROckpWazVzRGVlNXltQ3MwNHFjUUhvVGhuN2FPejBmbnV6SElfLWs4Mm5vTmo5ZTFn?oc=5",
+   "published": "2026-12-13T08:56+09:00",
+   "summary": "初级保健呼吸道感染低成本干预策略的成本效用评价：鼻喷剂与行为干预的随机试验内经济学评估 &nbsp;&nbsp; 生物通",
+   "publisher": "生物通",
+   "id": "cb12ebeecf7b5798",
+   "feed": "Google News ZH: 鼻喷",
+   "kind": "news",
+   "tier": 2,
+   "matched": [
+    "鼻喷"
+   ],
+   "fetched": "2026-12-13T16:27+09:00",
+   "status": "new"
+  },
+  {
+   "title": "Intranasal Bumetanide Bioequivalence Data, Next Steps: Andrew Ambrosy, MD",
+   "link": "https://www.ajmc.com/view/intranasal-bumetanide-bioequivalence-data-next-steps-andrew-ambrosy-md",
+   "published": "2026-12-13T04:05+09:00",
+   "summary": "",
+   "publisher": "AJMC Articles",
+   "id": "20d795a46b513cf3",
+   "feed": "AJMC",
+   "kind": "news",
+   "tier": 2,
+   "matched": [
+    "Intranasal"
+   ],
+   "fetched": "2026-12-13T16:27+09:00",
+   "status": "new"
+  },
+  {
+   "title": "欧洲药管局委员会建议批准鼻喷剂治疗阵发性室上性心动过速",
+   "link": "https://www.decodenewsai.us/posts/2026-12-12-etripamil-tachymist-ema-chmp-psvt-milestone-7d4272",
+   "published": "2026-12-12T22:38+09:00",
+   "summary": "欧洲药管局委员会建议批准鼻喷剂治疗阵发性室上性心动过速",
+   "publisher": "Bluesky @decodenews.bsky.social",
+   "post": "https://bsky.app/profile/decodenews.bsky.social/post/3n4hzplbbgb2j",
+   "id": "aaef280fa0c42c74",
+   "feed": "Bluesky search",
+   "kind": "social",
+   "tier": 3,
+   "matched": [
+    "鼻喷"
+   ],
+   "fetched": "2026-12-13T16:27+09:00",
+   "status": "new"
+  },
+  {
+   "title": "European Panel Backs Milestone Nasal Spray for Rapid Heart Rhythm",
+   "link": "https://www.decodenewsai.us/en/posts/2026-12-12-etripamil-tachymist-ema-chmp-psvt-milestone-7d4272",
+   "published": "2026-12-12T22:37+09:00",
+   "summary": "European Panel Backs Milestone Nasal Spray for Rapid Heart Rhythm",
+   "publisher": "Bluesky @decodenews.bsky.social",
+   "post": "https://bsky.app/profile/decodenews.bsky.social/post/3n4hzooesma2o",
+   "id": "e1aa71ade0aee587",
+   "feed": "Bluesky search",
+   "kind": "social",
+   "tier": 3,
+   "matched": [
+    "Nasal Spray"
+   ],
+   "fetched": "2026-12-13T16:27+09:00",
+   "status": "new"
   }
  ],
- "updated": "2026-12-12T18:18+09:00"
+ "updated": "2026-12-13T16:27+09:00"
 }
