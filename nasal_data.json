@@ -628,7 +628,7 @@
      "pcd": "2027-09",
      "n": 272,
      "results": false,
-     "updated": "2026-10-27"
+     "updated": "2026-12-11"
     }
    ],
    "noTrial": null,
@@ -3127,7 +3127,7 @@
      "pcd": "2028-12-30",
      "n": 137,
      "results": false,
-     "updated": "2026-10-21"
+     "updated": "2026-12-10"
     },
     {
      "nct": "NCT05281263",
@@ -3423,7 +3423,7 @@
      "pcd": "2027-11-15",
      "n": 80,
      "results": false,
-     "updated": "2026-12-04"
+     "updated": "2026-12-11"
     }
    ],
    "noTrial": null,
@@ -4111,11 +4111,11 @@
     {
      "nct": "NCT06850805",
      "phase": "Ph3",
-     "status": "RECRUITING",
-     "pcd": "2028-03-31",
-     "n": 84,
+     "status": "ACTIVE_NOT_RECRUITING",
+     "pcd": "2026-12-11",
+     "n": 48,
      "results": false,
-     "updated": "2026-09-18"
+     "updated": "2026-12-11"
     }
    ],
    "noTrial": null,
@@ -4321,11 +4321,11 @@
     {
      "nct": "NCT07465965",
      "phase": "Ph1",
-     "status": "RECRUITING",
+     "status": "COMPLETED",
      "pcd": "2026-08-21",
-     "n": 60,
+     "n": 74,
      "results": false,
-     "updated": "2026-03-12"
+     "updated": "2026-12-10"
     }
    ],
    "noTrial": null,
