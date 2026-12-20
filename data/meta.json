@@ -260,28 +260,27 @@
    "items": 0
   }
  },
- "last_update_run": "2026-12-14T08:01:00+09:00",
- "rotation_cursor": "kr-caregen-spikedown",
+ "last_update_run": "2026-12-21T08:00:59+09:00",
+ "rotation_cursor": "neffy",
  "source_health": {
-  "ema.europa.eu": "ok this run - EPAR for Tachymist (etripamil) confirmed CHMP positive opinion 10 Dec 2026",
-  "accessdata.fda.gov": "ok this run - Drugs@FDA record for NDA 219500 confirmed Enbumyst (bumetanide) approval 12 Sep 2025, found late",
-  "globenewswire.com": "refuses scripts (403) this run - used finviz.com and quiverquant.com mirrors (GLOBE NEWSWIRE dateline preserved) for Silo Pharma's Dec 2 allowance and Dec 8 patent-grant releases, biopharmawatch.com mirror for NeOnc (unchanged from last week), sttinfo.fi/tt.se mirror for Mundipharma (unchanged from last week)",
-  "businesswire.com": "refuses scripts (403); streetinsider.com and greenstocknews.com also refused (403) this run",
-  "neonctechnologies.gcs-web.com": "refuses scripts (403) this run",
-  "newsfilecorp.com (TMX Newsfile)": "returned empty content this run - could not independently confirm the PreveCeutical/Nemera nose-to-brain MoU (TSXV: PREV) via its own wire; only trade-press rewrites of the same release found, so left out of cards/news",
-  "fda.gov": "refuses scripts for press pages - accessdata.fda.gov subdomain worked this run",
-  "clinicaltrials.gov": "blocked in cloud sandbox - use data/weekly files",
-  "동국제약 (Dong Kook) 코앤텍 10g launch": "not re-checked this run (outside rotation batch)",
-  "trial sync/discovery (sync_trials.py, discover_trials.py)": "data/weekly/trial_changes.json (7 entries, all non-notable registry timestamp refreshes) and trial_leads.json (1 lead: NCT07045597, Sohag Univ. academic trial of generic intranasal midazolam, different sponsor/indication from biodeal-midazolam-nasal - not linked) generated 2026-12-07T09:03, consumed this run",
-  "Silo Pharma SPC-15 (intranasal PTSD)": "confirmed this run via finviz/quiverquant GlobeNewswire mirrors - new card added (last week left in Watching for lack of an openable source)",
-  "PreveCeutical/Nemera nose-to-brain MoU": "platform-level R&D collaboration (Sol-Gel + Guided Stream Technology), no named drug candidate and no independently-openable Tier1/2 source this run - left out",
-  "Milestone/Everest etripamil EU filing": "EU CHMP positive opinion (Tachymist) is a new regulatory step for the global/Milestone entity, distinct from the China NMPA approval already reflected in the card's market lane"
+  "harmonybiosciences.com": "refuses scripts (403) this run - used biospace.com mirror (Harmony's own press-release text, GlobeNewswire dateline preserved) for the Neurelis acquisition",
+  "esperion.com": "refuses scripts (403) this run - used sec.gov 8-K exhibit (deal terms) and finviz.com GlobeNewswire mirror (closing date) for the Corstasis acquisition close",
+  "novonordisk.com": "press release pages did not render content via fetch this run (JS-driven) - used inderes.fi GlobeNewswire mirror for the Ceban/semaglutide-nasal-spray injunction",
+  "aptar.com": "ok this run - own pages confirmed Decoy Therapeutics pan-coronavirus nasal device selection (17 Dec 2026) and LuerVax CE marking (14 Oct 2026, already on page from a prior run)",
+  "clinicaltrials.gov": "blocked in cloud sandbox - used data/weekly/trial_changes.json (3 notable changes: NCT07756294 status, NCT07221162 pcd, NCT06441968 results) and prior sync data already written into nasal_data.json",
+  "NeOnc NEO212 FDA minutes (18 Dec 2026)": "verified via biospace.com/morningstar mirrors - NEO212 confirmed to be an ORAL formulation, not intranasal; left out entirely (NEO100 remains the only intranasal NeOnc card)",
+  "Upstream Bio verekitug VIBRANT trial (CRSwNP, Lancet Resp Med)": "verified route of administration is subcutaneous injection, not intranasal, despite the nasal indication - left out",
+  "Novo Nordisk vs Ceban compounded semaglutide nasal spray (Semanova)": "added as a news item (Regulatory, found late 5 Aug 2026) rather than a new card - it is an enjoined/unapproved compounded product, not a legitimate pipeline asset",
+  "Decoy Therapeutics pan-coronavirus nasal candidate": "Tier1 confirmed (aptar.com, biospace.com) but no product brand/code disclosed yet (platform only) - fails the defined-product bar; added as news, listed in Watching",
+  "NuMe Peptides nasal peptide line / Altrova Health O-Spray": "NuMe is a research-chemical retailer (Semax/Selank/BPC-157), not a regulated medicine; Altrova O-Spray had no Tier1/2 source (kalkine.ca only) - both left out",
+  "EPIK Biosciences ketamine/ibogaine pre-IND (19 Dec 2026)": "no confirmed intranasal formulation or defined product code tied to the opioid-use-disorder program this run - left out",
+  "조아제약 (JOA Pharma) 시원타조아나잘스프레이 recall (16 Dec 2026)": "oxymetazoline OTC decongestant, labeling-only recall - out of scope generic, left out"
  },
  "last_update_counts": {
-  "cards_updated": 1,
-  "cards_added": 2,
-  "news_added": 3,
-  "leads_triaged": 140,
+  "cards_updated": 4,
+  "cards_added": 1,
+  "news_added": 4,
+  "leads_triaged": 160,
   "rotation_checked": 25
  }
 }

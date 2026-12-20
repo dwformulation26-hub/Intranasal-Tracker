@@ -4737,7 +4737,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-14T16:36+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "LTR Pharma stock outlook, no new fact"
   },
   {
    "title": "Pharma Developer Gets Positive EU Recommendation for Nasal Spray as Partnership Talks Continue - Streetwise Reports",
@@ -4753,7 +4754,8 @@
     "Nasal Spray"
    ],
    "fetched": "2026-12-14T16:36+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Milestone/etripamil CHMP, already on card"
   },
   {
    "title": "Honey Breath Reviews: HoneyBreath Oral Spray Introduces a New Formula With Detailed Supplement Facts - USA Today",
@@ -4767,7 +4769,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-14T16:36+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "oral spray supplement, not pharma"
   },
   {
    "title": "Johnson & Johnson reports deep, durable responses with DARZALEX FASPRO (daratumumab and hyaluronidase-fihj)-based quadruplet regimen in newly diagnosed multiple myeloma after nearly seven years of follow up - BioSpace",
@@ -4781,7 +4784,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-14T16:36+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Darzalex, not nasal"
   },
   {
    "title": "Layoff Tracker: Aligos, Alumis, Neumora make staff cuts in California, Massachusetts - BioSpace",
@@ -4795,7 +4799,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-14T16:36+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "layoff tracker, unrelated"
   },
   {
    "title": "빅파마, 환각제 기반 우울증 치료제 주목 - 메디칼업저버",
@@ -4809,7 +4814,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-14T16:36+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "psychedelics market overview, no product"
   },
   {
    "title": "\"애착 호르몬 줄어들면 '치매' 위험까지…일상 속 교감으로 극복해야\" - 뉴시스",
@@ -4823,7 +4829,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-14T16:36+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "oxytocin/dementia feature, no product"
   },
   {
    "title": "70種類の周波数×10段階のEMSレベル≫ 1回10分、装着してボタンを押すだけの鼻専用EMS美顔器「イコエル - ニコニコニュース",
@@ -4837,7 +4844,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-14T16:36+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "cosmetic EMS nose device, not drug"
   },
   {
    "title": "www.linkedin.com/pulse/intran...",
@@ -4854,7 +4862,8 @@
     "Intranasal"
    ],
    "fetched": "2026-12-14T16:36+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "social, no openable link"
   },
   {
    "title": "Nasal Stem Cell Vesicles Improved Hearing Measures in Aging Mice - Bioengineer.org",
@@ -4868,7 +4877,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic mouse study, no company/product"
   },
   {
    "title": "Review Maps CD4 T Cells’ Potential in Broader Influenza Immunity - Bioengineer.org",
@@ -4882,7 +4892,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic flu immunity review, no product"
   },
   {
    "title": "Intranasal Drug Delivery Market to Reach US$24.1 Billion by 2033 - openPR.com",
@@ -4898,7 +4909,8 @@
     "Intranasal"
    ],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "market-size report"
   },
   {
    "title": "Novo Nordisk secures Dutch injunction against Ceban's unapproved semaglutide spray - scanx.trade",
@@ -4912,7 +4924,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "Novo/Ceban injunction added as news (found late, 2026-08-05)"
   },
   {
    "title": "Tonix Pharmaceuticals Announces Preclinical Data of TNX-1500 (mosdaprubart), an anti-CD40L Monoclonal Antibody, for the Prevention of Graft-versus-Host Disease, at the 68th ASH Annual Meeting - The Manila Times",
@@ -4926,7 +4939,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Tonix TNX-1500 anti-CD40L mAb, not intranasal"
   },
   {
    "title": "Team completes first inpatient study in search for vaccine to reduce coronavirus transmission - Medical Xpress",
@@ -4940,7 +4954,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic Oxford challenge study, no company/card"
   },
   {
    "title": "Co-Developed by Greg Bachmann, JANUS Wellness Unveils Mental Health and Addiction Care Model in Fort Washington - Peoria Journal Star",
@@ -4954,7 +4969,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "addiction care model, not intranasal product"
   },
   {
    "title": "PreveCeutical Medical Inc. (CN:PREV) signs Nemera MoU to test Sol-Gel nose-to-brain delivery - kalkine.ca",
@@ -4971,7 +4987,8 @@
     "nose-to-brain"
    ],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "PreveCeutical/Nemera MoU, no Tier1/2 openable source"
   },
   {
    "title": "Bright Minds Biosciences Stock Faces Sharp Selling Pressure as Clinical Development and Regulatory Uncertainty Weigh on Sentiment - kalkine.ca",
@@ -4985,7 +5002,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock sentiment piece, no new fact"
   },
   {
    "title": "HOW Is Noveris Health Sciences Funding Itself While Its Strategic Review Continues? - kalkine.ca",
@@ -4999,7 +5017,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated company, no nasal product"
   },
   {
    "title": "Altrova Health Inc. (CN:ROVA) completes delivery of first U.S. O-Spray order to peptide distributor - kalkine.ca",
@@ -5013,7 +5032,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Altrova O-Spray unverifiable, Tier3 only"
   },
   {
    "title": "BioMark Diagnostics Inc. (CN:BUX) Secures Two Peer-Reviewed Publications and Extends 7.6 Million Warrants - kalkine.ca",
@@ -5027,7 +5047,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated company, no nasal product"
   },
   {
    "title": "Biomind Labs Inc (BMND): Looking Beyond the Beta — Understanding High-Volatility Exposure and Its Trade-Offs for Investors - kalkine.ca",
@@ -5041,7 +5062,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock volatility piece, no new fact"
   },
   {
    "title": "Seegnal Inc. (TSXV:SEGN) Names Gadi Levin CEO and Alan Rootenberg CFO Amid Funding Strain - kalkine.ca",
@@ -5055,7 +5077,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated company, no nasal product"
   },
   {
    "title": "Light AI Inc. (CN:ALGO) Calls March Special Meeting After Matri Capital Requisition Seeks Board Expansion - kalkine.ca",
@@ -5069,7 +5092,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated company, no nasal product"
   },
   {
    "title": "DIAGNOS Inc. (TSXV:ADK) Outlines Its Vision for AI in Eye Care at Toronto Vision Symposium - kalkine.ca",
@@ -5083,7 +5107,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated company, no nasal product"
   },
   {
    "title": "Mundipharma Presents New Phase III ReSPECT Subgroup Analyses at the American Society of Hematology (ASH) Annual Meeting 2026 - Business Wire",
@@ -5097,7 +5122,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Mundipharma rezafungin IV antifungal, false keyword match"
   },
   {
    "title": "Tonix Pharmaceuticals Announces Preclinical Data of - GlobeNewswire",
@@ -5111,7 +5137,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Tonix TNX-1500, not intranasal"
   },
   {
    "title": "NeOnc CEO Amir Heshmatpour Acquires All Remaining Shares of Selling Pre-IPO Shareholder - GlobeNewswire",
@@ -5125,7 +5152,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NeOnc CEO share purchase, out of scope"
   },
   {
    "title": "Noveome Biotherapeutics Appoints Industry Veteran David Cory as Chief Executive Officer and Board Director - GlobeNewswire",
@@ -5139,7 +5167,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Noveome CEO appointment, not nasal"
   },
   {
    "title": "Tirzepatide Cost Per Month: Ozari Health Launches - GlobeNewswire",
@@ -5153,7 +5182,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "tirzepatide cost index, not nasal"
   },
   {
    "title": "NeOnc CEO Amir Heshmatpour Acquires All Remaining Shares of Selling Pre-IPO Shareholder - BioSpace",
@@ -5167,7 +5197,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NeOnc CEO share purchase, out of scope"
   },
   {
    "title": "코로나19 전파 줄이는 코 분무형 백신 개발 속도…英 연구진 첫 입원형 인체감염 연구 완료 - 메디컬투데이",
@@ -5181,7 +5212,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "same Oxford challenge study, Korean recap"
   },
   {
    "title": "2025年承認新薬の使用実態を探る - Medical Tribune",
@@ -5195,7 +5227,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "2025 new-drug usage roundup (JP), no nasal specific"
   },
   {
    "title": "医療機関向け「NoseBrush」発売。花粉対策に新たな選択肢、鼻の入口「鼻前庭」をやさしくケアする新しいアプローチ - ニコニコニュース",
@@ -5209,7 +5242,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NoseBrush mechanical device, drug-free, not analogous to tracked barrier products"
   },
   {
    "title": "每周五，一堂不散的“病例课” —— 民航医学中心（民航总医院）举办2026年11月病例大查房系列学术活动 - 北京市卫生健康委员会",
@@ -5223,7 +5257,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated medical education event"
   },
   {
    "title": "三九贴开贴了，鼻炎还是总反复？老鼻炎别只“治标”，内调固表才稳 - 三湘都市报",
@@ -5237,7 +5272,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-15T22:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "TCM patch for rhinitis, not nasal spray"
   },
   {
    "title": "How Respiratory Vaccine Research in 2026 Could Shape Future Flu Seasons - News-Medical",
@@ -5251,7 +5287,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "respiratory vaccine research overview, no specific product"
   },
   {
    "title": "Aptar Pharma secures CE marking for LuerVax intranasal vaccine device - scanx.trade",
@@ -5269,7 +5306,8 @@
     "intranasal"
    ],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "Aptar LuerVax CE marking already on card news (found late, pre-existing entry)"
   },
   {
    "title": "R3 Stem Cell Named Global Top Stem Cell Therapy Company 2026 by Business Fortune Magazine - Florida Today",
@@ -5283,7 +5321,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stem cell company award, not nasal"
   },
   {
    "title": "NeOnc Technologies Holdings Advances NEO100 and NEO212 Clinical and Regulatory Pathways as CEO Increases Share Purchases - Quiver Quantitative",
@@ -5299,7 +5338,8 @@
     "NEO100"
    ],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NeOnc CEO share purchase; NEO212 confirmed oral (not intranasal)"
   },
   {
    "title": "NeOnc among Biotech Stocks with Important Catalysts Advancing Key Programs - The Manila Times",
@@ -5313,7 +5353,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate of above"
   },
   {
    "title": "Intranasal Corticosteroids Market: Advancements in Nasal - openPR.com",
@@ -5329,7 +5370,8 @@
     "Intranasal"
    ],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "market-size report"
   },
   {
    "title": "What Does Firebrick's Nasodine Sinus Rinse Launch Mean for Its Product Range (ASX:FRE)? - Kalkine",
@@ -5345,7 +5387,8 @@
     "Nasodine"
    ],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Nasodine commentary, no new fact vs card"
   },
   {
    "title": "Legal Ketamine Treatment Center Plans NJ Clinic Openings in 2027 - Heady NJ",
@@ -5359,7 +5402,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "ketamine clinic openings, not a nasal product"
   },
   {
    "title": "Novo Nordisk launches Wegovy weight-loss pill in Germany - scanx.trade",
@@ -5373,7 +5417,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Wegovy oral pill, not nasal"
   },
   {
    "title": "EMA Recommends mRNA Flu Shot, Oral LDL Drug, Nasal Spray - Medscape",
@@ -5389,7 +5434,8 @@
     "Nasal Spray"
    ],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "EMA roundup re Tachymist, already on card"
   },
   {
    "title": "How to dodge the holiday flu - theSkimm",
@@ -5403,7 +5449,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "flu season lifestyle piece, no product"
   },
   {
    "title": "Dry Nose or Throat at 35,000 Feet: What to Pack for Each Stage of the Flight - Luxury Travel Magazine",
@@ -5417,7 +5464,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "travel/lifestyle piece, not pharma"
   },
   {
    "title": "Why Are So Many Analysts Backing This Pharma Co. in 2027? - Streetwise Reports",
@@ -5431,7 +5479,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock analyst piece, no product named"
   },
   {
    "title": "A Nasal Spray Appeared To Reverse Brain Ageing In 'Weeks' - Yahoo News Canada",
@@ -5447,7 +5496,8 @@
     "Nasal Spray"
    ],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic mouse study (Texas A&M), no company"
   },
   {
    "title": "Drug Developer Reports Strong FSHD1 Results but DM1 Data Leaves Questions Unanswered - Streetwise Reports",
@@ -5461,7 +5511,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "FSHD1/DM1 drug developer, not nasal"
   },
   {
    "title": "Inhalation and Nasal Spray Generic Drugs Market: Technological - openPR.com",
@@ -5477,7 +5528,8 @@
     "Nasal Spray"
    ],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "market-size report"
   },
   {
    "title": "Weekly Roundup on the Cannabis Sector & Psychedelic Sector - Market Exclusive",
@@ -5491,7 +5543,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "sector roundup, no specific product"
   },
   {
    "title": "The CEO Is Buying, Regulators Are Engaged, and NeOnc Has a Bigger Story to Tell - GlobeNewswire",
@@ -5505,7 +5558,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NeOnc CEO share purchase, out of scope"
   },
   {
    "title": "NeOnc among Biotech Stocks with Important Catalysts Advancing Key Programs - GlobeNewswire",
@@ -5519,7 +5573,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NeOnc stock-catalyst content piece, no new fact"
   },
   {
    "title": "Over the Counter (OTC) Drugs Market Assessment, Competitive Intelligence & Forecasting to 2035 - GlobeNewswire",
@@ -5533,7 +5588,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "OTC drugs market report"
   },
   {
    "title": "조아제약 비강분무제, 표시사항 미반영으로 일부 제조번호 회수 - 메디포뉴스",
@@ -5549,7 +5605,8 @@
     "비강분무"
    ],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "JOA Pharma oxymetazoline OTC recall (labeling only), out of scope generic"
   },
   {
    "title": "“취약계층 환아 위해”…아즈라, 콧물흡입기 기부 - 뉴시스",
@@ -5563,7 +5620,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "nasal aspirator donation, device-only, no drug"
   },
   {
    "title": "精神科外来患者研究「PRADO Study」の研究成果が国際学術誌に掲載 全般不安症（GAD）患者、生活に重い負担がありながら十分に診断されていない可能性 - PR TIMES",
@@ -5577,7 +5635,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "GAD outpatient study, not nasal"
   },
   {
    "title": "【百强透视】长风药业（02652.HK）创上市新低，回撤近8成后的估值考题 - Sohu",
@@ -5591,7 +5650,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Changfeng Pharma stock analysis, no specific nasal fact"
   },
   {
    "title": "조아제약 '시원타조아나잘스프레이' 11개 제조번호 회수",
@@ -5607,7 +5667,8 @@
     "나잘스프레이"
    ],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate of JOA Pharma recall, out of scope"
   },
   {
    "title": "$NSRX: Nasus Pharma has FDA clearance to start a pivotal study of its needle-free nasal epinephrine powder, per the company, with topline data targeted for early 2027. Its nasal ondansetron program also dosed a first patient: youtu.be/6KCPj_B0Zro  #Anaphylaxis #Biotech #SmallCaps",
@@ -5626,7 +5687,8 @@
     "nasal epinephrine"
    ],
    "fetched": "2026-12-16T17:26+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "social lead re NS002/ondansetron; NS002 no Tier1 confirming pivotal start this week; NS003 dosing (Sep) added via other source"
   },
   {
    "title": "Harmony Biosciences strikes up to $1.1B deal for Neurelis, adding commercial epilepsy drug Valtoco - Fierce Pharma",
@@ -5643,7 +5705,8 @@
     "Valtoco"
    ],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Harmony/Neurelis deal"
   },
   {
    "title": "Two Brain-Cancer Programs, Two Regulatory Paths: NeOnc Enters a Critical Period that Sets the Stage for a Defining Year - The Manila Times",
@@ -5657,7 +5720,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate of above"
   },
   {
    "title": "Psychedelics Are Nearing Market. Can the System Deliver Them? - PharmExec.com",
@@ -5671,7 +5735,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "psychedelics market feature, no specific product"
   },
   {
    "title": "Expert tips for parents as flu activity hits 'very high' levels in 2 states - ABC News - Breaking News, Latest News and Videos",
@@ -5685,7 +5750,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "flu season parenting tips, no product"
   },
   {
    "title": "Flu monitoring season begins in Latvia / Article - Latvian Public Media",
@@ -5699,7 +5765,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "flu season monitoring notice, no product"
   },
   {
    "title": "Harmony enters epilepsy fray with $1.14bn Neurelis acquisition - Pharmaceutical Technology",
@@ -5715,7 +5782,8 @@
     "Neurelis"
    ],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Harmony/Neurelis deal"
   },
   {
    "title": "Epilepsy biotech Neurelis set for $1.1bn+ takeover by Harmony - pharmaphorum",
@@ -5731,7 +5799,8 @@
     "Neurelis"
    ],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Harmony/Neurelis deal"
   },
   {
    "title": "Harmony buys epilepsy drugmaker Neurelis for $585M upfront - Dealroom",
@@ -5747,7 +5816,8 @@
     "Neurelis"
    ],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Harmony/Neurelis deal"
   },
   {
    "title": "Harmony Biosciences (HRMY) To Acquire Neurelis For $585 Mln Deal; Adding VALTOCO To CNS Portfolio - Nasdaq",
@@ -5764,7 +5834,8 @@
     "VALTOCO"
    ],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Harmony/Neurelis deal"
   },
   {
    "title": "Reuters Health News Summary - Devdiscourse",
@@ -5778,7 +5849,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "wire digest, not nasal-specific"
   },
   {
    "title": "Harmony Biosciences To Acquire Neurelis, Establishing - GlobeNewswire",
@@ -5794,7 +5866,8 @@
     "Neurelis"
    ],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "Harmony/Neurelis acquisition added as card update + news"
   },
   {
    "title": "Doubling down on epilepsy, Harmony moves to buy Neurelis for up to $1.14B - FirstWord Pharma",
@@ -5810,7 +5883,8 @@
     "Neurelis"
    ],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Harmony/Neurelis deal"
   },
   {
    "title": "Harmony Biosciences to buy Neurelis for $585M in cash - Investing.com",
@@ -5826,7 +5900,8 @@
     "Neurelis"
    ],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Harmony/Neurelis deal"
   },
   {
    "title": "HBM Healthcare Investments announces sale of portfolio company Neurelis - TradingView",
@@ -5842,7 +5917,8 @@
     "Neurelis"
    ],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "HBM portfolio sale, duplicate of Harmony/Neurelis deal"
   },
   {
    "title": "NeuroStar Receives FDA Clearance for Accelerated TMS Protocols, Improving Access to Depression Treatment for Adult Patients with Major Depressive Disorder - The Manila Times",
@@ -5856,7 +5932,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NeuroStar TMS device, not intranasal"
   },
   {
    "title": "Silo Pharma Announces Scryptin Deal for Post-Quantum AI - StockTitan",
@@ -5870,7 +5947,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Silo Pharma AI deal, unrelated to intranasal"
   },
   {
    "title": "Two Brain-Cancer Programs, Two Regulatory Paths: NeOnc - GlobeNewswire",
@@ -5884,7 +5962,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NeOnc stock-catalyst content piece, no new fact"
   },
   {
    "title": "Silo Pharma’s QwikAgents Engages Scryptin to Develop - GlobeNewswire",
@@ -5898,7 +5977,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Silo Pharma AI deal, unrelated to intranasal"
   },
   {
    "title": "Biotechs Enter a Critical Catalyst Window as Clinical Results and FDA Milestones Set Up 2027 - GlobeNewswire",
@@ -5912,7 +5992,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic biotech catalyst roundup, no specific nasal fact"
   },
   {
    "title": "NeuroStar Receives FDA Clearance for Accelerated TMS - GlobeNewswire",
@@ -5926,7 +6007,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NeuroStar TMS device, not intranasal"
   },
   {
    "title": "GLP-1 Price Index: Ozari Health Publishes December 2026 - GlobeNewswire",
@@ -5940,7 +6022,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "GLP-1 price index, not nasal"
   },
   {
    "title": "Harmony Biosciences To Acquire Neurelis, Establishing Commercial Epilepsy Franchise With Market-Leading Acute Seizure Therapy - BioSpace",
@@ -5956,7 +6039,8 @@
     "Neurelis"
    ],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "Harmony/Neurelis deal - primary Tier1 source for card + news"
   },
   {
    "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront - Endpoints News",
@@ -5972,7 +6056,8 @@
     "Neurelis"
    ],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Harmony/Neurelis deal"
   },
   {
    "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026 - Endpoints News",
@@ -5986,7 +6071,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "GSK/Clement deal - inhaled TSLPxIL-33 biologic, not nasal"
   },
   {
    "title": "하모니, 뉴렐리스 최대 11.4억달러 인수…뇌전증 치료제 확보 - 바이오북미디어",
@@ -6000,7 +6086,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Harmony/Neurelis deal (KO)"
   },
   {
    "title": "教育との連携「子どもたちの緊急対応に活かす最新点鼻レスキュー薬の特性と実践研修」を実施 - 宍粟市",
@@ -6016,7 +6103,8 @@
     "点鼻"
    ],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "school training session re existing rescue sprays, no new fact"
   },
   {
    "title": "迈入冬季，哮喘高发！创新吸入方案获批：12岁及以上哮喘患者适用 - 上观新闻",
@@ -6030,7 +6118,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "inhaled asthma drug (CN), not nasal"
   },
   {
    "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
@@ -6046,7 +6135,8 @@
     "Neurelis"
    ],
    "fetched": "2026-12-17T08:54+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Harmony/Neurelis deal"
   },
   {
    "title": "Intranasal Mebufotenin Benzoate spray Shows Promise for Treatment-Resistant Depression: JAMA - Medical Dialogues",
@@ -6062,7 +6152,8 @@
     "Intranasal"
    ],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "BPL-003/mebufotenin JAMA recap, already on card (Oct 2026), no new fact"
   },
   {
    "title": "Beyond Traditional Vaccination: Can Mucosal Immunity Change the Future of Avian Influenza Control? - aviNews",
@@ -6076,7 +6167,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "avian flu mucosal immunity feature, no specific product"
   },
   {
    "title": "Harmony Biosciences to buy Neurelis in deal worth up to $1.14 billion - The Pharma Letter",
@@ -6092,7 +6184,8 @@
     "Neurelis"
    ],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Harmony/Neurelis deal"
   },
   {
    "title": "FDA Progress, Patent Expansion and Promising Bladder-Cancer Results Put Thre Next Catalysts on the Radar - USA Today",
@@ -6106,7 +6199,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NeOnc stock-catalyst content piece, no new fact"
   },
   {
    "title": "Decoy Therapeutics, Inc. (DCOY) Selects Nasal Formulation and Device Ahead of Phase 1 - TradingView",
@@ -6122,7 +6216,8 @@
     "Nasal Formulation"
    ],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "Decoy/Aptar pan-coronavirus nasal device selection added as news"
   },
   {
    "title": "Decoy Therapeutics (DCOY) Taps Aptar Pharma for Pan-Coronavirus Nasal Spray Program - GuruFocus",
@@ -6139,7 +6234,8 @@
     "Nasal Spray"
    ],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Decoy/Aptar"
   },
   {
    "title": "Decoy Therapeutics Selects Aptar Pharma to Advance Nasal Drug Delivery for Pan-Coronavirus Program - GlobeNewswire",
@@ -6156,7 +6252,8 @@
     "Nasal Drug Delivery"
    ],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "Decoy/Aptar nasal device selection - Tier1 GlobeNewswire source"
   },
   {
    "title": "Harmony Biosciences to Acquire Neurelis for $1.135bn - Voice of Healthcare",
@@ -6172,7 +6269,8 @@
     "Neurelis"
    ],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Harmony/Neurelis deal"
   },
   {
    "title": "Decoy Therapeutics picks nasal spray for coronavirus program - Investing.com",
@@ -6188,7 +6286,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Decoy/Aptar"
   },
   {
    "title": "Decoy selects Aptar’s nasal spray system for its pan-coronavirus drug ahead of planned Phase 1 preparation. - Pluang",
@@ -6204,7 +6303,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Decoy/Aptar"
   },
   {
    "title": "What Does Firebrick Pharma's (ASX:FRE) Nasodine Sinus Rinse Launch Mean for Its Product Range? - Kalkine",
@@ -6220,7 +6320,8 @@
     "Nasodine"
    ],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate Nasodine commentary, no new fact"
   },
   {
    "title": "Why the Allergic Rhinitis Market Is Expected to Grow Significantly by 2036: Key Drivers, Trends, and Opportunities - openPR.com",
@@ -6234,7 +6335,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "market-size report"
   },
   {
    "title": "Milestone Pharmaceuticals stock gets EU backing for etripamil - AD HOC NEWS",
@@ -6251,7 +6353,8 @@
     "etripamil"
    ],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Milestone/etripamil stock reaction, no new fact vs card"
   },
   {
    "title": "Monodose Packs Market to Reach USD 5.3 Bn by 2036 at 14.2% CAGR, Add USD 3.9 Bn as South Korea Lead Growth, FMI Reports - EIN News",
@@ -6265,7 +6368,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "market-size report"
   },
   {
    "title": "From Brain Cancer to Bladder Cancer: NeOnc Among Biotech Stories with Bigger Catalysts Ahead - GlobeNewswire",
@@ -6279,7 +6383,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NeOnc stock-catalyst content piece, no new fact"
   },
   {
    "title": "The Lancet Respiratory Medicine Publishes Positive Results - GlobeNewswire",
@@ -6293,7 +6398,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Verekitug VIBRANT trial confirmed subcutaneous, not intranasal"
   },
   {
    "title": "The Lancet Respiratory Medicine Publishes Positive Results from Phase 2 VIBRANT Trial Evaluating Verekitug in Chronic Rhinosinusitis with Nasal Polyps - BioSpace",
@@ -6307,7 +6413,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Verekitug VIBRANT trial confirmed subcutaneous, not intranasal"
   },
   {
    "title": "Decoy Therapeutics, 범코로나바이러스 치료제에 비강 스프레이 채택 - Investing.com 한국어",
@@ -6323,7 +6430,8 @@
     "비강 스프레이"
    ],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Decoy/Aptar (KO)"
   },
   {
    "title": "美 하모니 바이오사이언스, 뇌전증 치료제 개발사 뉴렐리스 최대 11억4000만달러에 인수 - 메디컬투데이",
@@ -6337,7 +6445,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Harmony/Neurelis deal (KO)"
   },
   {
    "title": "美 하모니, 뉴렐리스 1.5조원 인수…‘와킥스’ 의존도 낮추고 뇌전증 사업 확대 - 더바이오",
@@ -6351,7 +6460,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Harmony/Neurelis deal (KO)"
   },
   {
    "title": "Upstream Bio, 비강 폴립 동반 만성 비부비동염 2상 결과 The Lancet에 발표 - Investing.com 한국어",
@@ -6365,7 +6475,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Verekitug confirmed subcutaneous administration, not intranasal (KO)"
   },
   {
    "title": "하모니 바이오사이언스, 뉴렐리스 5억 8,500만 달러에 인수하며 간질 치료제 시장 본격 진출 - 아이알팜",
@@ -6379,7 +6490,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Harmony/Neurelis deal (KO)"
   },
   {
    "title": "デコイ・セラピューティクス、コロナウイルス治療プログラムに点鼻スプレーを採用 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
@@ -6395,7 +6507,8 @@
     "点鼻"
    ],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Decoy/Aptar (JP)"
   },
   {
    "title": "H.C. WainwrightがHarmony Bio株の買い推奨を維持、Neurelis買収合意を受けて - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
@@ -6411,7 +6524,8 @@
     "Neurelis"
    ],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "analyst rating note on Harmony stock, no new fact"
   },
   {
    "title": "RedHill Biopharma Announces Positive Nipah Virus Study Results for Opaganib",
@@ -6427,7 +6541,8 @@
     "NIAID"
    ],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "RedHill opaganib Nipah virus, not nasal"
   },
   {
    "title": "Harmony enters epilepsy fray with $1.14bn Neurelis acquisition",
@@ -6445,7 +6560,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Harmony/Neurelis deal"
   },
   {
    "title": "美 하모니, 뉴렐리스 1.5조원 인수…‘와킥스’ 의존도 낮추고 뇌전증 사업 확대",
@@ -6461,7 +6577,8 @@
     "Neurelis"
    ],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Harmony/Neurelis deal (KO)"
   },
   {
    "title": "Elevated plasma #epinephrine levels were reached earlier with #NS002, an epinephrine #intranasal #powder candidate, vs. #EpiPen in adults with #allergic #rhinitis. www.healio.com/news/... ",
@@ -6480,7 +6597,8 @@
     "intranasal"
    ],
    "fetched": "2026-12-18T06:56+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "social repost of ACAAI NS002 data already on card"
   },
   {
    "title": "In Healthy Female Rabbits, Intranasal Dosing Had Lower Maximum Sedation Scores - Bioengineer.org",
@@ -6496,7 +6614,8 @@
     "Intranasal"
    ],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic rabbit sedation study, no company/product"
   },
   {
    "title": "Intranasal Dexmedetomidine Mitigates Hemodynamic Stress During Double-Lumen Tube Insertion: New Clinical... - Medical Dialogues",
@@ -6512,7 +6631,8 @@
     "Intranasal"
    ],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic intranasal dexmedetomidine study, no company sponsor found"
   },
   {
    "title": "Perspective Argues NGF May Shape Recovery Beyond Neuronal Survival - Bioengineer.org",
@@ -6526,7 +6646,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NGF recovery perspective piece, academic, no product"
   },
   {
    "title": "Aptar Pharma Collaborates with Decoy Therapeutics to Advance Innovative Nasal Drug Delivery for Pan-Coronavirus Program - Aptar",
@@ -6543,7 +6664,8 @@
     "Nasal Drug Delivery"
    ],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "Decoy/Aptar nasal device selection - Aptar's own press release (Tier1, primary src)"
   },
   {
    "title": "EPIK Biosciences to Hold Q1 2027 FDA Type B Pre-IND Meeting for Ketamine-Based Opioid Use Disorder Program as Safer Ibogaine Alternative - The Manila Times",
@@ -6557,7 +6679,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate of above; ibogaine unconfirmed, no EPIK intranasal data found"
   },
   {
    "title": "Coast to Coast, Ready to Spray: NuMe Peptides Brings a New Nasal Peptide Line to Canadian Labs - Macau Business",
@@ -6571,7 +6694,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NuMe Peptides research-chemical nasal spray line, not a regulated medicine"
   },
   {
    "title": "Can Eton's Libervant Deal Drive Its Next Phase of Growth? - Nasdaq",
@@ -6585,7 +6709,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Eton Libervant is buccal film, not nasal"
   },
   {
    "title": "PreveCeutical Medical Inc. (PREV.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -6599,7 +6724,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock quote page, not news"
   },
   {
    "title": "PreveCeutical Medical Inc. announced that it expects to receive CAD 0.3 million in funding - www.marketscreener.com",
@@ -6613,7 +6739,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "PreveCeutical financing, not a drug fact"
   },
   {
    "title": "PreveCeutical Announces Non-Brokered Private Placement - TMX Newsfile",
@@ -6627,7 +6754,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "PreveCeutical financing, not a drug fact"
   },
   {
    "title": "EPIK Biosciences to Hold Q1 2027 FDA Type B Pre-IND Meeting - GlobeNewswire",
@@ -6641,7 +6769,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "EPIK Biosciences pre-IND meeting, no confirmed intranasal product/code for this program"
   },
   {
    "title": "Biotech Developments Put FDA Milestones, Major Financing and Clinical Data in Focus - GlobeNewswire",
@@ -6655,7 +6784,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic biotech catalyst roundup, no specific nasal fact"
   },
   {
    "title": "FDA Pathway Places NeOnc Among the Top Biotech Stories in Focus - GlobeNewswire",
@@ -6669,7 +6799,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NeOnc stock-catalyst content piece, no new fact"
   },
   {
    "title": "NeOnc Receives FDA Minutes Confirming Study Design and Accelerated Approval Pathway for NEO212 - GlobeNewswire",
@@ -6683,7 +6814,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NeOnc NEO212 confirmed ORAL formulation, not intranasal"
   },
   {
    "title": "NeOnc Receives Official FDA Minutes Confirming NEO212 Study Design and Accelerated Approval Pathway - GlobeNewswire",
@@ -6697,7 +6829,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate - NEO212 confirmed oral, not intranasal"
   },
   {
    "title": "FDA Strategy, New Patent Protection and Bladder-Cancer Data Put These Biotechs in Focus - BioSpace",
@@ -6711,7 +6844,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NeOnc stock-catalyst content piece, no new fact"
   },
   {
    "title": "Dupixent® (dupilumab) Approved as the First Biologic Medicine in Japan to Treat Young Children with Chronic Spontaneous Urticaria (CSU) - BioSpace",
@@ -6725,7 +6859,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Dupixent approval, injectable biologic, not nasal"
   },
   {
    "title": "LongBio Announces the Initiation of a Phase 3 Head-to-Head Study of LP-003 Versus Omalizumab in Chronic Spontaneous Urticaria - Fierce Biotech",
@@ -6739,7 +6874,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "LongBio LP-003 vs omalizumab, not nasal"
   },
   {
    "title": "Press Release: Sanofi and Regeneron’s Dupixent approved as the first biologic medicine in Japan to treat young children with chronic spontaneous urticaria - BioSpace",
@@ -6753,7 +6889,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Dupixent approval, injectable biologic, not nasal"
   },
   {
    "title": "Fierce Biotech Layoff Tracker 2026: Adicet trims 43% of workforce; Capricor sheds 45% of staff - Fierce Biotech",
@@ -6767,7 +6904,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "layoff tracker, unrelated"
   },
   {
    "title": "Asymchem Successfully Completes Its First EMA-Coordinated Pre-Approval Inspection at Tianjin 2 Site - Macau Business",
@@ -6781,7 +6919,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "CDMO inspection, not nasal-specific"
   },
   {
    "title": "약물 조절 힘든 만성비염에 '냉동치료'...11월부터 비급여 적용 - 메디칼트리뷴",
@@ -6795,7 +6934,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "cryotherapy procedure for rhinitis, not a drug/device card"
   },
   {
    "title": "刷到就想下单 流感季这些“随身护盾”，真能挡住病毒？ - 甘肃日报",
@@ -6809,7 +6949,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "consumer flu-protection roundup, not a specific product"
   },
   {
    "title": "JAMA年度盘点来了！2026年最值得关注的9项研究 - 手机网易网",
@@ -6823,7 +6964,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "JAMA year-in-review roundup, no specific product"
   },
   {
    "title": "Communiqué de presse : Dupixent de Sanofi et Regeneron approuvé comme premier médicament biologique au Japon pour traiter les jeunes enfants atteints d’urticaire chronique spontanée",
@@ -6839,7 +6981,8 @@
     "spontan"
    ],
    "fetched": "2026-12-19T06:47+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Dupixent approval, injectable biologic, not nasal"
   },
   {
    "title": "Harmony Biosciences to Add Epilepsy Franchise to Its Narcolepsy One - Sleep Review",
@@ -6853,7 +6996,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-20T06:05+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Harmony/Neurelis deal"
   },
   {
    "title": "FDA grants Breakthrough Therapy Designation to Dompé's isociclosporin drop for AKC - Glance by Eyes On Eyecare",
@@ -6867,7 +7011,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-20T06:05+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Dompe eye drop (isociclosporin), not nasal"
   },
   {
    "title": "Substance Use - NIH (.gov)",
@@ -6881,7 +7026,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-20T06:05+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic NIH substance-use page, no product"
   },
   {
    "title": "Can Eton's Libervant Deal Drive Its Next Phase of Growth? - The Globe and Mail",
@@ -6895,7 +7041,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-20T06:05+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Eton Libervant is buccal film, not nasal"
   },
   {
    "title": "Aptar Pharma and Decoy Therapeutics team up to develop nasal antiviral for pan-coronavirus program - Indian Pharma Post",
@@ -6911,7 +7058,8 @@
     "Aptar Pharma"
    ],
    "fetched": "2026-12-20T06:05+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate coverage of Decoy/Aptar"
   },
   {
    "title": "Newly designed Alzheimer's drug restores memory and learning in mice - News-Medical",
@@ -6925,7 +7073,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-20T06:05+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic Alzheimer's mouse study, no company/product"
   },
   {
    "title": "PreveCeutical Medical Inc. (PRVCF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -6939,7 +7088,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-20T06:05+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "stock quote page, not news"
   },
   {
    "title": "PreveCeutical Announces Non-Brokered Private Placement - www.marketscreener.com",
@@ -6953,7 +7103,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-20T06:05+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate of above"
   },
   {
    "title": "유한 '리알트리스' 소아 급여 효과…원외처방 58% 급증 - 데일리팜",
@@ -6969,7 +7120,8 @@
     "리알트리스"
    ],
    "fetched": "2026-12-20T06:05+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Rialtris reimbursement/sales data, no new fact beyond market status"
   },
   {
    "title": "니온크 테크놀로지스 CEO, 상장 전 주주 잔여 지분 장외 매수…매도 물량 유입 차단 - 데이터투자",
@@ -6983,7 +7135,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-20T06:05+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NeOnc CEO share purchase, out of scope (KO)"
   },
   {
    "title": "医療機関向け「NoseBrush」発売。花粉対策に新たな選択肢、鼻の入口「鼻前庭」をやさしくケアする新しいアプローチ - Excite エキサイト",
@@ -6997,7 +7150,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-20T06:05+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "duplicate NoseBrush coverage, drug-free device"
   },
   {
    "title": "亚麻醉剂量氯胺酮改善小鼠脑出血后急性神经功能：单次给药有效且重复给药延长至72 h - 生物通",
@@ -7011,7 +7165,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-20T06:05+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic ketamine mouse study (CN), no company/product"
   },
   {
    "title": "タイトル：プロピオン酸誘発自閉症様ラットモデルにおける鼻腔内オキシトシンと鉄の併用効果 実験対象：プロピオン酸を投与した成体Wistarラット ・オキシトシンは運動、記憶保持、ストレス関連行動などを改善した。 ・鉄との併用は複数の測定項目で単独投与より大きな改善を示した。",
@@ -7029,7 +7184,8 @@
     "鼻腔"
    ],
    "fetched": "2026-12-20T06:05+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic rat study (social), no company/product"
   },
   {
    "title": "1 new message www.wiseguyreports.com/es/reports/i...",
@@ -7046,7 +7202,8 @@
     "intranasal"
    ],
    "fetched": "2026-12-20T06:05+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "market-report spam link"
   },
   {
    "title": "Man treated for opioid overdose and taken to hospital, West Palm Beach FL - NewsBreak: Local News & Alerts",
@@ -7060,7 +7217,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-21T06:21+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "local news item, opioid overdose, no product"
   },
   {
    "title": "Winter Blues or Seasonal Depression? A New Jersey Doctor Explains the Difference - TAPinto",
@@ -7074,7 +7232,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-21T06:21+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "seasonal depression explainer, no product"
   },
   {
    "title": "Layoff Tracker: EyePoint reorganizes again, slashing 59% of workforce - BioSpace",
@@ -7088,7 +7247,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-21T06:21+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "layoff tracker, unrelated"
   }
  ],
  "updated": "2026-12-21T06:21+09:00"

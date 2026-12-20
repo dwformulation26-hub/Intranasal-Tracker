@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14",
+ "asOf": "2026-12-21",
  "lanes": [
   {
    "id": "market",
@@ -146,7 +146,7 @@
     "label": "J&J Q3 2026 earnings release (SEC 8-K, 13 Oct 2026)",
     "url": "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000189/a2026q3exhibit991.htm"
    },
-   "checked": "2026-11-16"
+   "checked": "2026-12-21"
   },
   {
    "id": "valtoco",
@@ -178,10 +178,10 @@
     "ko": "FDA 승인"
    },
    "now": {
-    "en": "Apr 2025: FDA expanded label to ages 2–5; Neurelis later reported ~US$295–300M 2025 net sales (Jan 2026 update).",
-    "ko": "2025년 4월 FDA가 2–5세로 적응증 확대, 이후 Neurelis는 2025년 순매출 약 2.95–3억 달러를 발표(2026년 1월)."
+    "en": "Dec 2026: Harmony Biosciences agreed to acquire Neurelis for $585M upfront plus up to $550M in milestones (up to $1.135B total); deal expected to close Q1 2027.",
+    "ko": "2026년 12월: Harmony Biosciences가 Neurelis를 선수금 5.85억 달러 및 최대 마일스톤 5.5억 달러(총 최대 11.35억 달러)에 인수하기로 합의; 2027년 1분기 거래 종결 예정."
    },
-   "lastMove": "2025-04",
+   "lastMove": "2026-12",
    "trials": [
     {
      "nct": "NCT05076838",
@@ -195,11 +195,16 @@
    ],
    "noTrial": null,
    "src": {
-    "label": "Neurelis press release via BioSpace (Apr 2025)",
-    "url": "https://www.biospace.com/press-releases/neurelis-announces-fda-approval-for-immediate-use-seizure-medication-valtoco-diazepam-nasal-spray-in-ages-2-to-5"
+    "label": "Harmony Biosciences press release via BioSpace (16 Dec 2026)",
+    "url": "https://www.biospace.com/press-releases/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy"
    },
-   "checked": "2026-11-16",
+   "checked": "2026-12-21",
    "history": [
+    {
+     "date": "2026-12-21",
+     "change": "now updated: Apr 2025 FDA label expansion (ages 2-5) -> Dec 2026 Harmony Biosciences agreed to acquire Neurelis for up to $1.135B (pending, expected close Q1 2027)",
+     "src": "https://www.biospace.com/press-releases/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy"
+    },
     {
      "date": "2026-10-22",
      "change": "Added completed pediatric PK study NCT05076838 (n=36) from trial discovery",
@@ -250,7 +255,7 @@
     "label": "DailyMed: NAYZILAM (UCB) label",
     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=nayzilam"
    },
-   "checked": "2026-11-16"
+   "checked": "2026-12-21"
   },
   {
    "id": "tyrvaya",
@@ -302,7 +307,7 @@
     "label": "Eyewire News (6 Oct 2026)",
     "url": "https://eyewire.news/news/harrow-closes-acquisition-of-tyrvaya-from-viatris"
    },
-   "checked": "2026-11-16"
+   "checked": "2026-12-21"
   },
   {
    "id": "bpl-003",
@@ -497,7 +502,7 @@
     "label": "Vistagen Phase 1 results via BioSpace (Jun 2023)",
     "url": "https://www.biospace.com/vistagen-announces-results-of-successful-u-s-phase-1-study-of-itruvone-ph10-enabling-u-s-phase-2b-development-for-treatment-of-major-depressive-disorder"
    },
-   "checked": "2026-11-16"
+   "checked": "2026-12-21"
   },
   {
    "id": "foralumab",
@@ -636,7 +641,7 @@
     "label": "Dompé release via BioSpace (14 Jul 2026)",
     "url": "https://www.biospace.com/press-releases/dompe-doses-first-patient-in-phase-3-study-of-cenegermin-bkbj-in-naion"
    },
-   "checked": "2026-11-16",
+   "checked": "2026-12-21",
    "history": [
     {
      "date": "2026-10-22",
@@ -695,7 +700,7 @@
     "label": "MDS abstract: TR-012001 proof-of-concept",
     "url": "https://www.mdsabstracts.org/abstract/a-proof-of-concept-study-of-tr-012001-a-nasal-levodopa-in-patients-with-parkinsons-disease-with-off-episodes-without-dopa-decarboxylase-inhibitor/"
    },
-   "checked": "2026-11-16"
+   "checked": "2026-12-21"
   },
   {
    "id": "nrl-4-olanzapine",
@@ -747,7 +752,7 @@
     "label": "J Clin Psychiatry (19 Mar 2025)",
     "url": "https://psychiatrist.com/jcp/single-dose-open-label-parallel-design-study-pharmacokinetics-investigational-olanzapine-intranasal-spray-vs-intramuscular-healthy-adult-males"
    },
-   "checked": "2026-11-16"
+   "checked": "2026-12-21"
   },
   {
    "id": "tnx-2900",
@@ -792,7 +797,7 @@
     "label": "Tonix TNX-2900 program page",
     "url": "https://www.tonixpharma.com/tnx-2900/"
    },
-   "checked": "2026-11-16"
+   "checked": "2026-12-21"
   },
   {
    "id": "intranasal-insulin-wfu",
@@ -824,10 +829,10 @@
     "ko": "2상(연구자 주도)"
    },
    "now": {
-    "en": "Nov 2026 [found late]: Alzheimer's Association awarded Wake Forest ~$2.0M (Part the Cloud) to prepare a 6-month trial adding intranasal insulin or empagliflozin to anti-amyloid therapy.",
-    "ko": "2026년 11월[늦게 발견]: 알츠하이머협회가 Wake Forest에 약 200만 달러(Part the Cloud)를 지원, 항아밀로이드 치료에 비강 인슐린 또는 엠파글리플로진을 추가하는 6개월 임상을 준비한다."
+    "en": "Dec 2026: the Wake Forest trial combining intranasal insulin or empagliflozin with anti-amyloid therapy (NCT07756294) opened for recruitment.",
+    "ko": "2026년 12월: 항아밀로이드 치료에 비강 인슐린 또는 엠파글리플로진을 추가하는 Wake Forest 임상(NCT07756294)이 모집을 시작했다."
    },
-   "lastMove": "2026-11",
+   "lastMove": "2026-12",
    "trials": [
     {
      "nct": "NCT05081219",
@@ -850,11 +855,16 @@
    ],
    "noTrial": null,
    "src": {
-    "label": "EurekAlert (Wake Forest University School of Medicine release, 23 Nov 2026)",
-    "url": "https://www.eurekalert.org/news-releases/1152732"
+    "label": "ClinicalTrials.gov: NCT07756294 (status: recruiting)",
+    "url": "https://clinicaltrials.gov/study/NCT07756294"
    },
-   "checked": "2026-12-07",
+   "checked": "2026-12-21",
    "history": [
+    {
+     "date": "2026-12-21",
+     "change": "now updated: Nov 2026 [found late] grant awarded to prepare trial -> Dec 2026 NCT07756294 opened for recruitment",
+     "src": "https://clinicaltrials.gov/study/NCT07756294"
+    },
     {
      "date": "2026-12-07",
      "change": "now updated [found late]: Aug 2026 new Phase 2 registered -> Nov 2026 Alzheimer's Association ~$2.0M grant to prepare the combination trial",
@@ -912,7 +922,7 @@
     "label": "ClinicalTrials.gov NCT07187141",
     "url": "https://clinicaltrials.gov/study/NCT07187141"
    },
-   "checked": "2026-11-16"
+   "checked": "2026-12-21"
   },
   {
    "id": "chf6467",
@@ -964,7 +974,7 @@
     "label": "ClinicalTrials.gov NCT07163182",
     "url": "https://clinicaltrials.gov/study/NCT07163182"
    },
-   "checked": "2026-11-16"
+   "checked": "2026-12-21"
   },
   {
    "id": "prt042-rketamine",
@@ -1016,7 +1026,7 @@
     "label": "ClinicalTrials.gov NCT07193901",
     "url": "https://clinicaltrials.gov/study/NCT07193901"
    },
-   "checked": "2026-11-16"
+   "checked": "2026-12-21"
   },
   {
    "id": "xjn010",
@@ -1068,7 +1078,7 @@
     "label": "ClinicalTrials.gov NCT07156773",
     "url": "https://clinicaltrials.gov/study/NCT07156773"
    },
-   "checked": "2026-11-16"
+   "checked": "2026-12-21"
   },
   {
    "id": "acp-101",
@@ -1129,7 +1139,7 @@
     "label": "Acadia press release, Business Wire (24 Sep 2025)",
     "url": "https://secure.businesswire.com/news/home/20250924187122/en/Acadia-Pharmaceuticals-Announces-Phase-3-COMPASS-PWS-Trial-of-Intranasal-Carbetocin-ACP-101-for-Hyperphagia-in-Prader-Willi-Syndrome-Did-Not-Meet-Primary-Endpoint"
    },
-   "checked": "2026-11-23"
+   "checked": "2026-12-21"
   },
   {
    "id": "sls-002",
@@ -1242,7 +1252,7 @@
     "label": "Sidley: Impel liquidating plan / asset sale",
     "url": "https://www.sidley.com/en/newslanding/newsannouncements/2024/04/sidley-secures-confirmation-of-liquidating-plan-for-impel-pharmaceuticals"
    },
-   "checked": "2026-11-23"
+   "checked": "2026-12-21"
   },
   {
    "id": "zavzpret",
@@ -1425,7 +1435,7 @@
     "label": "FilingReader (SNBL disclosure, 2026-05-11)",
     "url": "https://filingreader.com/news-wire/tokyo/2026-05-11/snbl-to-self-commercialize-migraine-drug-after-failed-licensing-talks"
    },
-   "checked": "2026-11-23"
+   "checked": "2026-12-21"
   },
   {
    "id": "prt-064040",
@@ -1597,7 +1607,7 @@
     "label": "Cessatech release (2026-08-27)",
     "url": "https://www.inderes.fi/releases/cessatech-ct001-ready-for-shipment-to-initial-us-hospitals-as-launch-activities-commence"
    },
-   "checked": "2026-11-23"
+   "checked": "2026-12-21"
   },
   {
    "id": "tnx1900-pain",
@@ -1701,7 +1711,7 @@
     "label": "EMA PecFent product information",
     "url": "https://www.ema.europa.eu/en/documents/product-information/pecfent-epar-product-information_de.pdf"
    },
-   "checked": "2026-11-23"
+   "checked": "2026-12-21"
   },
   {
    "id": "hengrui-dexmed",
@@ -2215,7 +2225,7 @@
     "label": "ALK press release, mirrored by HelpAReporter (19 Nov 2026)",
     "url": "https://www.helpareporter.com/news-releases/alk-presents-new-data-at-faam-eurobat-isma-2026-data-from-a.md"
    },
-   "checked": "2026-11-23",
+   "checked": "2026-12-21",
    "history": [
     {
      "date": "2026-11-09",
@@ -3463,10 +3473,10 @@
     "ko": "1상"
    },
    "now": {
-    "en": "Jun 2026: BOOST-2867 intranasal vs IM Phase 1 (n=140) fully recruited; MPV/S-2P Phase 1 completed with no results yet.",
-    "ko": "2026년 6월: BOOST-2867 비강 vs 근주 1상(140명) 등록 완료; MPV/S-2P 1상 종료, 결과 미공개."
+    "en": "Dec 2026: MPV/S-2P intranasal Phase 1 (NCT06441968) results posted on ClinicalTrials.gov; BOOST-2867 Phase 1 (n=140) now active, not recruiting, primary completion pushed to Sep 2027.",
+    "ko": "2026년 12월: MPV/S-2P 비강 1상(NCT06441968) 결과가 ClinicalTrials.gov에 게시됨; BOOST-2867 1상(140명)은 모집 종료 후 진행 중이며 주요 종료일이 2027년 9월로 변경됨."
    },
-   "lastMove": "2026-06",
+   "lastMove": "2026-12",
    "trials": [
     {
      "nct": "NCT07221162",
@@ -3498,10 +3508,17 @@
    ],
    "noTrial": null,
    "src": {
-    "label": "Absolutely Maybe NextGen vax update, 29 Jun 2026",
-    "url": "https://absolutelymaybe.plos.org/2026/06/29/more-trials-recruiting-and-other-nextgen-covid-vaccine-news/"
+    "label": "ClinicalTrials.gov registry update: NCT06441968 (results posted), NCT07221162 (status/completion date)",
+    "url": "https://clinicaltrials.gov/study/NCT06441968"
    },
-   "checked": "2026-12-07"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "now updated: Jun 2026 BOOST-2867 fully recruited -> Dec 2026 MPV/S-2P (NCT06441968) results posted; BOOST-2867 active not recruiting, pcd -> Sep 2027",
+     "src": "https://clinicaltrials.gov/study/NCT06441968"
+    }
+   ]
   },
   {
    "id": "tb-flu-05e",
@@ -5347,7 +5364,7 @@
     "label": "HIT News, 2024-04-09",
     "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=53866"
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-21"
   },
   {
    "id": "kr-skbio-nasal-binder",
@@ -5392,7 +5409,7 @@
     "label": "Dealsite, 2022-04-13",
     "url": "https://dealsite.co.kr/articles/85716"
    },
-   "checked": "2026-11-09"
+   "checked": "2026-12-21"
   },
   {
    "id": "jp-neffy-alfresa",
@@ -5833,7 +5850,7 @@
     "url": "https://www.biopharmawatch.com/news/NTHI/neonc-technologies-clinical-studies-israel"
    },
    "added": "2026-10-22",
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "history": [
     {
      "date": "2026-12-07",
@@ -6155,7 +6172,7 @@
     "url": "https://via.tt.se/pressmeddelande/4672474/european-commission-approves-non-prescription-status-for-nyxoid-r-18-mg-naloxone-nasal-spray-supporting-broader-access-across-the-european-union?publisherId=259167"
    },
    "added": "2026-12-07",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": "silo-spc-15",
@@ -6201,7 +6218,7 @@
     "url": "https://www.quiverquant.com/news/Silo+Pharma+Receives+New+U.S.+Patent+for+Lead+Intranasal+PTSD+Candidate+SPC-15"
    },
    "added": "2026-12-14",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": "corstasis-enbumyst",
@@ -6209,8 +6226,8 @@
    "region": "US",
    "area": "Cardiovascular",
    "company": {
-    "en": "Corstasis Therapeutics",
-    "ko": "Corstasis Therapeutics"
+    "en": "Esperion Therapeutics (acquired Corstasis)",
+    "ko": "Esperion Therapeutics (Corstasis 인수)"
    },
    "product": {
     "en": "Enbumyst (bumetanide)",
@@ -6233,24 +6250,117 @@
     "ko": "FDA 승인"
    },
    "now": {
-    "en": "Sep 2025: FDA approved Enbumyst (bumetanide), the first intranasal loop diuretic, for edema from congestive heart failure, liver disease and kidney disease; Corstasis targeted a Q4 2025 launch.",
-    "ko": "2025년 9월: FDA가 최초의 비강 루프이뇨제인 Enbumyst(부메타니드)를 울혈성 심부전·간질환·신질환 관련 부종 치료제로 승인; Corstasis는 2025년 4분기 출시를 목표로 했다."
+    "en": "Apr 2026: Esperion Therapeutics closed its acquisition of Corstasis for $75M upfront plus up to $180M in milestones/royalties, adding Enbumyst to its cardiovascular franchise.",
+    "ko": "2026년 4월: Esperion Therapeutics가 선수금 7,500만 달러 및 최대 1.8억 달러의 마일스톤·로열티로 Corstasis 인수를 완료, Enbumyst를 심혈관 포트폴리오에 추가했다."
    },
-   "lastMove": "2025-09",
+   "lastMove": "2026-04",
    "trials": [],
    "noTrial": {
     "en": "Pivotal evidence was a Phase 1 PK/bioequivalence study (RSQ-777-02) presented at AHA; no NCT-numbered trial confirmed this run.",
     "ko": "핵심 근거는 AHA에서 발표된 1상 약동학/생물학적동등성 연구(RSQ-777-02); 이번 조사에서 NCT 번호가 확인된 임상시험은 없음."
    },
    "src": {
-    "label": "FDA Drugs@FDA: NDA 219500 (Enbumyst, approved 12 Sep 2025)",
-    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219500"
+    "label": "Esperion Therapeutics 8-K press release (2 Apr 2026)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1434868/000162828026013552/a991pressrelease.htm"
    },
    "added": "2026-12-14",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "company updated: Corstasis Therapeutics -> Esperion Therapeutics (acquired Corstasis); now updated: Sep 2025 FDA approval -> Apr 2026 Esperion closed acquisition ($75M upfront + up to $180M milestones/royalties)",
+     "src": "https://www.sec.gov/Archives/edgar/data/1434868/000162828026013552/a991pressrelease.htm"
+    }
+   ]
+  },
+  {
+   "id": "nasus-ns003",
+   "lane": "early",
+   "region": "IL",
+   "area": "Other",
+   "company": {
+    "en": "Nasus Pharma (Israel)",
+    "ko": "Nasus Pharma (이스라엘)"
+   },
+   "product": {
+    "en": "NS003 (ondansetron)",
+    "ko": "NS003 (온단세트론)"
+   },
+   "api": {
+    "en": "Ondansetron, intranasal powder",
+    "ko": "온단세트론, 비강 분말"
+   },
+   "indication": {
+    "en": "Nausea and vomiting (antiemetic)",
+    "ko": "오심·구토 (항구토제)"
+   },
+   "device": {
+    "en": "Dry powder nasal device (same platform as NS002)",
+    "ko": "건조분말 비강 디바이스 (NS002와 동일 플랫폼)"
+   },
+   "stage": {
+    "en": "Phase 1",
+    "ko": "임상 1상"
+   },
+   "now": {
+    "en": "Sep 2026: first patient dosed in Phase 1 PK study of NS003 (intranasal ondansetron) vs IV ondansetron; topline data expected by end-2026.",
+    "ko": "2026년 9월: NS003(비강 온단세트론) 1상 PK 연구에서 IV 대비 첫 환자 투여 완료; 2026년 말까지 톱라인 데이터 발표 예정."
+   },
+   "lastMove": "2026-09",
+   "trials": [
+    {
+     "nct": "NCT07868861",
+     "phase": "Ph1",
+     "status": "RECRUITING",
+     "pcd": "2027-01",
+     "n": null,
+     "results": false,
+     "updated": "2026-09-29"
+    }
+   ],
+   "noTrial": null,
+   "src": {
+    "label": "Nasus Pharma press release via Finviz (GlobeNewswire mirror, 29 Sep 2026)",
+    "url": "https://finviz.com/news/396382/nasus-pharma-announces-enrollment-and-dosing-of-first-patient-in-phase-1-study-of-ns003-intranasal-formulation-of-ondansetron"
+   },
+   "added": "2026-12-21",
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Card added [found late]: Sep 2026 first patient dosed in Phase 1 PK study of NS003 (intranasal ondansetron)",
+     "src": "https://finviz.com/news/396382/nasus-pharma-announces-enrollment-and-dosing-of-first-patient-in-phase-1-study-of-ns003-intranasal-formulation-of-ondansetron"
+    }
+   ]
   }
  ],
  "news": [
+  {
+   "date": "2026-12-17",
+   "region": "GL",
+   "type": "Device",
+   "text": {
+    "en": "Decoy Therapeutics selected Aptar Pharma's multidose nasal spray pump as the delivery device for its preclinical pan-coronavirus peptide antiviral program, ahead of a planned IND/CTA filing in 2H 2027.",
+    "ko": "Decoy Therapeutics가 전임상 단계의 범코로나바이러스 펩타이드 항바이러스 프로그램 전달 디바이스로 Aptar Pharma의 다회용 비강 스프레이 펌프를 선정; 2027년 하반기 IND/CTA 제출을 계획하고 있다."
+   },
+   "src": {
+    "label": "Aptar Pharma press release (17 Dec 2026)",
+    "url": "https://aptar.com/news-events/aptar-pharma-collaborates-with-decoy-therapeutics-to-advance-innovative-nasal-drug-delivery-for-pan-coronavirus-program"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "region": "GL",
+   "type": "Deal",
+   "text": {
+    "en": "Harmony Biosciences agreed to acquire Neurelis, maker of nasal diazepam spray Valtoco, for up to $1.135B ($585M upfront); deal expected to close Q1 2027.",
+    "ko": "Harmony Biosciences가 비강 디아제팜 스프레이 Valtoco 제조사 Neurelis를 총 최대 11.35억 달러(선수금 5.85억 달러)에 인수하기로 합의; 2027년 1분기 거래 종결 예정이다."
+   },
+   "src": {
+    "label": "Harmony Biosciences press release via BioSpace (16 Dec 2026)",
+    "url": "https://www.biospace.com/press-releases/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy"
+   }
+  },
   {
    "date": "2026-12-10",
    "region": "GL",
@@ -6798,6 +6908,19 @@
    }
   },
   {
+   "date": "2026-09-29",
+   "region": "GL",
+   "type": "Trial",
+   "text": {
+    "en": "Nasus Pharma dosed the first patient in a Phase 1 PK study of NS003, an intranasal powder formulation of ondansetron versus IV ondansetron, with topline data expected by end-2026.",
+    "ko": "Nasus Pharma가 온단세트론 비강 분말 제형 NS003의 1상 PK 연구(IV 대비)에서 첫 환자 투여를 완료, 2026년 말까지 톱라인 데이터 발표를 예정하고 있다."
+   },
+   "src": {
+    "label": "Nasus Pharma press release via Finviz (GlobeNewswire mirror, 29 Sep 2026)",
+    "url": "https://finviz.com/news/396382/nasus-pharma-announces-enrollment-and-dosing-of-first-patient-in-phase-1-study-of-ns003-intranasal-formulation-of-ondansetron"
+   }
+  },
+  {
    "date": "2026-09-28",
    "region": "GL",
    "type": "Trial",
@@ -7003,6 +7126,19 @@
    "src": {
     "label": "Novo Nordisk via Inderes",
     "url": "https://www.inderes.fi/releases/novo-nordisk-wins-dutch-court-injunction-protecting-patients-from-unapproved-unlawful-compounded-semaglutide-nasal-spray"
+   }
+  },
+  {
+   "date": "2026-08-05",
+   "region": "GL",
+   "type": "Regulatory",
+   "text": {
+    "en": "Novo Nordisk won a preliminary injunction from The Hague District Court against Ceban Ziekenhuisfarmacie's compounded, unapproved semaglutide nasal spray, over infringement of its Dutch semaglutide SPC.",
+    "ko": "Novo Nordisk가 세마글루타이드 보충적 보호증명서(SPC) 침해를 이유로 Ceban Ziekenhuisfarmacie의 조제(compounded) 미승인 세마글루타이드 비강 스프레이에 대해 헤이그 지방법원으로부터 가처분 결정을 받아냈다."
+   },
+   "src": {
+    "label": "Novo Nordisk press release via Inderes (5 Aug 2026)",
+    "url": "https://www.inderes.fi/en/releases/novo-nordisk-wins-dutch-court-injunction-protecting-patients-from-unapproved-unlawful-compounded-semaglutide-nasal-spray"
    }
   },
   {
