@@ -1,47 +1,6 @@
 {
- "generated": "2026-12-14T16:37:32+09:00",
- "since": "2026-12-13",
+ "generated": "2026-12-21T06:23:19+09:00",
+ "since": "2026-12-20",
  "term": "intranasal OR \"nasal spray\" OR \"nasal powder\" OR \"nasal gel\" OR \"nose-to-brain\" OR \"nasal vaccine\" OR \"intranasally\" OR \"nasal administration\" OR \"nasal insert\" OR \"sinus implant\"",
- "leads": [
-  {
-   "nct": "NCT04135014",
-   "title": "Combination With Intranasal Dexmedetomidine and Oral Midazolam for Premedication in Pediatric Patients",
-   "sponsor": "Second Affiliated Hospital of Wenzhou Medical University",
-   "sponsorClass": "OTHER",
-   "phase": "PHASE4",
-   "status": "UNKNOWN",
-   "enrollment": 138,
-   "interventions": [],
-   "conditions": [],
-   "countries": [],
-   "firstPosted": "2019-10-22",
-   "lastUpdate": "2019-11-05",
-   "newRegistration": false,
-   "relatedCards": [
-    "biodeal-midazolam-nasal"
-   ],
-   "cardLookup": "card has no trials; registry search for \"Midazolam\"",
-   "url": "https://clinicaltrials.gov/study/NCT04135014"
-  },
-  {
-   "nct": "NCT05883150",
-   "title": "Intranasal Versus Nebulized Midazolam in Behaviuor Modification of Preschool Children Undergoing Dental Treatment",
-   "sponsor": "Nourhan M.Aly",
-   "sponsorClass": "OTHER",
-   "phase": "PHASE2/PHASE3",
-   "status": "COMPLETED",
-   "enrollment": 68,
-   "interventions": [],
-   "conditions": [],
-   "countries": [],
-   "firstPosted": "2023-05-31",
-   "lastUpdate": "2023-11-21",
-   "newRegistration": false,
-   "relatedCards": [
-    "biodeal-midazolam-nasal"
-   ],
-   "cardLookup": "card has no trials; registry search for \"Midazolam\"",
-   "url": "https://clinicaltrials.gov/study/NCT05883150"
-  }
- ]
+ "leads": []
 }
