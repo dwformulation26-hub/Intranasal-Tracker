@@ -1,15 +1,15 @@
 {
- "last_collect": "2026-12-26T07:40+09:00",
+ "last_collect": "2026-12-27T06:36+09:00",
  "feed_health": {
   "Google News EN: intranasal": {
    "status": "ok",
-   "items": 7,
-   "kept": 7
+   "items": 4,
+   "kept": 4
   },
   "Google News EN: nasal spray (pharma terms)": {
    "status": "ok",
-   "items": 14,
-   "kept": 14
+   "items": 10,
+   "kept": 10
   },
   "Google News EN: nasal powder": {
    "status": "ok",
@@ -23,18 +23,18 @@
   },
   "Google News EN: nose-to-brain": {
    "status": "ok",
-   "items": 7,
-   "kept": 7
+   "items": 2,
+   "kept": 2
   },
   "Google News EN: wires intranasal": {
    "status": "ok",
-   "items": 6,
-   "kept": 6
+   "items": 1,
+   "kept": 1
   },
   "Google News EN: trade press nasal": {
    "status": "ok",
-   "items": 6,
-   "kept": 5
+   "items": 4,
+   "kept": 3
   },
   "Google News EN: China nasal approvals": {
    "status": "ok",
@@ -58,8 +58,8 @@
   },
   "Google News ZH: 鼻喷": {
    "status": "ok",
-   "items": 3,
-   "kept": 3
+   "items": 1,
+   "kept": 1
   },
   "GlobeNewswire keyword: intranasal": {
    "status": "ok",
@@ -104,7 +104,7 @@
   "FDA What's New: Drugs": {
    "status": "ok",
    "items": 20,
-   "kept": 0
+   "kept": 1
   },
   "FDA What's New: Biologics": {
    "status": "ok",
@@ -127,14 +127,12 @@
    "kept": 2
   },
   "MFDS 보도자료": {
-   "status": "ok",
-   "items": 29,
-   "kept": 0
+   "status": "error",
+   "error": "URLError: <urlopen error timed out>"
   },
   "MFDS 공지": {
-   "status": "ok",
-   "items": 29,
-   "kept": 0
+   "status": "error",
+   "error": "URLError: <urlopen error timed out>"
   },
   "PMDA 新着": {
    "status": "ok",
@@ -253,7 +251,7 @@
   },
   "Bluesky search": {
    "status": "ok",
-   "items": 19,
+   "items": 14,
    "errors": []
   },
   "openFDA drugsfda (nasal)": {
