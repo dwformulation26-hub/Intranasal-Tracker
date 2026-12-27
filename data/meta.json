@@ -255,27 +255,24 @@
    "items": 0
   }
  },
- "last_update_run": "2026-12-21T08:00:59+09:00",
- "rotation_cursor": "neffy",
+ "last_update_run": "2026-12-28T08:01:04+09:00",
+ "rotation_cursor": "trudhesa",
  "source_health": {
-  "harmonybiosciences.com": "refuses scripts (403) this run - used biospace.com mirror (Harmony's own press-release text, GlobeNewswire dateline preserved) for the Neurelis acquisition",
-  "esperion.com": "refuses scripts (403) this run - used sec.gov 8-K exhibit (deal terms) and finviz.com GlobeNewswire mirror (closing date) for the Corstasis acquisition close",
-  "novonordisk.com": "press release pages did not render content via fetch this run (JS-driven) - used inderes.fi GlobeNewswire mirror for the Ceban/semaglutide-nasal-spray injunction",
-  "aptar.com": "ok this run - own pages confirmed Decoy Therapeutics pan-coronavirus nasal device selection (17 Dec 2026) and LuerVax CE marking (14 Oct 2026, already on page from a prior run)",
-  "clinicaltrials.gov": "blocked in cloud sandbox - used data/weekly/trial_changes.json (3 notable changes: NCT07756294 status, NCT07221162 pcd, NCT06441968 results) and prior sync data already written into nasal_data.json",
-  "NeOnc NEO212 FDA minutes (18 Dec 2026)": "verified via biospace.com/morningstar mirrors - NEO212 confirmed to be an ORAL formulation, not intranasal; left out entirely (NEO100 remains the only intranasal NeOnc card)",
-  "Upstream Bio verekitug VIBRANT trial (CRSwNP, Lancet Resp Med)": "verified route of administration is subcutaneous injection, not intranasal, despite the nasal indication - left out",
-  "Novo Nordisk vs Ceban compounded semaglutide nasal spray (Semanova)": "added as a news item (Regulatory, found late 5 Aug 2026) rather than a new card - it is an enjoined/unapproved compounded product, not a legitimate pipeline asset",
-  "Decoy Therapeutics pan-coronavirus nasal candidate": "Tier1 confirmed (aptar.com, biospace.com) but no product brand/code disclosed yet (platform only) - fails the defined-product bar; added as news, listed in Watching",
-  "NuMe Peptides nasal peptide line / Altrova Health O-Spray": "NuMe is a research-chemical retailer (Semax/Selank/BPC-157), not a regulated medicine; Altrova O-Spray had no Tier1/2 source (kalkine.ca only) - both left out",
-  "EPIK Biosciences ketamine/ibogaine pre-IND (19 Dec 2026)": "no confirmed intranasal formulation or defined product code tied to the opioid-use-disorder program this run - left out",
-  "조아제약 (JOA Pharma) 시원타조아나잘스프레이 recall (16 Dec 2026)": "oxymetazoline OTC decongestant, labeling-only recall - out of scope generic, left out"
+  "globenewswire.com (NeOnc NEO100 comment letter)": "refuses scripts (403) this run - used finviz.com mirror (NeOnc's own text) for the FDA Phase 3 comment letter on NEO100",
+  "clinicaltrials.gov": "blocked in cloud sandbox - used data/weekly/trial_changes.json (SLS-002 NCT06816433 status/pcd, NS003 NCT07868861 n) already written into nasal_data.json",
+  "NEO212 FDA meeting minutes / trial plan (21-22 Dec 2026)": "NEO212 confirmed oral, not intranasal (per prior run) - all related leads dismissed again",
+  "Lupin/Alembic esketamine generic (pharma.economictimes, 22 Dec 2026)": "could not confirm via FDA bulletin or any other source, which name only Hikma - left out as unreliable attribution",
+  "Galassia-NAION-301 (Dompe cenegermin-bkbj, NAION)": "re-checked this run via BioSpace mirror - already an existing card (cenegermin-naion, added earlier); no new fact since its Jul 2026 first-patient-dosed now-text, no change made",
+  "PreveCeutical Canadian patent (disulfide compounds, 23 Dec 2026)": "Tier1 confirmed but platform/compound patent only, no defined intranasal product disclosed - left out, fails new-product bar",
+  "Polyrizon Arrow Aviation acquisition (22 Dec 2026)": "confirmed unrelated corporate diversification into private aviation, not a nasal-product update - left out",
+  "BBC/AOL Liverpool covid vaccine trial (22 Dec 2026)": "could not confirm an intranasal route this run - left out",
+  "Vistagen workforce cut 36% (SEC 8-K, 17 Dec 2026)": "Tier1 confirmed - fasedienol now updated, found late (event predates this run's window)"
  },
  "last_update_counts": {
-  "cards_updated": 4,
-  "cards_added": 1,
+  "cards_updated": 3,
+  "cards_added": 2,
   "news_added": 4,
-  "leads_triaged": 160,
+  "leads_triaged": 169,
   "rotation_checked": 25
  }
 }

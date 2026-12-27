@@ -4787,7 +4787,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "new card dompe-galassia-naion added, found late"
   },
   {
    "title": "NeOnc gets FDA framework for NEO212 glioblastoma trial - StreetInsider",
@@ -4801,7 +4802,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NEO212 oral, duplicate"
   },
   {
    "title": "The Race to Beat Brain Cancer Goes Global as FDA Minutes Confirm a Path to Accelerated Approval for NEO212 - FinancialContent",
@@ -4815,7 +4817,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NEO212 oral, duplicate"
   },
   {
    "title": "Nasal Drug Delivery Systems Market to Reach US$136.97 Billion - openPR.com",
@@ -4831,7 +4834,8 @@
     "Nasal Drug Delivery"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Tier3 market-size report"
   },
   {
    "title": "FDA approves Hikma's generic of J&J's nasal spray for depression - Reuters",
@@ -4847,7 +4851,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "Tier2 confirming hikma-esketamine-generic"
   },
   {
    "title": "FDA Approves First Generic Esketamine Nasal Spray for Depression - Drug Topics",
@@ -4863,7 +4868,8 @@
     "Esketamine Nasal"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate of hikma-esketamine-generic"
   },
   {
    "title": "FDA Approves Generic Nasal Spray For Treatment-Resistant Depression - TradingView",
@@ -4879,7 +4885,8 @@
     "Nasal Spray"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate of hikma-esketamine-generic approval"
   },
   {
    "title": "What the First Generic Esketamine Approval Means for Depression in Cancer Care - CancerNetwork",
@@ -4893,7 +4900,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate of hikma-esketamine-generic"
   },
   {
    "title": "Depression During Cancer: What the First Generic Spravato Means for Patients - Cure Today",
@@ -4909,7 +4917,8 @@
     "Spravato"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate of hikma-esketamine-generic"
   },
   {
    "title": "FDA approves generic Spravato - PharmaLive",
@@ -4925,7 +4934,8 @@
     "Spravato"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate of hikma-esketamine-generic"
   },
   {
    "title": "Psilocybin Could Soon Be Approved for Depression. Are Doctors Ready for the Side Effects? - MedShadow Foundation",
@@ -4939,7 +4949,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "op-ed, not nasal, no product action"
   },
   {
    "title": "Pennsylvania measles cases rise to 1,984, state health department says - SRN News",
@@ -4953,7 +4964,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated measles case-count story"
   },
   {
    "title": "Renue Wellness Opens Manhattan Clinic to Address Treatment-Resistant Depression - Benzinga",
@@ -4967,7 +4979,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "ketamine clinic opening, service not product news"
   },
   {
    "title": "CNS Pharmaceuticals to acquire three neurodegeneration therapies - grafa.com",
@@ -4981,7 +4994,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated corporate deal, not nasal"
   },
   {
    "title": "Congress Authorizes Allowing OTC NDA Sponsors To Ask FDA For Priority Review Designation - HBW Insight",
@@ -4995,7 +5009,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general OTC policy, not nasal-specific"
   },
   {
    "title": "CNS Pharmaceuticals to Acquire FoldLogic’s Neurodegenerative Disease Therapies, Names Roger Crystal CEO - citybiz",
@@ -5009,7 +5024,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated corporate deal, not nasal"
   },
   {
    "title": "Harmony Biosciences to Buy Neurelis, Adding Seizure Drug VALTOCO to Its Portfolio - NewsBreak: Local News & Alerts",
@@ -5026,7 +5042,8 @@
     "VALTOCO"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "valtoco card already updated last run"
   },
   {
    "title": "Vistagen Therapeutics cuts 36% of workforce to save $2.7M a year - MLQ.ai",
@@ -5042,7 +5059,8 @@
     "Vistagen"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fasedienol layoff update, found late"
   },
   {
    "title": "Did the FDA Really Just Approve a Bleach-Injection Trial for Cancer Patients? - Gizmodo",
@@ -5056,7 +5074,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated/satire, not nasal"
   },
   {
    "title": "Silo Pharma, Inc. Announces Name Change to Silo - GlobeNewswire",
@@ -5070,7 +5089,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "corporate rebrand, SPC-15 program unchanged"
   },
   {
    "title": "NeOnc's FDA-Defined NEO212 Trial Plan Includes Potential Accelerated Approval Pathway - GlobeNewswire",
@@ -5084,7 +5104,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NEO212 oral, duplicate"
   },
   {
    "title": "NeOnc Announces Official FDA Meeting Minutes Confirming - GlobeNewswire",
@@ -5098,7 +5119,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NEO212 is oral, not intranasal"
   },
   {
    "title": "CNS Pharmaceuticals To Acquire FoldLogic's Gene and Antibody Therapies for Neurodegenerative Diseases and Appoints Roger Crystal, M.D., as CEO and Director - ACCESS Newswire",
@@ -5112,7 +5134,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated corporate deal, not nasal"
   },
   {
    "title": "NeOnc Announces Official FDA Meeting Minutes Confirming Accelerated Approval Pathway for NEO212 in Recurrent Glioblastoma - BioSpace",
@@ -5126,7 +5149,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NEO212 oral, duplicate"
   },
   {
    "title": "Asymchem Achieves Regulatory Milestone With First EMA-Coordinated Pre-Approval Inspection - BioPharma APAC",
@@ -5140,7 +5164,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "CDMO capsule/API inspection, not nasal"
   },
   {
    "title": "니온크 테크놀로지스, 'NEO212' 2상 비용 약 3500만 달러 예상…내년 1분기 개시 계획 - 데이터투자",
@@ -5154,7 +5179,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NEO212 oral, duplicate"
   },
   {
    "title": "[글로벌 감염병 연구동향②] 코에 뿌리는 mRNA 치료제…호흡기 바이러스 대응 방식 달라질까 - 안티에이징뉴스",
@@ -5170,7 +5196,8 @@
     "코에 뿌리는"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general research trend article, no specific product"
   },
   {
    "title": "受临床试验进度、样品检测周期等影响，百克生物狂犬病疫苗募投项目延期一年 - 搜狐网",
@@ -5184,7 +5211,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "rabies vaccine, injectable, unrelated"
   },
   {
    "title": "【首发】亿索科技完成数千万元Pre-A轮融资，将在合肥建设吸入给药装置总部生产中心 - 动脉网",
@@ -5198,7 +5226,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "inhalation device funding, not nasal-specific"
   },
   {
    "title": "云顶新耀心血管领域首款创新药进入临床应用 - 东方财富",
@@ -5212,7 +5241,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "etripamil China approval already on page"
   },
   {
    "title": "迪福润丝1类新药鼻喷流感疫苗正式启动Ⅰ期临床研究 - TOM",
@@ -5228,7 +5258,8 @@
     "鼻喷"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "new card cn-diff-flu added"
   },
   {
    "title": "FDA Approves Generic Nasal Spray for Treatment-Resistant Depression, To Be Administered Only by Healthcare Provider",
@@ -5246,7 +5277,8 @@
     "esketamine nasal"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "new card hikma-esketamine-generic added"
   },
   {
    "title": "AstraZeneca ends Silence partnership; Cure Ventures' second fund",
@@ -5262,7 +5294,8 @@
     "Vistagen"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated corporate digest, no nasal content"
   },
   {
    "title": "Vistagen cuts staff for 3rd time this year",
@@ -5278,7 +5311,8 @@
     "Vistagen"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fasedienol layoff update, found late"
   },
   {
    "title": "난치성 우울증 치료제 '스프라바토' 첫 제네릭 美 허가",
@@ -5296,7 +5330,8 @@
     "스프라바토"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate (KR) of hikma-esketamine-generic"
   },
   {
    "title": "Intranasal Nanosystems for Migraine Management: A Targeted Nose-to-brain Delivery Approach ▶️ Read Full Paper  📚 Source: CNS & neurological disorders drug targets 👤 Creator: Drashti Patel et al. 📅 Date: 2026-12-21  #MigrainePaper #Migraine #PubMed",
@@ -5314,7 +5349,8 @@
     "Nose-to-brain"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "social/academic review, no company"
   },
   {
    "title": "Kim Jong-un announced plans to strengthen the North Korean nuclear arsenal. The FDA approved a generic version of the Spravato nasal spray for depression. Peru has launched a national health emergency due to El Nino. Congress passed new export controls for advanced AI chips.",
@@ -5332,7 +5368,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "garbled/unreliable social post"
   },
   {
    "title": "FDA approves Hikma's generic of J&J's nasal spray for depression reut.rs/4fHH3Pw",
@@ -5349,7 +5386,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "social lead, confirmed via Tier1"
   },
   {
    "title": "FDA Approves First Generic Spravato Nasal Spray for Treatment-Resistant Depression — read more: dailybriefdr.blogspot.com/2026/12/fda-... #DailyBrief #USNews #Health",
@@ -5367,7 +5405,8 @@
     "Spravato"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "social lead, confirmed via Tier1"
   },
   {
    "title": "FDA approves the first generic of J&J’s Spravato depression nasal spray.  Hikma Pharmaceuticals wins approval for its version of esketamine, for adults with treatment-resistant depression. It must be used with an oral antidepressant, under supervision, with patients monitored for",
@@ -5384,7 +5423,8 @@
     "Spravato"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "social lead, confirmed via Tier1"
   },
   {
    "title": "FDA Approves Generic of Nasal Spray for Depression",
@@ -5401,7 +5441,8 @@
     "Nasal Spray"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "social lead, confirmed via Tier1"
   },
   {
    "title": "The US Food and Drug Administration on Monday approved Hikma Pharmaceuticals' generic version of Johnson & Johnson's Spravato nasal spray for adults with depression, whose condition has not improved with other medicines.",
@@ -5419,7 +5460,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-22T09:18+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "social lead, confirmed via Tier1"
   },
   {
    "title": "R3 Medical Research Launches Website Bringing Its 18 Peer-Reviewed Regenerative Medicine Papers Together in One Place - Detroit Free Press",
@@ -5433,7 +5475,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated regenerative-medicine PR"
   },
   {
    "title": "FDA Approves First Generic Esketamine Nasal Spray for Treatment-Resistant Depression - Medical Dialogues",
@@ -5449,7 +5492,8 @@
     "Esketamine Nasal"
    ],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate of hikma-esketamine-generic"
   },
   {
    "title": "First generic Spravato approved, but patients still can't use it at home—and the price and launch date remain unknown - Medical Daily",
@@ -5465,7 +5509,8 @@
     "Spravato"
    ],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate of hikma-esketamine-generic"
   },
   {
    "title": "2026 menopause highlights: Top 10 most-read stories - Contemporary OB/GYN",
@@ -5479,7 +5524,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "year-end roundup, no specific nasal fact"
   },
   {
    "title": "Liverpool volunteers in new covid vaccine trial - BBC",
@@ -5493,7 +5539,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "could not confirm intranasal route this run"
   },
   {
    "title": "DIFF Biotech Doses First Participant in Phase 1 Clinical Trial of DIFF-flu, Its Investigational Nasal Spray Influenza Vaccine - The Manila Times",
@@ -5509,7 +5556,8 @@
     "Nasal Spray"
    ],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate of cn-diff-flu"
   },
   {
    "title": "Lorundrostat Receives FDA Approval for Adults With Uncontrolled Hypertension - Drug Topics",
@@ -5523,7 +5571,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "oral drug (lorundrostat), not nasal"
   },
   {
    "title": "FDA Approval for SPRAVATO issued to JANSSEN PHARMS - Quantisnow",
@@ -5539,7 +5588,8 @@
     "SPRAVATO"
    ],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "aggregator listing, superseded by FDA bulletin"
   },
   {
    "title": "Pharmalittle: We’re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more - STAT",
@@ -5553,7 +5603,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "digest roundup, no standalone nasal fact"
   },
   {
    "title": "Perceptions and Preferences Regarding Formulations and Presentations of Nasal Saline Solutions Among Individuals With Nasal Congestion - Cureus",
@@ -5567,7 +5618,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic saline-preference survey, not a product"
   },
   {
    "title": "Wilmington Pharmaceuticals - Medicines Made Easier to Take - yespress.io",
@@ -5581,7 +5633,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "generic corporate content, no nasal specifics"
   },
   {
    "title": "Well Of Course The RFK Jr. FDA Approved A ‘Clinical Trial’ In Which A Random Guy Will Inject People With Bleach - Wonkette",
@@ -5595,7 +5648,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "satire, unrelated"
   },
   {
    "title": "Silo Pharma, Inc. Announces Name Change to Silo Innovations, Inc. to Reflect Recent Expansion into Agentic AI and Enterprise Software - TMCnet",
@@ -5609,7 +5663,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "corporate rebrand, duplicate"
   },
   {
    "title": "News from Zhejiang Difference Biological Technology Co., Ltd. - PR Newswire",
@@ -5623,7 +5678,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "Tier1 source for cn-diff-flu card"
   },
   {
    "title": "Renue Wellness Opens Manhattan Clinic to Address Treatment-Resistant Depression - GlobeNewswire",
@@ -5637,7 +5693,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "ketamine clinic opening, service not product news"
   },
   {
    "title": "Polyrizon Completes Acquisition of 51% Controlling Stake in - GlobeNewswire",
@@ -5653,7 +5710,8 @@
     "Polyrizon"
    ],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated aviation acquisition, not nasal product"
   },
   {
    "title": "Medical Countermeasures Market Forecast to Grow from $55.1 - GlobeNewswire",
@@ -5667,7 +5725,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Tier3 market-size report"
   },
   {
    "title": "Vistagen cuts headcount by 36% in this year's third round of layoffs - Fierce Biotech",
@@ -5683,7 +5742,8 @@
     "Vistagen"
    ],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fasedienol layoff update, found late"
   },
   {
    "title": "NeOnc’s FDA-Defined NEO212 Trial Plan Includes Potential Accelerated Approval Pathway - BioSpace",
@@ -5697,7 +5757,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NEO212 oral, duplicate"
   },
   {
    "title": "美 FDA, 존슨앤드존슨 우울증 비강 스프레이 ‘스프라바토’ 첫 제네릭 승인 - 메디컬투데이",
@@ -5714,7 +5775,8 @@
     "스프라바토"
    ],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate (KR) of hikma-esketamine-generic"
   },
   {
    "title": "코에 뿌리는 우울증 치료제 첫 복제약 美 허가⋯약값 부담 줄어들까 - 코메디닷컴",
@@ -5730,7 +5792,8 @@
     "코에 뿌리는"
    ],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate (KR) of hikma-esketamine-generic"
   },
   {
    "title": "미 FDA, 우울증 비강약 에스케타민 첫 제네릭 승인 - www.famtimes.co.kr",
@@ -5746,7 +5809,8 @@
     "비강"
    ],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate (KR) of hikma-esketamine-generic"
   },
   {
    "title": "대한민국 프리필드 비강 스프레이 장치 시장: 규모, 동향 및 2035까지의 예측 - IndexBox",
@@ -5762,7 +5826,8 @@
     "비강 스프레이"
    ],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Tier3 market-research aggregator"
   },
   {
    "title": "니온크 테크놀로지스, FDA 공식 미팅록 수령…'NEO212' 잠재적 가속승인 경로 확인 - 데이터투자",
@@ -5776,7 +5841,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "NEO212 oral, duplicate"
   },
   {
    "title": "코에 뿌리는 우울증약 '스프라바토'…美서 첫 복제약 승인 - 간호사신문",
@@ -5793,7 +5859,8 @@
     "코에 뿌리는"
    ],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate (KR) of hikma-esketamine-generic"
   },
   {
    "title": "血管炎薬、承認取り消し決定 - ヨコハマ経済新聞",
@@ -5807,7 +5874,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Japan vasculitis drug recall, unrelated"
   },
   {
    "title": "三种流感毒株“混战”，做对这些事，让孩子少遭罪 - ThePaper.cn",
@@ -5821,7 +5889,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general child-health article, no product named"
   },
   {
    "title": "狂吸19亿美元！强生王牌抗抑郁药迎来首个“平替” - BT财经",
@@ -5835,7 +5904,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate (CN) of hikma-esketamine-generic"
   },
   {
    "title": "抗衰不是“填得越多越好”：五位临床专家现场拆解一套分层方案 - TOM",
@@ -5849,7 +5919,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "anti-aging commentary, not nasal-specific"
   },
   {
    "title": "Polyrizon Completes Acquisition of 51% Controlling Stake in Arrow Aviation Valued at Approximately $17.2 Million; Polyrizon Becomes Majority Shareholder",
@@ -5865,7 +5936,8 @@
     "Polyrizon"
    ],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated aviation acquisition, not nasal product"
   },
   {
    "title": "AstraZeneca ends Silence partnership; J&J's T cell engager pact with Veraxa",
@@ -5881,7 +5953,8 @@
     "Vistagen"
    ],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated corporate digest, no nasal content"
   },
   {
    "title": "Iranian researchers reviewing eight historical texts say a Persian doctor recorded intranasal cannabis for epilepsy more than 1,000 years ago. The finding adds to a long history of the plant in medicine.",
@@ -5898,7 +5971,8 @@
     "intranasal"
    ],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "historical article, no current product"
   },
   {
    "title": "The FDA on Monday approved the first generic form of esketamine nasal spray (Spravato) for treating serious forms of depression in adults. https://www.medpagetoday.com/psychiatry/depression/124383",
@@ -5916,7 +5990,8 @@
     "esketamine nasal"
    ],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "social lead, confirmed via Tier1"
   },
   {
    "title": "美国FDA批准首款难治性抑郁症仿制鼻喷剂Spravato，仍须院内监管给药  #DecodeNews #Hikma制药 #Spravato #艾司氯胺酮鼻喷剂 #难治性抑郁症 https://decodenewsai.us/posts/2026-12-22-fda-approves-first-generic-esketamine-nasal-spray-bd844f",
@@ -5934,7 +6009,8 @@
     "鼻喷"
    ],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "social lead, confirmed via Tier1"
   },
   {
    "title": "FDA Approves First Generic Esketamine Nasal Spray for Depression  #DecodeNews #HikmaPharmaceuticals #Spravato #EsketamineNasalSpray https://decodenewsai.us/en/posts/2026-12-22-fda-approves-first-generic-esketamine-nasal-spray-bd844f",
@@ -5952,7 +6028,8 @@
     "Spravato"
    ],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "social lead, confirmed via Tier1"
   },
   {
    "title": "FDA Approves First Generic of Spravato, With Supervised Use Still Required  Illustrative photo of a nasal spray, not Hikma’s product. robin_24 / CC BY 2.0; cropped. The U.S. Food and Drug Administration on Dec. 21 approved Hikma Pharmaceuticals USA’s application for the first gen",
@@ -5970,7 +6047,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-23T07:53+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "social lead, confirmed via Tier1"
   },
   {
    "title": "Small Study Finds Faster 3-CMC Effects After Intranasal Use - Bioengineer.org",
@@ -5986,7 +6064,8 @@
     "Intranasal"
    ],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "research-chemical study, not a tracked product"
   },
   {
    "title": "Straight Up the Nose: A Persian Physician’s 1,000-Year-Old Account of Cannabis for Epilepsy - High Times Magazine",
@@ -6000,7 +6079,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "historical article, unrelated"
   },
   {
    "title": "NeOnc Gets FDA Feedback on NEO100 Phase 3 Approval Path - grafa.com",
@@ -6016,7 +6096,8 @@
     "NEO100"
    ],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate of neonc-neo100 update"
   },
   {
    "title": "Silo Innovations Announces Expansion Into AI And Software - The Globe and Mail",
@@ -6030,7 +6111,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "corporate rebrand, duplicate"
   },
   {
    "title": "Brown Rats Show Seoul Virus Infection Across Three Challenge Routes - Bioengineer.org",
@@ -6044,7 +6126,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic infection-route study, not a product"
   },
   {
    "title": "Autism Oxytocin Review Finds Distinct Signaling Changes Across Animal Models - Bioengineer.org",
@@ -6058,7 +6141,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "academic animal-model review, no trial update"
   },
   {
    "title": "MediciNova Announces Topline Results from the COMBAT-ALS Phase 2b/3 Clinical Trial of MN-166 (ibudilast) in Amyotrophic Lateral Sclerosis; Primary Endpoint Not Met in the Overall Studied ALS Population - Yahoo Finance UK",
@@ -6072,7 +6156,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "oral ibudilast (MN-166), not nasal"
   },
   {
    "title": "NeOnc Receives FDA Comment Letter Outlining a Phase 3 Accelerated Approval Pathway for NEO100 in Recurrent IDH-mutant High Grade 4 Astrocytoma - The Manila Times",
@@ -6088,7 +6173,8 @@
     "NEO100"
    ],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate of neonc-neo100 update"
   },
   {
    "title": "NeOnc’s FDA Momentum Builds as NEO100 is Next to Move Toward Potential Phase 3 Pathway - The Manila Times",
@@ -6104,7 +6190,8 @@
     "NEO100"
    ],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate of neonc-neo100 update"
   },
   {
    "title": "China's DIFF Biotech Doses First Participant in Phase 1 Trial of Nasal Spray Influenza Vaccine - BioPharma APAC",
@@ -6120,7 +6207,8 @@
     "Nasal Spray"
    ],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate of cn-diff-flu"
   },
   {
    "title": "Liverpool volunteers in new covid vaccine trial - AOL.com",
@@ -6134,7 +6222,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "could not confirm intranasal route this run"
   },
   {
    "title": "Lupin, Alembic gets FDA nod for blockbuster depression drug - pharma.economictimes.indiatimes.com",
@@ -6148,7 +6237,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unconfirmed attribution; FDA bulletin names only Hikma"
   },
   {
    "title": "Liverpool volunteers in new covid vaccine trial - AOL.co.uk",
@@ -6162,7 +6252,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "could not confirm intranasal route this run"
   },
   {
    "title": "AstraZeneca licenses RNA therapy for respiratory diseases - STAT",
@@ -6176,7 +6267,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "inhaled (lung) RNA, not nasal"
   },
   {
    "title": "In Rockville, the fight against treatment-resistant depression is changing - WJLA",
@@ -6190,7 +6282,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general feature, no new specific fact"
   },
   {
    "title": "FDA Decisions on Psilocybin and MDMA Could Come in 2027. Patients May Still Wait for Treatment - Medical Daily",
@@ -6204,7 +6297,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "oral psilocybin/MDMA, not nasal"
   },
   {
    "title": "Layoff Tracker: Vistagen cuts staff for 3rd time this year - BioSpace",
@@ -6220,7 +6314,8 @@
     "Vistagen"
    ],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fasedienol layoff update, found late"
   },
   {
    "title": "People's Pharmacy: For the best bet on vitamin D, take magnesium and K2 too - The Crescent-News",
@@ -6234,7 +6329,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated lifestyle column"
   },
   {
    "title": "Tonix Pharmaceuticals Announces Third Major Managed Medicare Agreement for TONMYA®, Expanding Total Coverage to Approximately 206 Million Covered Lives (~66% of Total U.S. Lives) - The Manila Times",
@@ -6248,7 +6344,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "TONMYA is oral/sublingual, not nasal"
   },
   {
    "title": "Vistagen (VTGN) Launches Strategic Alternatives Review, Releases Proposed Fasedienol Phase 3 Presentation - Minichart",
@@ -6265,7 +6362,8 @@
     "Vistagen"
    ],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fasedienol layoff/strategic context, found late"
   },
   {
    "title": "Vistagen Announces Reverse Stock Split - The Manila Times",
@@ -6281,7 +6379,8 @@
     "Vistagen"
    ],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "corporate finance (reverse split), out of scope"
   },
   {
    "title": "PreveCeutical Holds License Option on Canadian Peptide Patent - StockTitan",
@@ -6295,7 +6394,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "platform patent, not a defined intranasal product"
   },
   {
    "title": "VistaGen Announces 1-for-30 Reverse Stock Split to Regain Nasdaq Compliance - TipRanks",
@@ -6311,7 +6411,8 @@
     "VistaGen"
    ],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "corporate finance (reverse split), out of scope"
   },
   {
    "title": "Vistagen Sets 1-for-30 Reverse Stock Split for Dec. 28 - StockTitan",
@@ -6327,7 +6428,8 @@
     "Vistagen"
    ],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "corporate finance (reverse split), out of scope"
   },
   {
    "title": "Vistagen Sets 1-for-30 Reverse Split for Dec. 24, 2026 - StockTitan",
@@ -6343,7 +6445,8 @@
     "Vistagen"
    ],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "corporate finance (reverse split), out of scope"
   },
   {
    "title": "NeOnc’s FDA Momentum Builds as NEO100 is Next to Move Toward Potential Phase 3 Pathway - GlobeNewswire",
@@ -6359,7 +6462,8 @@
     "NEO100"
    ],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "neonc-neo100 card updated (FDA comment letter)"
   },
   {
    "title": "NeOnc Receives FDA Comment Letter Outlining a Phase 3 - GlobeNewswire",
@@ -6373,7 +6477,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "neonc-neo100 card updated (FDA comment letter)"
   },
   {
    "title": "NeOnc, New Era, HeartCore, and DDC Have December Catalysts Investors Can’t Ignore - GlobeNewswire",
@@ -6387,7 +6492,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate NEO100 catalyst mention, covered"
   },
   {
    "title": "Vistagen Announces Reverse Stock Split - GlobeNewswire",
@@ -6403,7 +6509,8 @@
     "Vistagen"
    ],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "corporate finance (reverse split), out of scope"
   },
   {
    "title": "Oragenics, Inc. Announces Notification of Continuing Noncompliance with NYSE American Continued Listing Standards - GlobeNewswire",
@@ -6417,7 +6524,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Oragenics oral product; listing-compliance notice"
   },
   {
    "title": "Tonix Pharmaceuticals Announces Third Major Managed - GlobeNewswire",
@@ -6431,7 +6539,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "TONMYA is oral/sublingual, not nasal"
   },
   {
    "title": "Vistagen Announces Reverse Stock Split - BioSpace",
@@ -6447,7 +6556,8 @@
     "Vistagen"
    ],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "corporate finance (reverse split), out of scope"
   },
   {
    "title": "[미래 직업 칼럼] 코골이조향사 - 강건문화뉴스",
@@ -6461,7 +6571,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated lifestyle column"
   },
   {
    "title": "厚労省、血管炎薬の承認取り消し - ヨコハマ経済新聞",
@@ -6475,7 +6586,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Japan vasculitis drug recall, unrelated"
   },
   {
    "title": "三种流感毒株“混战” 做对这些事让孩子少遭罪 - 手机新浪网",
@@ -6489,7 +6601,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general flu-season article, no product named"
   },
   {
    "title": "受临床试验进度、样品检测周期等影响，百克生物狂犬病疫苗募投项目延期一年 - 搜狐网",
@@ -6503,7 +6616,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "rabies vaccine, injectable, unrelated"
   },
   {
    "title": "Friend: \"PT-141 nasal spray? For libido?\" Me: \"Yep — and no needle.\"  Small 2004 double-blind human trials found intranasal PT-141 beat placebo on erectile response, with flushing & nausea most common. Minus the hype.  PT-141 Qs? Text Kobi: https://wa.me/16723396705",
@@ -6521,7 +6635,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "old 2004 generic study social post"
   },
   {
    "title": "NeOnc Advances Intranasal Brain Cancer Therapy Toward Pivotal FDA Meeting  https://wsnext.com/neonc-advances-intranasal-brain-cancer-therapy-toward-pivotal-fda-meeting/",
@@ -6539,7 +6654,8 @@
     "intranasal"
    ],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "social lead, confirmed via Tier1"
   },
   {
    "title": "👁️ Exploring sedation strategies for #CataractSurgery!  A pilot study of 30 older adults observed shorter recovery room stays with intranasal #Dexmedetomidine than IV midazolam–fentanyl. Further trials are needed.  📖 www.mdpi.com/2076-3271/14...  #Anesthesiology",
@@ -6557,7 +6673,8 @@
     "midazolam"
    ],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated anesthesia study, no nasal product"
   },
   {
    "title": "The approval of a generic version of esketamine could open the door to more affordable treatment for some people with severe depression. But this is not an ordinary prescription spray. Strict supervision and patient safety must remain non-negotiable.",
@@ -6574,7 +6691,8 @@
     "Nasal Spray"
    ],
    "fetched": "2026-12-24T07:45+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "social lead, confirmed via Tier1"
   },
   {
    "title": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer - StreetInsider",
@@ -6590,7 +6708,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "executive share purchase, out of scope"
   },
   {
    "title": "Tiziana Life Sciences Executive Chairman Gabriele Cerrone Increases Holdings by 724,637 Shares - Quiver Quantitative",
@@ -6606,7 +6725,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "executive share purchase, out of scope"
   },
   {
    "title": "LTR Pharma (ASX:LTP): How Are Its Nasal Spray Programs Progressing? - Kalkine",
@@ -6622,7 +6742,8 @@
     "Nasal Spray"
    ],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "recap, no new Tier1/2 fact vs card"
   },
   {
    "title": "Top 5 respiratory articles of 2026 - Managed Healthcare Executive",
@@ -6636,7 +6757,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "year-end roundup, no specific nasal fact"
   },
   {
    "title": "Compass points to July FDA verdict for lead psychedelic - Pharmaphorum",
@@ -6650,7 +6772,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "oral psilocybin capsule, not nasal"
   },
   {
    "title": "Top 10 pediatric allergy videos of 2026: Peanut patch, anaphylaxis, and epinephrine - Contemporary Pediatrics",
@@ -6666,7 +6789,8 @@
     "epinephrine"
    ],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "year-end roundup, no specific nasal fact"
   },
   {
    "title": "Dimerix (ASX:DXB): What Is the Status of Its Phase 3 Kidney Disease Trial? - Kalkine",
@@ -6680,7 +6804,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "DMX-200 oral/nasogastric, not nasal"
   },
   {
    "title": "Firebrick Pharma (ASX:FRE): Which New Markets Has Nasodine Entered? - Kalkine",
@@ -6696,7 +6821,8 @@
     "Nasodine"
    ],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "recap of already-logged Nasodine approvals"
   },
   {
    "title": "Botanix Pharmaceuticals (ASX:BOT): How Is the Sofdra Launch Progressing? - Kalkine",
@@ -6710,7 +6836,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "topical underarm gel, not nasal"
   },
   {
    "title": "Racura Oncology (ASX:RAC): How Is the RC220 Trial Programme Advancing? - Kalkine",
@@ -6724,7 +6851,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "IV bisantrene (RC220), not nasal"
   },
   {
    "title": "Vistagen Announces Reverse Stock Split - Moomoo",
@@ -6740,7 +6868,8 @@
     "Vistagen"
    ],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "corporate finance (reverse split), out of scope"
   },
   {
    "title": "VTGN: Vistagen Therapeutics Inc. filed SEC Form 8-K: Material... - Quantisnow",
@@ -6756,7 +6885,8 @@
     "Vistagen"
    ],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fasedienol layoff 8-K, found late"
   },
   {
    "title": "Tiziana Life Sciences Announces Acquisition of Shares by Executive Chairman and Founder - GlobeNewswire",
@@ -6772,7 +6902,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "executive share purchase, out of scope"
   },
   {
    "title": "MedWatch: FDA Safety Information & Adverse Event Reporting Program - U.S. Food and Drug Administration (.gov)",
@@ -6786,7 +6917,8 @@
    "tier": 1,
    "matched": [],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "general FDA bulletin; esketamine item used as src"
   },
   {
    "title": "NeOnc’s FDA Momentum Builds as NEO100 is Next to Move Toward Potential Phase 3 Pathway - BioSpace",
@@ -6802,7 +6934,8 @@
     "NEO100"
    ],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate of neonc-neo100 update"
   },
   {
    "title": "PharmaEssentia Announces Publication of Review Article Exploring a Potential Disease-Modifying Therapy for Polycythemia Vera - BioSpace",
@@ -6816,7 +6949,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "ropeginterferon, injectable, not nasal"
   },
   {
    "title": "Fierce Biotech Layoff Tracker 2026: Vistagen trims 36% in third cut this year - Fierce Biotech",
@@ -6832,7 +6966,8 @@
     "Vistagen"
    ],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "fasedienol layoff update, found late"
   },
   {
    "title": "Radiopharm Theranostics Announces Registered Direct Offering - BioSpace",
@@ -6846,7 +6981,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated radiopharmaceutical financing"
   },
   {
    "title": "큐라티스, 글로벌 결핵백신 개발 파트너 선정 - 간호사신문",
@@ -6860,7 +6996,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "injectable TB vaccine partner, not intranasal"
   },
   {
    "title": "三种流感毒株“混战” 做对这些事让孩子少遭罪 - 手机新浪网",
@@ -6874,7 +7011,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general flu-season article, no product named"
   },
   {
    "title": "万泰生物(603392):国金证券关于万泰生物部分募集资金投资项目延期的核查意见 - 中财网",
@@ -6888,7 +7026,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated company, funding delay notice"
   },
   {
    "title": "Tiziana Life Sciences Announces Acquisition of Shares by Executive Chairman and Founder",
@@ -6906,7 +7045,8 @@
     "intranasal"
    ],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "executive share purchase, out of scope"
   },
   {
    "title": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer",
@@ -6924,7 +7064,8 @@
     "intranasal"
    ],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "executive share purchase, out of scope"
   },
   {
    "title": "Korea to expand EMTs’ authority to administer epinephrine for anaphylaxis",
@@ -6940,7 +7081,8 @@
     "epinephrine"
    ],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "EMT policy, no nasal product named"
   },
   {
    "title": "A VA 2026 study measured direct medication + staffing cost of $80.95 for IM ketamine vs. $758.67 for intranasal esketamine—institutional accounting, not retail patient bills: https://ketaminefordepression.org/treatment-options/ketamine-treatment-costs-by-method/",
@@ -6957,7 +7099,8 @@
     "intranasal"
    ],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "IM ketamine cost study, not nasal"
   },
   {
    "title": "FDA approved the first generic of Spravato (esketamine nasal spray), from Hikma. Under the REMS, it still requires direct provider supervision and at least two hours of monitoring afterward.  If drug cost drops while clinic chair time stays fixed, how much does access actually mo",
@@ -6976,7 +7119,8 @@
     "esketamine nasal"
    ],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "social lead, confirmed via Tier1"
   },
   {
    "title": "FDA approves the first generic Spravato nasal spray for treatment-resistant depression — but it stays clinic-only with 2 hours of monitoring, and no launch date or price is out yet. briefharbor.blogspot.com/2026/12/fda-... #HealthNews #Depression #FDA",
@@ -6995,7 +7139,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "social lead, confirmed via Tier1"
   },
   {
    "title": "FDA approves the first generic of Spravato, a nasal spray for depression  The Food and Drug Administration on Monday approved the first generic version of Spravato, a nasal spray used to treat depression.  larkpointnews.com/story/1523",
@@ -7013,7 +7158,8 @@
     "nasal spray"
    ],
    "fetched": "2026-12-25T07:40+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "social lead, confirmed via Tier1"
   },
   {
    "title": "symbol__ Stock Quote Price and Forecast - CNN",
@@ -7027,7 +7173,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-26T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "broken/placeholder content"
   },
   {
    "title": "Psychedelic Depression Drug Could Get FDA Approval in 2027: What to Know - Newsweek",
@@ -7041,7 +7188,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-26T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "oral psilocybin capsule, not nasal"
   },
   {
    "title": "First Generic Spravato Wins FDA Approval for Hard-to-Treat Depression, but Patients Still Can't Use It at Home - Medical Daily",
@@ -7057,7 +7205,8 @@
     "Spravato"
    ],
    "fetched": "2026-12-26T07:40+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate of hikma-esketamine-generic"
   },
   {
    "title": "NeurologyLive® Year in Review 2026: Pediatric Neurology - NeurologyLive",
@@ -7071,7 +7220,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-26T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "year-end roundup, no specific nasal fact"
   },
   {
    "title": "FDA sets 6-month psilocybin review despite Trump push for speed - NewsBreak: Local News & Alerts",
@@ -7085,7 +7235,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-26T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "oral psilocybin, not nasal"
   },
   {
    "title": "FDA Decisions on Psilocybin and MDMA Could Come in 2027. Patients May Still Wait for Treatment - inkl",
@@ -7099,7 +7250,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-26T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "oral psilocybin/MDMA, not nasal"
   },
   {
    "title": "Esketamine Generic Approved for Depression - NewsBreak: Local News & Alerts",
@@ -7113,7 +7265,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-26T07:40+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate of hikma-esketamine-generic"
   },
   {
    "title": "Melanotan II: FDA Warnings, Risks and Unapproved Tanning 2026 - Finding Dulcinea",
@@ -7127,7 +7280,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-26T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unapproved tanning peptide, not tracked"
   },
   {
    "title": "Vistagen Announces Reverse Stock Split - Yahoo Finance",
@@ -7143,7 +7297,8 @@
     "Vistagen"
    ],
    "fetched": "2026-12-26T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "corporate finance (reverse split), out of scope"
   },
   {
    "title": "PreveCeutical Announces Canadian Patent Grant for Disulfide-Based Drug Delivery Technology - TipRanks",
@@ -7157,7 +7312,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-26T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "platform patent, not a defined intranasal product"
   },
   {
    "title": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer - BioSpace",
@@ -7173,7 +7329,8 @@
     "Tiziana"
    ],
    "fetched": "2026-12-26T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "executive share purchase, out of scope"
   },
   {
    "title": "当地时间12月21日，美国食品药品监督管理局批准首款艾司氯胺酮鼻喷雾仿制药，用于成人难治性抑郁症，以及伴有急性自杀意念或行为的重度抑郁症相关症状，须与口服抗抑郁药联合使用。该药为强生旗下Spravato的仿制药，由Hikma Pharmaceuticals USA申请获批 - Webull",
@@ -7190,7 +7347,8 @@
     "鼻喷"
    ],
    "fetched": "2026-12-26T07:40+09:00",
-   "status": "new"
+   "status": "used",
+   "note": "duplicate (CN) of hikma-esketamine-generic"
   },
   {
    "title": "三种流感毒株“混战” 做对这些事让孩子少遭罪 - 新浪网",
@@ -7204,7 +7362,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-26T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general flu-season article, no product named"
   },
   {
    "title": "Tiziana founder Gabriele Cerrone received 724,637 shares in lieu of fiscal 2026 cash compensation, disclosed December 24.  New $TLSA stock hub: intranasal foralumab, progressive multiple sclerosis, clinical catalysts and risks.  www.merlintrader.com/tiziana-life...",
@@ -7225,7 +7384,8 @@
     "tiziana"
    ],
    "fetched": "2026-12-26T07:40+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "executive share detail, out of scope"
   },
   {
    "title": "캐나다, 세균 오염 라이노린스 코 세척액 회수 - 팸타임스 FAM Times",
@@ -7239,7 +7399,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-27T06:36+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "contaminated saline rinse recall, OTC generic"
   },
   {
    "title": "Intranasal Mucosal Atomization Device Market | Analysis 2035 | WiseGuyReports www.wiseguyreports.com/reports/intr...",
@@ -7256,7 +7417,8 @@
     "Intranasal"
    ],
    "fetched": "2026-12-27T06:36+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "Tier3 market-research aggregator lead"
   },
   {
    "title": "Díaz-Canel Leverages New Drug Announcement to Highlight Potential US-Cuba Collaboration - CubaHeadlines",
@@ -7270,7 +7432,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-28T07:01+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "unrelated political article"
   },
   {
    "title": "Compass’s psilocybin pill enters FDA review for depression - The Rundown AI",
@@ -7284,7 +7447,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-28T07:01+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "oral psilocybin capsule, not nasal"
   },
   {
    "title": "FDA Sets July 2027 Decision Date for Psilocybin Drug to Treat Depression - Law Commentary",
@@ -7298,7 +7462,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-28T07:01+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "oral psilocybin capsule, not nasal"
   },
   {
    "title": "Psilocybin Drug for Hard-to-Treat Depression Gets FDA Review, With a Decision Expected by July 4, 2027 - Medical Daily",
@@ -7312,7 +7477,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-28T07:01+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "oral psilocybin capsule, not nasal"
   },
   {
    "title": "Final U.S. Peptide Compounding Policy Lifts Wellness Stock 19% - The Globe and Mail",
@@ -7326,7 +7492,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-28T07:01+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "general compounding policy, not nasal-specific"
   },
   {
    "title": "FDA sets 6-month psilocybin review despite Trump push for speed - Inquisitr",
@@ -7340,7 +7507,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-28T07:01+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "oral psilocybin, not nasal"
   },
   {
    "title": "NMPA Approves Keymed’s Stapokibart for Prurigo Nodularis; Week 24 Itch Response Up to 64% vs 33% Placebo - TipRanks",
@@ -7354,7 +7522,8 @@
    "tier": 2,
    "matched": [],
    "fetched": "2026-12-28T07:01+09:00",
-   "status": "new"
+   "status": "dismissed",
+   "note": "injectable antibody, not nasal"
   }
  ],
  "updated": "2026-12-28T07:01+09:00"

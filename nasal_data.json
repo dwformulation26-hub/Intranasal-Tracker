@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-21",
+ "asOf": "2026-12-28",
  "lanes": [
   {
    "id": "market",
@@ -147,6 +147,52 @@
     "url": "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000189/a2026q3exhibit991.htm"
    },
    "checked": "2026-12-21"
+  },
+  {
+   "id": "hikma-esketamine-generic",
+   "lane": "market",
+   "region": "US",
+   "area": "CNS",
+   "company": {
+    "en": "Hikma Pharmaceuticals",
+    "ko": "Hikma Pharmaceuticals"
+   },
+   "product": {
+    "en": "Esketamine nasal spray (generic)",
+    "ko": "에스케타민 비강 스프레이(제네릭)"
+   },
+   "api": {
+    "en": "Esketamine HCl (generic of Spravato)",
+    "ko": "에스케타민 염산염(Spravato 제네릭)"
+   },
+   "indication": {
+    "en": "Treatment-resistant depression (+oral antidepressant); MDD with acute suicidal ideation",
+    "ko": "치료저항성 우울증(경구 항우울제 병용); 급성 자살사고 동반 주요우울장애"
+   },
+   "device": {
+    "en": "Nasal spray device (REMS-restricted, supervised administration; device maker unconfirmed)",
+    "ko": "비강 스프레이 기기(REMS 제한, 의료진 감독 투여; 기기 제조사 미확인)"
+   },
+   "stage": {
+    "en": "FDA approved (generic)",
+    "ko": "FDA 승인(제네릭)"
+   },
+   "now": {
+    "en": "Dec 2026: FDA approved Hikma's generic esketamine nasal spray — the first for Spravato — for treatment-resistant depression and MDD with acute suicidal ideation, under REMS supervision.",
+    "ko": "2026년 12월: FDA가 Hikma의 에스케타민 비강 스프레이 제네릭(Spravato 최초 제네릭)을 치료저항성 우울증 및 급성 자살사고 동반 주요우울장애에 승인했으며, REMS 하 의료기관 감독 투여가 요구된다."
+   },
+   "lastMove": "2026-12",
+   "trials": [],
+   "noTrial": {
+    "en": "Approved via ANDA (generic); no separate registered clinical trial",
+    "ko": "ANDA(제네릭) 경로로 승인됨; 별도 등록 임상시험 없음"
+   },
+   "src": {
+    "label": "FDA MedWatch/Drug Safety bulletin (21 Dec 2026)",
+    "url": "https://content.govdelivery.com/accounts/USFDA/bulletins/4373861"
+   },
+   "added": "2026-12-28",
+   "checked": "2026-12-28"
   },
   {
    "id": "valtoco",
@@ -407,10 +453,10 @@
     "ko": "3상 (실패)"
    },
    "now": {
-    "en": "Nov 2026 [found late]: After a Type C meeting, FDA gave Vistagen constructive feedback on using the Liebowitz Social Anxiety Scale as the primary endpoint for fasedienol's planned new Phase 3 trial.",
-    "ko": "2026년 11월[늦게 발견]: Type C 미팅 후 FDA는 Vistagen에 fasedienol의 새로운 3상 계획에서 Liebowitz 사회불안척도(LSAS)를 1차 평가변수로 사용하는 데 대해 긍정적 피드백을 제공했다."
+    "en": "Dec 2026 [found late]: Vistagen's third 2026 layoff (36% of staff, 17 Dec) kept fasedienol as lead program for a planned additional Phase 3 trial.",
+    "ko": "2026년 12월[늦게 발견]: Vistagen의 2026년 3번째 감원(인력 36%, 12월 17일)에도 fasedienol은 추가 3상 계획의 주력 프로그램으로 유지됐다."
    },
-   "lastMove": "2026-11",
+   "lastMove": "2026-12",
    "trials": [
     {
      "nct": "NCT06615557",
@@ -442,11 +488,16 @@
    ],
    "noTrial": null,
    "src": {
-    "label": "Vistagen regulatory update (9 Nov 2026), via Pharmacally",
-    "url": "https://pharmacally.com/?p=27896"
+    "label": "Vistagen Therapeutics Form 8-K, Item 2.05 (SEC, 17 Dec 2026)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001411685/000162828026080400/vtgn-20261217.htm"
    },
-   "checked": "2026-11-30",
+   "checked": "2026-12-28",
    "history": [
+    {
+     "date": "2026-12-28",
+     "change": "now updated [found late]: Nov 2026 FDA Type C LSAS feedback -> Dec 2026 third 2026 layoff (36% staff cut, 17 Dec); fasedienol retained as lead program",
+     "src": "https://www.sec.gov/Archives/edgar/data/0001411685/000162828026080400/vtgn-20261217.htm"
+    },
     {
      "date": "2026-11-09",
      "change": "now updated [found late]: Oct 2026 31% workforce cut -> Nov 2026 FDA Type C meeting gave positive feedback on LSAS endpoint for a planned new Phase 3 (overall SAD, not only acute)",
@@ -1171,10 +1222,10 @@
     "ko": "2상 · 정체"
    },
    "now": {
-    "en": "DoD PTSD platform arm for SLS-002 remains suspended (registry update May 2026) after Seelos' Nov 2024 Chapter 11.",
-    "ko": "Seelos의 2024년 11월 파산보호 이후 SLS-002 미 국방부 PTSD 시험군은 중단 상태 유지(2026년 5월 갱신)."
+    "en": "Dec 2026: The DoD PTSD platform trial for SLS-002 (NCT06816433) was withdrawn, with enrollment at 0; Seelos remains in Chapter 11 bankruptcy.",
+    "ko": "2026년 12월: SLS-002의 미 국방부 PTSD 플랫폼 시험(NCT06816433)이 철회됐으며 등록 인원은 0명; Seelos는 여전히 챕터11 파산 상태다."
    },
-   "lastMove": "2026-05",
+   "lastMove": "2026-12",
    "trials": [
     {
      "nct": "NCT04669665",
@@ -1200,7 +1251,14 @@
     "label": "ClinicalTrials.gov NCT06816433",
     "url": "https://clinicaltrials.gov/study/NCT06816433"
    },
-   "checked": "2026-11-30"
+   "checked": "2026-12-28",
+   "history": [
+    {
+     "date": "2026-12-28",
+     "change": "now updated: May 2026 suspended -> Dec 2026 DoD PTSD platform trial (NCT06816433) withdrawn, n=0; Seelos still in Chapter 11",
+     "src": "https://clinicaltrials.gov/study/NCT06816433"
+    }
+   ]
   },
   {
    "id": "inp105",
@@ -1322,7 +1380,7 @@
     "label": "PharnexCloud (CDE acceptance, 2025-12-05)",
     "url": "https://www.pharnexcloud.com/zixun/zcsp_256033"
    },
-   "checked": "2026-11-30"
+   "checked": "2026-12-28"
   },
   {
    "id": "trudhesa",
@@ -1374,7 +1432,7 @@
     "label": "Trudhesa.com (© 2026 Impel Pharmaceuticals)",
     "url": "https://www.trudhesa.com/"
    },
-   "checked": "2026-11-30"
+   "checked": "2026-12-28"
   },
   {
    "id": "atzumi",
@@ -2404,7 +2462,7 @@
     "label": "Nasus Pharma press release via GlobeNewswire, mirrored by BioSpace (17 Nov 2026)",
     "url": "https://www.biospace.com/press-releases/nasus-pharma-presents-data-at-acaai-2026-demonstrating-ns002-reached-the-therapeutic-epinephrine-threshold-faster-than-an-autoinjector-after-repeat-dosing-and-under-severe-nasal-congestion"
    },
-   "checked": "2026-11-23",
+   "checked": "2026-12-28",
    "history": [
     {
      "date": "2026-11-23",
@@ -2630,7 +2688,7 @@
     "label": "Global Times (BD/BCHT press release, 6 Nov 2026)",
     "url": "https://www.globaltimes.cn/page/202611/1374016.shtml"
    },
-   "checked": "2026-11-23",
+   "checked": "2026-12-28",
    "history": [
     {
      "date": "2026-11-16",
@@ -3511,7 +3569,7 @@
     "label": "ClinicalTrials.gov registry update: NCT06441968 (results posted), NCT07221162 (status/completion date)",
     "url": "https://clinicaltrials.gov/study/NCT06441968"
    },
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "history": [
     {
      "date": "2026-12-21",
@@ -5364,7 +5422,7 @@
     "label": "HIT News, 2024-04-09",
     "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=53866"
    },
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   {
    "id": "kr-skbio-nasal-binder",
@@ -5409,7 +5467,7 @@
     "label": "Dealsite, 2022-04-13",
     "url": "https://dealsite.co.kr/articles/85716"
    },
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   {
    "id": "jp-neffy-alfresa",
@@ -5454,7 +5512,7 @@
     "label": "Stock Titan (ARS release), 2025-09-19",
     "url": "https://www.stocktitan.net/news/SPRY/neffy-epinephrine-nasal-spray-approved-in-japan-as-the-first-and-frqh3z6k030a.html"
    },
-   "checked": "2026-11-23"
+   "checked": "2026-12-28"
   },
   {
    "id": "jp-spydia",
@@ -5499,7 +5557,7 @@
     "label": "Viatris Japan press release, 2025-12-24",
     "url": "https://www.viatris.jp/ja-jp/newsroom/press-release/launch-sypdia"
    },
-   "checked": "2026-11-23"
+   "checked": "2026-12-28"
   },
   {
    "id": "jp-esketamine-ph3",
@@ -5551,7 +5609,7 @@
     "label": "ClinicalTrials.gov NCT07716098",
     "url": "https://clinicaltrials.gov/study/NCT07716098"
    },
-   "checked": "2026-11-23"
+   "checked": "2026-12-28"
   },
   {
    "id": "cn-bcht-laiv",
@@ -5612,7 +5670,53 @@
     "label": "ClinicalTrials.gov NCT07545564",
     "url": "https://clinicaltrials.gov/study/NCT07545564"
    },
-   "checked": "2026-11-23"
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "cn-diff-flu",
+   "lane": "early",
+   "region": "CN",
+   "area": "Vaccines & infection",
+   "company": {
+    "en": "DIFF Biotech",
+    "ko": "DIFF Biotech"
+   },
+   "product": {
+    "en": "DIFF-flu",
+    "ko": "DIFF-flu"
+   },
+   "api": {
+    "en": "Trivalent live attenuated influenza vaccine (H1N1, H3N2, B)",
+    "ko": "3가 약독화 생백신(H1N1, H3N2, B형 인플루엔자)"
+   },
+   "indication": {
+    "en": "Seasonal influenza prevention, age 3+",
+    "ko": "계절 인플루엔자 예방, 3세 이상"
+   },
+   "device": {
+    "en": "Nasal spray (device maker unconfirmed)",
+    "ko": "비강 스프레이(기기 제조사 미확인)"
+   },
+   "stage": {
+    "en": "Phase 1 dosing",
+    "ko": "임상 1상 투여중"
+   },
+   "now": {
+    "en": "Dec 2026: DIFF Biotech dosed the first participant in a randomized, blinded, placebo-controlled Phase 1 trial of nasal-spray flu vaccine DIFF-flu (ages 3+) in Hunan, China.",
+    "ko": "2026년 12월: DIFF Biotech가 중국 후난성에서 비강분무 인플루엔자 백신 DIFF-flu(3세 이상 대상)의 무작위·맹검·위약대조 1상 첫 피험자 투여를 완료했다."
+   },
+   "lastMove": "2026-12",
+   "trials": [],
+   "noTrial": {
+    "en": "No ClinicalTrials.gov/registry record found yet; Phase 1 at Changning CDC, Hunan",
+    "ko": "ClinicalTrials.gov 등 등록 정보 미확인; 임상은 후난성 창닝질병통제센터에서 진행"
+   },
+   "src": {
+    "label": "DIFF Biotech press release via PR Newswire (22 Dec 2026)",
+    "url": "https://www.prnewswire.com/news-releases/diff-biotech-doses-first-participant-in-phase-1-clinical-trial-of-diff-flu-its-investigational-nasal-spray-influenza-vaccine-302973415.html"
+   },
+   "added": "2026-12-28",
+   "checked": "2026-12-28"
   },
   {
    "id": "cn-neffy-pediatrix",
@@ -5657,7 +5761,7 @@
     "label": "Stock Titan (ARS Q1 2026 release), 2026-05-15",
     "url": "https://www.stocktitan.net/news/SPRY/ars-pharmaceuticals-reports-first-quarter-2026-financial-results-and-lmdo7b4j6bew.html"
    },
-   "checked": "2026-11-23"
+   "checked": "2026-12-28"
   },
   {
    "id": "cn-huahui-hh120",
@@ -5718,7 +5822,7 @@
     "label": "ClinicalTrials.gov NCT05787418",
     "url": "https://clinicaltrials.gov/study/NCT05787418"
    },
-   "checked": "2026-11-23"
+   "checked": "2026-12-28"
   },
   {
    "id": "cn-paloalto-pa9159",
@@ -5779,7 +5883,7 @@
     "label": "ClinicalTrials.gov NCT07345442",
     "url": "https://clinicaltrials.gov/study/NCT07345442"
    },
-   "checked": "2026-11-23"
+   "checked": "2026-12-28"
   },
   {
    "id": "neonc-neo100",
@@ -5811,8 +5915,8 @@
     "ko": "2a상 완료"
    },
    "now": {
-    "en": "Dec 2026: Israel's Ministry of Health cleared a Phase 2 study of intranasal NEO100 in high-grade meningioma at Tel Aviv Sourasky Medical Center, extending trials beyond the UAE.",
-    "ko": "2026년 12월: 이스라엘 보건부가 텔아비브 수라스키 의료센터에서 고등급 수막종 대상 비강 NEO100 2상 임상을 승인, UAE를 넘어 임상국을 확대했다."
+    "en": "Dec 2026: FDA's preliminary comment letter outlined a Phase 3 accelerated-approval path for intranasal NEO100 in recurrent IDH-mutant grade 4 astrocytoma; End-of-Phase 1 FDA meeting set for 7 Jan 2027.",
+    "ko": "2026년 12월: FDA의 예비 의견서가 비강 투여 NEO100의 재발성 IDH 변이 4등급 성상세포종 대상 3상 가속승인 경로를 제시했다; FDA와의 1상 종료 미팅은 2027년 1월 7일로 예정됐다."
    },
    "lastMove": "2026-12",
    "trials": [
@@ -5846,12 +5950,17 @@
    ],
    "noTrial": null,
    "src": {
-    "label": "NeOnc Technologies press release, mirrored by BiopharmaWatch (3 Dec 2026)",
-    "url": "https://www.biopharmawatch.com/news/NTHI/neonc-technologies-clinical-studies-israel"
+    "label": "NeOnc Technologies press release via Finviz (23 Dec 2026)",
+    "url": "https://finviz.com/news/436218/neonc-receives-fda-comment-letter-outlining-a-phase-3-accelerated-approval-pathway-for-neo100-in-recurrent-idh-mutant-high-grade-4-astrocytoma"
    },
    "added": "2026-10-22",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "history": [
+    {
+     "date": "2026-12-28",
+     "change": "now updated: Dec 2026 Israeli MoH meningioma clearance -> Dec 2026 FDA comment letter outlines Phase 3 accelerated-approval path for NEO100 in IDH-mutant astrocytoma",
+     "src": "https://finviz.com/news/436218/neonc-receives-fda-comment-letter-outlining-a-phase-3-accelerated-approval-pathway-for-neo100-in-recurrent-idh-mutant-high-grade-4-astrocytoma"
+    },
     {
      "date": "2026-12-07",
      "change": "now updated: Nov 2026 Phase 2a interim update -> Dec 2026 Israeli MoH clearance for NEO100-02 Phase 2 (meningioma)",
@@ -5923,7 +6032,7 @@
     "url": "https://www.hikma.com/news/hikma-advances-its-epinephrine-nasal-spray-with-multi-market-regulatory-filings/"
    },
    "added": "2026-10-22",
-   "checked": "2026-11-23"
+   "checked": "2026-12-28"
   },
   {
    "id": "ltr-spontan-roxus",
@@ -5969,7 +6078,7 @@
     "url": "https://www.webull.com/news/15712982230434816"
    },
    "added": "2026-10-22",
-   "checked": "2026-11-23",
+   "checked": "2026-12-28",
    "history": [
     {
      "date": "2026-10-22",
@@ -6027,7 +6136,7 @@
     "url": "https://www.cfi.net.cn/p20261023001196.html"
    },
    "added": "2026-10-26",
-   "checked": "2026-11-23"
+   "checked": "2026-12-28"
   },
   {
    "id": "scienture-rezenopy",
@@ -6126,7 +6235,7 @@
     "url": "https://medicaldialogues.in/pdf_upload/2026/11/05/277621-482300.pdf"
    },
    "added": "2026-11-09",
-   "checked": "2026-11-23"
+   "checked": "2026-12-28"
   },
   {
    "id": "mundipharma-nyxoid",
@@ -6172,7 +6281,7 @@
     "url": "https://via.tt.se/pressmeddelande/4672474/european-commission-approves-non-prescription-status-for-nyxoid-r-18-mg-naloxone-nasal-spray-supporting-broader-access-across-the-european-union?publisherId=259167"
    },
    "added": "2026-12-07",
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   {
    "id": "silo-spc-15",
@@ -6218,7 +6327,7 @@
     "url": "https://www.quiverquant.com/news/Silo+Pharma+Receives+New+U.S.+Patent+for+Lead+Intranasal+PTSD+Candidate+SPC-15"
    },
    "added": "2026-12-14",
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   {
    "id": "corstasis-enbumyst",
@@ -6264,7 +6373,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1434868/000162828026013552/a991pressrelease.htm"
    },
    "added": "2026-12-14",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "history": [
     {
      "date": "2026-12-21",
@@ -6324,7 +6433,7 @@
     "url": "https://finviz.com/news/396382/nasus-pharma-announces-enrollment-and-dosing-of-first-patient-in-phase-1-study-of-ns003-intranasal-formulation-of-ondansetron"
    },
    "added": "2026-12-21",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "history": [
     {
      "date": "2026-12-21",
@@ -6335,6 +6444,58 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-23",
+   "region": "GL",
+   "type": "Regulatory",
+   "text": {
+    "en": "FDA's preliminary comment letter outlined a Phase 3 accelerated-approval path for NeOnc's intranasal NEO100 in recurrent IDH-mutant grade 4 astrocytoma, based on response rate; an End-of-Phase 1 meeting is set for 7 Jan 2027.",
+    "ko": "FDA의 예비 의견서가 NeOnc의 비강 투여 NEO100에 대해 재발성 IDH 변이 4등급 성상세포종 대상 반응률 기반 3상 가속승인 경로를 제시했다; 1상 종료 미팅은 2027년 1월 7일 예정이다."
+   },
+   "src": {
+    "label": "NeOnc Technologies press release via Finviz (23 Dec 2026)",
+    "url": "https://finviz.com/news/436218/neonc-receives-fda-comment-letter-outlining-a-phase-3-accelerated-approval-pathway-for-neo100-in-recurrent-idh-mutant-high-grade-4-astrocytoma"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "region": "GL",
+   "type": "Trial",
+   "text": {
+    "en": "DIFF Biotech dosed the first participant in a Phase 1 trial of DIFF-flu, its trivalent live-attenuated nasal-spray flu vaccine, at a site in Hunan, China.",
+    "ko": "DIFF Biotech가 중국 후난성에서 3가 약독화 비강분무 인플루엔자 백신 DIFF-flu의 1상 첫 피험자 투여를 완료했다."
+   },
+   "src": {
+    "label": "DIFF Biotech press release via PR Newswire (22 Dec 2026)",
+    "url": "https://www.prnewswire.com/news-releases/diff-biotech-doses-first-participant-in-phase-1-clinical-trial-of-diff-flu-its-investigational-nasal-spray-influenza-vaccine-302973415.html"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "region": "GL",
+   "type": "Approval",
+   "text": {
+    "en": "FDA approved Hikma's generic esketamine nasal spray, the first generic of J&J's Spravato, for treatment-resistant depression and MDD with suicidal ideation, under REMS-restricted supervised administration.",
+    "ko": "FDA가 Hikma의 에스케타민 비강 스프레이 제네릭(J&J Spravato 최초 제네릭)을 치료저항성 우울증 및 자살사고 동반 주요우울장애에 승인했으며, REMS 하 감독 투여가 제한된다."
+   },
+   "src": {
+    "label": "FDA MedWatch/Drug Safety bulletin (21 Dec 2026)",
+    "url": "https://content.govdelivery.com/accounts/USFDA/bulletins/4373861"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "region": "GL",
+   "type": "Corporate",
+   "text": {
+    "en": "Vistagen cut 36% of its staff — the year's third round of layoffs — to save about $2.7M annually; fasedienol remained the lead program for a planned additional Phase 3 trial.",
+    "ko": "Vistagen이 올해 세 번째 감원으로 인력 36%를 줄여 연간 약 270만 달러를 절감했으며, fasedienol은 추가 3상 계획의 주력 프로그램으로 유지됐다."
+   },
+   "src": {
+    "label": "Vistagen Therapeutics Form 8-K, Item 2.05 (SEC, 17 Dec 2026)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001411685/000162828026080400/vtgn-20261217.htm"
+   }
+  },
   {
    "date": "2026-12-17",
    "region": "GL",
