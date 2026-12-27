@@ -1,40 +1,37 @@
 {
- "last_collect": "2026-12-27T06:36+09:00",
+ "last_collect": "2026-12-28T07:01+09:00",
  "feed_health": {
   "Google News EN: intranasal": {
-   "status": "ok",
-   "items": 4,
-   "kept": 4
-  },
-  "Google News EN: nasal spray (pharma terms)": {
-   "status": "ok",
-   "items": 10,
-   "kept": 10
-  },
-  "Google News EN: nasal powder": {
-   "status": "ok",
-   "items": 0,
-   "kept": 0
-  },
-  "Google News EN: nasal/intranasal vaccine": {
-   "status": "ok",
-   "items": 0,
-   "kept": 0
-  },
-  "Google News EN: nose-to-brain": {
    "status": "ok",
    "items": 2,
    "kept": 2
   },
+  "Google News EN: nasal spray (pharma terms)": {
+   "status": "ok",
+   "items": 7,
+   "kept": 7
+  },
+  "Google News EN: nasal powder": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "Google News EN: nasal/intranasal vaccine": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "Google News EN: nose-to-brain": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
   "Google News EN: wires intranasal": {
    "status": "ok",
-   "items": 1,
-   "kept": 1
+   "items": 0,
+   "kept": 0
   },
   "Google News EN: trade press nasal": {
    "status": "ok",
-   "items": 4,
-   "kept": 3
+   "items": 1,
+   "kept": 1
   },
   "Google News EN: China nasal approvals": {
    "status": "ok",
@@ -43,13 +40,12 @@
   },
   "Google News KO: 비강 제약": {
    "status": "ok",
-   "items": 2,
-   "kept": 2
-  },
-  "Google News KO: 비강 투여/스프레이": {
-   "status": "ok",
    "items": 0,
    "kept": 0
+  },
+  "Google News KO: 비강 투여/스프레이": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Google News JA: 点鼻": {
    "status": "ok",
@@ -58,8 +54,8 @@
   },
   "Google News ZH: 鼻喷": {
    "status": "ok",
-   "items": 1,
-   "kept": 1
+   "items": 0,
+   "kept": 0
   },
   "GlobeNewswire keyword: intranasal": {
    "status": "ok",
@@ -104,7 +100,7 @@
   "FDA What's New: Drugs": {
    "status": "ok",
    "items": 20,
-   "kept": 1
+   "kept": 0
   },
   "FDA What's New: Biologics": {
    "status": "ok",
@@ -251,7 +247,7 @@
   },
   "Bluesky search": {
    "status": "ok",
-   "items": 14,
+   "items": 7,
    "errors": []
   },
   "openFDA drugsfda (nasal)": {

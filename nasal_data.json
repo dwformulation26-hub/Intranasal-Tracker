@@ -1188,11 +1188,11 @@
     {
      "nct": "NCT06816433",
      "phase": "Ph2",
-     "status": "SUSPENDED",
-     "pcd": "2029-05",
-     "n": 200,
+     "status": "WITHDRAWN",
+     "pcd": "2026-06-24",
+     "n": 0,
      "results": false,
-     "updated": "2026-05-20"
+     "updated": "2026-12-22"
     }
    ],
    "noTrial": null,
@@ -6313,9 +6313,9 @@
      "phase": "Ph1",
      "status": "RECRUITING",
      "pcd": "2027-01",
-     "n": null,
+     "n": 12,
      "results": false,
-     "updated": "2026-09-29"
+     "updated": "2026-10-09"
     }
    ],
    "noTrial": null,
