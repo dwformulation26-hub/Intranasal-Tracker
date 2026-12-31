@@ -1,15 +1,15 @@
 {
- "last_collect": "2026-12-31T08:54+09:00",
+ "last_collect": "2027-01-01T08:21+09:00",
  "feed_health": {
   "Google News EN: intranasal": {
    "status": "ok",
-   "items": 4,
-   "kept": 4
+   "items": 3,
+   "kept": 3
   },
   "Google News EN: nasal spray (pharma terms)": {
    "status": "ok",
-   "items": 12,
-   "kept": 12
+   "items": 10,
+   "kept": 10
   },
   "Google News EN: nasal powder": {
    "status": "ok",
@@ -18,38 +18,38 @@
   },
   "Google News EN: nasal/intranasal vaccine": {
    "status": "ok",
-   "items": 1,
-   "kept": 1
+   "items": 3,
+   "kept": 3
   },
   "Google News EN: nose-to-brain": {
    "status": "ok",
-   "items": 1,
-   "kept": 1
+   "items": 0,
+   "kept": 0
   },
   "Google News EN: wires intranasal": {
    "status": "ok",
-   "items": 1,
-   "kept": 1
+   "items": 3,
+   "kept": 3
   },
   "Google News EN: trade press nasal": {
    "status": "ok",
-   "items": 3,
-   "kept": 1
+   "items": 1,
+   "kept": 0
   },
   "Google News EN: China nasal approvals": {
    "status": "ok",
-   "items": 1,
-   "kept": 1
+   "items": 0,
+   "kept": 0
   },
   "Google News KO: 비강 제약": {
    "status": "ok",
-   "items": 5,
-   "kept": 5
+   "items": 3,
+   "kept": 3
   },
   "Google News KO: 비강 투여/스프레이": {
    "status": "ok",
-   "items": 2,
-   "kept": 2
+   "items": 1,
+   "kept": 1
   },
   "Google News JA: 点鼻": {
    "status": "ok",
@@ -58,8 +58,8 @@
   },
   "Google News ZH: 鼻喷": {
    "status": "ok",
-   "items": 1,
-   "kept": 1
+   "items": 2,
+   "kept": 2
   },
   "GlobeNewswire keyword: intranasal": {
    "status": "ok",
@@ -93,7 +93,7 @@
   },
   "BusinessWire home": {
    "status": "ok",
-   "items": 5,
+   "items": 1,
    "kept": 0
   },
   "FDA press releases": {
@@ -143,13 +143,13 @@
   },
   "DART 오늘의 공시": {
    "status": "ok",
-   "items": 9,
+   "items": 0,
    "kept": 0
   },
   "Endpoints News": {
    "status": "ok",
    "items": 24,
-   "kept": 1
+   "kept": 0
   },
   "BioSpace": {
    "status": "ok",
@@ -169,7 +169,7 @@
   "PharmaTimes": {
    "status": "ok",
    "items": 10,
-   "kept": 1
+   "kept": 0
   },
   "PharmTech": {
    "status": "ok",
@@ -194,7 +194,7 @@
   "Korea Biomedical Review": {
    "status": "ok",
    "items": 50,
-   "kept": 1
+   "kept": 0
   },
   "히트뉴스": {
    "status": "ok",
@@ -253,7 +253,7 @@
   },
   "Bluesky search": {
    "status": "ok",
-   "items": 8,
+   "items": 6,
    "errors": []
   },
   "openFDA drugsfda (nasal)": {
